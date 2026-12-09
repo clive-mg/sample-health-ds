@@ -8,6 +8,18 @@
   const S = new Proxy({}, { get: (_, k) => window.SHThemes[k] });
   const { useState, useEffect, useRef } = React;
 
+  /* A click inside a template preview (an iframe) never reaches this document, so open dropdowns — the Theme
+     picker and the DS Select used for Template — would stay open. The click does move focus into the iframe and
+     blur the window: replay it as an outside click on the page so every open dropdown closes. */
+  if (!window.__shIframeOutsideClick) {
+    window.__shIframeOutsideClick = true;
+    window.addEventListener("blur", () => setTimeout(() => {
+      const a = document.activeElement;
+      if (!a || a.tagName !== "IFRAME") return;
+      for (const type of ["pointerdown", "mousedown", "pointerup", "mouseup", "click"]) document.body.dispatchEvent(new (type.startsWith("pointer") ? PointerEvent : MouseEvent)(type, { bubbles: true, cancelable: true, view: window }));
+    }, 0));
+  }
+
   /* Built from the sidebar: every group whose name ends in "templates", in nav
      order, each item resolved to the src its page registers. New template pages
      appear here as soon as they're in the nav and registered. */
@@ -126,7 +138,10 @@
         <span className="pg-ts-text">{sel ? sel.name : "Select"}</span>
         <UI.Icon name="ChevronDown" size={16} />
       </button>
-      {open ? <div className="pg-ts-menu" role="listbox" aria-labelledby={lid}>
+      {open ? <div className="pg-ts-menu">
+        {/* The theme list scrolls; Create / Restore below it stay pinned at the bottom of the menu. */}
+        <div className="pg-ts-list" role="listbox" aria-labelledby={lid} onScroll={() => setMenuFor(null)}
+          ref={(el) => { if (el && !el.dataset.scrolled) { el.dataset.scrolled = "1"; const s = el.querySelector(".is-selected"); if (s) s.scrollIntoView({ block: "nearest" }); } }}>
         {props.items.map((t) => {
           const on = t.id === props.value;
           return <div key={t.id} className={"pg-ts-item" + (on ? " is-selected" : "")}>
@@ -140,6 +155,7 @@
             </span> : null}
           </div>;
         })}
+        </div>
         <div className="pg-ts-divider" role="separator"></div>
         {menuItem && menuPos ? ReactDOM.createPortal(<div className="pg-ts-pop" role="menu" aria-label={"Actions for " + menuItem.name} style={{ left: menuPos.left, top: menuPos.top }}>
           {menuItem.custom ? <button type="button" role="menuitem" className="pg-ts-pop-item" onClick={act(props.onEdit, menuItem.id)}><UI.Icon name="Brush01" size={16} />Edit theme in Playground</button> : null}
