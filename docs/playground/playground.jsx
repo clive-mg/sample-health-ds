@@ -47,14 +47,10 @@
   function fromForm(f) {
     return { id: "draft", name: f.name.trim() || "Untitled theme", v: 2, st: f.st };
   }
-  /* Export writes only the tokens that differ from the base theme, one key per token. */
+  /* Export fills the MDS Theme template (.xlsx) with every value of the theme — see export-xlsx.js. */
   function downloadTheme(t) {
-    const st = t && t.v === 2 ? t.st : D();
-    const tokens = {}; window.SHTheme.V2.exportRows(st).forEach((r) => (tokens[r.name] = r.value));
-    const out = { name: t.name || "Theme", id: (t.name || "theme").toLowerCase().replace(/[^a-z0-9]+/g, "-"), tokens };
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 2)], { type: "application/json" }));
-    a.download = out.id + ".json"; a.click();
+    window.SHExportXlsx(t && t.v === 2 ? t : { name: (t && t.name) || "Theme", v: 2, st: D() })
+      .catch((e) => { console.error(e); window.alert("Export failed: " + e.message); });
   }
   const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
