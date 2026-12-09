@@ -106,7 +106,7 @@
   const V2_SHADOW = { xs: [[1, 2, 0, .05]], sm: [[1, 3, 0, .1], [1, 2, 0, .1]], md: [[4, 8, -2, .1], [2, 4, -2, .06]], lg: [[12, 16, -4, .08], [4, 6, -2, .03]], xl: [[20, 24, -4, .08], [8, 8, -4, .03]], "2xl": [[24, 48, -12, .18]], "3xl": [[32, 64, -12, .14]] };
   const V2_FONTS = [
     { group: "Sans serif", fonts: ["Geist", "Inter", "Noto Sans", "Nunito Sans", "Figtree", "Roboto", "Raleway", "DM Sans", "Public Sans", "Outfit", "Oxanium", "Manrope", "Space Grotesk", "Montserrat", "IBM Plex Sans", "Source Sans 3", "Instrument Sans", "Work Sans", "Plus Jakarta Sans", "Lexend", "Sora", "Rubik", "Open Sans", "Lato", "Poppins", "Atkinson Hyperlegible", "Bricolage Grotesque"] },
-    { group: "Serif", fonts: ["Noto Serif", "Roboto Slab", "Merriweather", "Lora", "Playfair Display", "EB Garamond", "Instrument Serif", "Source Serif 4", "Libre Baskerville", "Crimson Pro"] }
+    { group: "Serif", fonts: ["Noto Serif", "Roboto Slab", "Merriweather", "Lora", "Playfair Display", "EB Garamond", "Instrument Serif", "Source Serif 4", "Libre Baskerville", "Crimson Pro", "Literata"] }
   ];
   /* Upright weights each family publishes on Google Fonts, named steps 100–900 only.
      Snapshot taken 2026-10-20; update by hand when a family changes. */
@@ -118,7 +118,7 @@
     "Work Sans": W(100, 900), "Plus Jakarta Sans": W(200, 800), "Lexend": W(100, 900), "Sora": W(100, 800), "Rubik": W(300, 900), "Open Sans": W(300, 800),
     "Lato": [100, 300, 400, 700, 900], "Poppins": W(100, 900), "Atkinson Hyperlegible": [400, 700], "Bricolage Grotesque": W(200, 800),
     "Noto Serif": W(100, 900), "Roboto Slab": W(100, 900), "Merriweather": W(300, 900), "Lora": W(400, 700), "Playfair Display": W(400, 900),
-    "EB Garamond": W(400, 800), "Instrument Serif": [400], "Source Serif 4": W(200, 900), "Libre Baskerville": [400, 700], "Crimson Pro": W(200, 900)
+    "EB Garamond": W(400, 800), "Instrument Serif": [400], "Source Serif 4": W(200, 900), "Libre Baskerville": [400, 700], "Crimson Pro": W(200, 900), "Literata": W(200, 900)
   };
   const weightsOf = (f) => V2_WEIGHTS[f] || [400, 500, 600, 700];
   /* Nearest weight the family has; a tie goes to the heavier one. */
@@ -182,6 +182,9 @@
     if (b && b !== "Inter") { v["--font-body"] = fontStack(b); v["--font-family-font-family-body"] = '"' + b + '"'; }
     V2_TYPE.forEach((s) => { if (!s.css) return; ["fontSize", "lineHeight"].forEach((p, i) => { const n = s.token + "." + p; if (tv[n] !== BASE_V2[n]) v["--text-" + s.css + (i ? "-line" : "-size")] = px(tv[n]); }); });
     V2_COMP.forEach((c) => c.props.forEach((p) => { const val = tv[p.name]; if (val && val !== p.d) v["--sh-" + c.id + "-radius"] = "var(--radius-" + val.slice(7) + "-px)"; }));
+    /* Exact per-variable values (st.vars) — for client themes whose spec gives more than the Basics can derive
+       (full neutral ramp, hover/active surfaces, borders, link and status text). Applied last, so they win. */
+    if (st.vars) for (const k in st.vars) if (/^--[\w-]+$/.test(k) && /^[#\w(),.%\s-]+$/.test(String(st.vars[k]))) v[k] = String(st.vars[k]);
     return v;
   }
   function v2Fonts(st) {
@@ -234,6 +237,33 @@
   /* Templates set heading sizes inline and inherit the body font, so the heading
      face has to be routed to h1–h6 explicitly. */
   const HEADINGS = (sel) => "\n" + sel + " :is(h1,h2,h3,h4,h5,h6){font-family:var(--font-display)}";
+  /* Theme logo (st.logo = { light, dark }): replaces the Sample Health logo in templates.
+     Nav logos are <img alt="Sample Health">; the white ones sit on brand or dark bars and take `dark`.
+     The footer logo is a masked <span> or an inline <svg>, both role="img" aria-label="Sample Health"; it takes `light` in its own colours.
+     Paths are relative to the docs site root. */
+  function logoCss(t, sel) {
+    const lg = t && t.v === 2 && t.st && t.st.logo;
+    if (!lg || !lg.light) return "";
+    const u = (p) => 'url("' + new URL(p, root.location ? root.location.href : "").href + '")';
+    const light = u(lg.light), dark = u(lg.dark || lg.light);
+    return "\n" + sel + ' img[alt="Sample Health"]{content:' + light + "}"
+      + "\n" + sel + ' img[alt="Sample Health"][src*="white"]{content:' + dark + "}"
+      + "\n" + sel + ' [role="img"][aria-label="Sample Health"]{-webkit-mask:none!important;mask:none!important;background:' + light + " left center/contain no-repeat!important}"
+      + "\n" + sel + ' [role="img"][aria-label="Sample Health"] > *{display:none!important}'
+      /* Optional desktop nav size (lg.navScale, e.g. 0.8). The compact mobile nav draws its logo at 28px and keeps it. */
+      + (lg.navScale ? "\n" + sel + ' img[data-sh-part="logo"][alt="Sample Health"]:not([style*="height: 28px"]){zoom:' + lg.navScale + "}" : "");
+  }
+  /* Optional minimum text size (st.minText, e.g. 16 for Essence). Templates set most sizes inline, out of reach of
+     the type tokens, so every inline size below the minimum is lifted, with a 1.5 line height. */
+  function minTextCss(t, sel) {
+    const min = t && t.v === 2 && t.st && +t.st.minText;
+    if (!min) return "";
+    const sels = [];
+    for (let n = 8; n < min; n++) for (const sp of [" ", ""]) sels.push(sel + ' [style*="font-size:' + sp + n + 'px"]');
+    /* Provider Search forces its footer to 14px with !important; out-rank it. */
+    sels.push(sel + " [data-page-footer] footer :is(a, li, p, span, div)");
+    return "\n" + sels.join(",") + "{font-size:" + min + "px!important;line-height:" + min * 1.5 + "px!important}";
+  }
   /* Apply a theme to a document. A builtin default removes every override. */
   function applyTheme(doc, t) {
     const html = doc.documentElement;
@@ -242,7 +272,7 @@
     if (!t || t.builtin) { delete html.dataset.shTheme; if (style) style.remove(); if (font) font.remove(); return; }
     html.dataset.shTheme = t.id;
     if (!style) { style = doc.createElement("style"); style.id = "sh-theme-runtime"; doc.head.appendChild(style); }
-    style.textContent = themeToCSS(t, `:root[data-sh-theme="${t.id}"]`) + HEADINGS(`:root[data-sh-theme="${t.id}"]`);
+    style.textContent = themeToCSS(t, `:root[data-sh-theme="${t.id}"]`) + HEADINGS(`:root[data-sh-theme="${t.id}"]`) + logoCss(t, `:root[data-sh-theme="${t.id}"]`) + minTextCss(t, `:root[data-sh-theme="${t.id}"]`);
     const href = fontHref(t);
     if (href) { if (!font) { font = doc.createElement("link"); font.id = "sh-theme-font"; font.rel = "stylesheet"; doc.head.appendChild(font); } if (font.href !== href) font.href = href; }
     else if (font) font.remove();
