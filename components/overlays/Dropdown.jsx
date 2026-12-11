@@ -9,7 +9,7 @@ import React from "react";
  * hairline, padded spacing.xs. Items are spacing.md / spacing.lg over a 20px
  * line, so every item is 36px tall — the same control step as a sm button.
  * Hover, keyboard focus, selected and disabled are item states; a header item
- * opens a labelled section and a divider closes one.
+ * opens a labeled section and a divider closes one.
  *
  * `inline` renders the panel in normal flow instead of floating it under a
  * trigger — same surface, padding and items, for documentation and for menus

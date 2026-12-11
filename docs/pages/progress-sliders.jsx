@@ -65,7 +65,7 @@
   /* ---------------- Progress bar ---------------- */
   const BAR_STATES = [
     { id: "structure", label: "Structure" },
-    { id: "colour", label: "Track & fill" }
+    { id: "color", label: "Track & fill" }
   ];
   const BAR_LABEL_STATES = [
     { id: "right", label: "Label right" },
@@ -133,7 +133,7 @@
   };
   const CIRCLE_STATES = [
     { id: "structure", label: "Structure" },
-    { id: "colour", label: "Track & fill" }
+    { id: "color", label: "Track & fill" }
   ];
   const GAUGE_STATES = [{ id: "half", label: "Half-circle gauge" }];
   const CIRCLE_BARE_STATES = [{ id: "bare", label: "No label" }];
@@ -183,7 +183,7 @@
   /* ---------------- Slider ---------------- */
   const SLIDER_STATES = [
     { id: "structure", label: "Structure" },
-    { id: "colour", label: "Track, fill & handle" }
+    { id: "color", label: "Track, fill & handle" }
   ];
   const SLIDER_INTERACTION_STATES = [
     { id: "rest", label: "Rest" },
@@ -237,7 +237,7 @@
       col("fill", [at("fill", "bottom", .5)])
     ];
     return [
-      tv("opacity", "60%", [at("root", "left", .5)], "Disabled is an opacity pass over the whole control, not a token \u2014 the fill keeps its brand colour."),
+      tv("opacity", "60%", [at("root", "left", .5)], "Disabled is an opacity pass over the whole control, not a token \u2014 the fill keeps its brand color."),
       tv("cursor", "not-allowed", [at("handle", "bottom", .5)])
     ];
   }
@@ -365,7 +365,7 @@
           "These are ramp steps, not semantic tokens, so they do not invert in dark mode. A semantic status-fill token would be the fix; it is a gap in Foundations today."],
         render: () => <MapDoc sig="bar-status" states={BAR_STATUS_STATES} rows={barStatusRows} spec={barStatusSpec} /> },
       { id: "circle", title: "Progress circle",
-        prose: ["Four diameters: 64, 80, 120 and 160px, all with an 8px stroke. The centred percentage is a type-scale step rather than a fraction of the diameter \u2014 12/700, then 16, 24 and 30 at 600 \u2014 so it matches the text around it at every size."],
+        prose: ["Four diameters: 64, 80, 120 and 160px, all with an 8px stroke. The centered percentage is a type-scale step rather than a fraction of the diameter \u2014 12/700, then 16, 24 and 30 at 600 \u2014 so it matches the text around it at every size."],
         render: () => <MapDoc sig="circle" sizes={CIRCLE_SIZES} states={CIRCLE_STATES} rows={circleRows} spec={circleSpec} /> },
       { id: "gauge", title: "Half-circle gauge",
         prose: ["The same ring drawn as a 180\u00b0 arc, filling left to right, in a box half as tall. It suits a dashboard tile where a full circle would leave a hole in the layout; the label sits on the arc's baseline."],
@@ -390,7 +390,7 @@
     lead: "A slider picks a value from a continuous range by dragging the handle, clicking the track, or holding focus and using the arrow keys. One track, one handle; a tooltip, end labels, ticks and a second handle are all additions to that base rather than separate controls.",
     sections: [
       { id: "slider", title: "Track & handle",
-        prose: ["An 8px track with a 24px handle centred on it. The handle is a white surface with a 1.5px brand border and the sm shadow, so it stays legible where it overlaps the fill."],
+        prose: ["An 8px track with a 24px handle centered on it. The handle is a white surface with a 1.5px brand border and the sm shadow, so it stays legible where it overlaps the fill."],
         render: () => <MapDoc sig="slider" states={SLIDER_STATES} rows={sliderRows} spec={sliderSpec} /> },
       { id: "states", title: "States",
         prose: ["Hover, focus and drag light the same soft brand halo; what changes between them is the cursor \u2014 grab, then grabbing. Pointer-down moves focus to the handle, so a drag can be finished with the arrow keys. Disabled is an opacity pass over the whole control."],

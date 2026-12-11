@@ -29,7 +29,7 @@ does **not** work — the page templates need a web server.)
 3. *File → Add Local Repository…* → choose this `sample-health-ds` folder
    (it is already a Git repository).
 4. Write a summary like `Initial import from Claude Design` and click **Commit to main**.
-5. Click **Publish repository**. Keep **Private** ticked unless you want the code public.
+5. Click **Publish repository**. Keep **Private** checked unless you want the code public.
 
 ## 2. Host it on Vercel
 

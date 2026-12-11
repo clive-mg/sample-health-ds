@@ -72,8 +72,8 @@ export function ProgressSteps({
 
   const track = (i) => {
     /* The line only runs between markers — no stub before the first or after the last. */
-    /* Vertically the split sits on the marker centre, not the row's midpoint, so the
-       line meets the marker on both sides; horizontally the marker is already centred. */
+    /* Vertically the split sits on the marker center, not the row's midpoint, so the
+       line meets the marker on both sides; horizontally the marker is already centered. */
     const seg = (on, hide, size) => <span style={{ ...(size ? { height: size, flex: "none" } : { flex: 1 }), background: hide ? "transparent" : on ? LINE_ON : LINE_OFF }} />;
     return (
       <span data-sh-part="track" aria-hidden="true" style={vertical

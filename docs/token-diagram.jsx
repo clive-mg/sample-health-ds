@@ -7,7 +7,7 @@
   const React = SH.React;
   const h = React.createElement;
 
-  /* Colour chips print their resolved hex plus the ramp step it lands on. Both
+  /* Color chips print their resolved hex plus the ramp step it lands on. Both
      are probed from the live document so they can never drift from the CSS. */
   const RAMPS = [["brand", "Primary"], ["gray-light-mode", "Neutral"], ["error", "Error"], ["warning", "Warning"], ["success", "Success"], ["gray-blue", "Info"]];
   const STEPS = [25, 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950];

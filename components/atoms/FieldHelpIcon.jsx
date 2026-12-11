@@ -5,7 +5,7 @@ import { Tooltip } from "../data-display/Tooltip.jsx";
 /**
  * Untitled UI PRO — Field help icon (internal). A HelpCircle glyph that sits
  * beside a field label and reveals a tooltip on hover and on keyboard focus.
- * 16px at both field sizes, drawn in the quaternary icon colour. The hit area is
+ * 16px at both field sizes, drawn in the quaternary icon color. The hit area is
  * the glyph itself, so it adds no height to the label row.
  */
 export function FieldHelpIcon({

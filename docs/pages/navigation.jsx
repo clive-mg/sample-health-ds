@@ -161,7 +161,7 @@
   );
 
   /* ---------------- token rows ---------------- */
-  /* Only the colour rows differ by theme, and they differ substantially: light draws
+  /* Only the color rows differ by theme, and they differ substantially: light draws
      from the semantic layer, brand from the primary ramp. The anatomy diagram therefore
      rebuilds its rows from the selected theme rather than naming light's tokens under both. */
   const BAR_COL = {
@@ -201,7 +201,7 @@
       tv("Divider", "1px \u00d7 16px between links", [at("util-divider", "bottom", .5)]),
       th === "light"
         ? col("n300", [at("util-divider", "left", .5)])
-        : tv("Divider colour", "White \u2014 neutral 300 is invisible on a saturated surface", [at("util-divider", "left", .5)]),
+        : tv("Divider color", "White \u2014 neutral 300 is invisible on a saturated surface", [at("util-divider", "left", .5)]),
       col(k.surface, [at("utility", "bottom", .6)], th === "light" ? undefined : "One step off the bar beneath it, so the two rows read apart."),
       col(k.text, [at("util-item", "bottom", .8)]),
       tv("style.body.sm.regular", "Inter 12/18 \u00b7 500", [at("util-item", "left", .5)])

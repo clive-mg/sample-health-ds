@@ -3,7 +3,7 @@ import { FeaturedIcon } from "./FeaturedIcon.jsx";
 
 /**
  * Untitled UI PRO — Empty state. A featured icon, a title, a line of
- * supporting text and the action that resolves the emptiness, centred in
+ * supporting text and the action that resolves the emptiness, centered in
  * whatever space has nothing in it. Three sizes: sm for a panel or a card, md
  * for a section, lg for a whole page. `variant="card"` draws its own frame;
  * bare leaves the framing to the parent.

@@ -76,16 +76,16 @@
 <script type="text/x-dc" data-dc-script>
 const NS = "UntitledUIPRODesignSystem_380e88";
 const LINES = [
-  ["Ultrasound", "Q78475", "22 Jan 2025", "Dr. Eva Suarez, MD", 150],
-  ["X-Ray", "A72312", "08 Dec 2024", "Dr. Steve Johnson, MD", 300],
-  ["MRI", "B93847", "10 Sep 2024", "Dr. Lisa Chen, MD", 50],
-  ["CT Scan", "C51234", "15 Aug 2024", "Dr. Michael Smith, MD", 120],
-  ["Mammography", "D02948", "30 Jul 2024", "Dr. Rachel Adams, DO", 250],
-  ["Fluoroscopy", "E19475", "01 Jun 2024", "Dr. Jason Lee, MD", 75],
-  ["PET Scan", "F83729", "20 May 2024", "Dr. Angela White, MD", 400],
-  ["Electrocardiogram", "G48216", "12 Apr 2024", "Dr. Brian Kim, MD", 90],
-  ["Angiography", "H95824", "05 Mar 2024", "Dr. Sarah Patel, DO", 600],
-  ["Endoscopy", "I20374", "18 Feb 2024", "Dr. Kevin Thompson, MD", 200]
+  ["Ultrasound", "Q78475", "Jan 22, 2025", "Dr. Eva Suarez, MD", 150],
+  ["X-Ray", "A72312", "Dec 8, 2024", "Dr. Steve Johnson, MD", 300],
+  ["MRI", "B93847", "Sep 10, 2024", "Dr. Lisa Chen, MD", 50],
+  ["CT Scan", "C51234", "Aug 15, 2024", "Dr. Michael Smith, MD", 120],
+  ["Mammography", "D02948", "Jul 30, 2024", "Dr. Rachel Adams, DO", 250],
+  ["Fluoroscopy", "E19475", "Jun 1, 2024", "Dr. Jason Lee, MD", 75],
+  ["PET Scan", "F83729", "May 20, 2024", "Dr. Angela White, MD", 400],
+  ["Electrocardiogram", "G48216", "Apr 12, 2024", "Dr. Brian Kim, MD", 90],
+  ["Angiography", "H95824", "Mar 5, 2024", "Dr. Sarah Patel, DO", 600],
+  ["Endoscopy", "I20374", "Feb 18, 2024", "Dr. Kevin Thompson, MD", 200]
 ].map(([service, code, date, provider, amt]) => ({ service, code, date, provider, billed: amt, allowed: amt, planPaid: amt, owes: amt, copay: amt }));
 const usd = (n) => "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
@@ -136,7 +136,7 @@ class Component extends DCLogic {
         ["Date of Service", "01/05/2025"], ["Claim ID", "61962017"], ["Member ID", "002636870-01"]]) },
       { title: title("PlusCircle", "Care Details"), content: fields([
         ["Type(s) of Service", "Ultrasound, X-Ray (2)"], ["Provider Name", "Dr. Eva Suarez, MD"],
-        ["Practice Name", "Tidewater Physicians Multi-speciality"], ["Network", "In-Network Provider"]]) },
+        ["Practice Name", "Tidewater Physicians Multi-specialty"], ["Network", "In-Network Provider"]]) },
       { title: title("CurrencyDollarCircle", "Cost Breakdown"), content: fields([
         ["Total Charges", "$169.01"], ["Total Not Covered", "$0.01"], ["Total Covered", "$96.70"], ["Total Deductible", "$0"],
         ["Total Copay / Coinsurance", "$50"], ["Total Paid by Plan", "$46.70"], ["Patient Responsibility", "$50"], ["Date of Payment", "01/05/2025"]]) },

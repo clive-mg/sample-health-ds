@@ -33,7 +33,7 @@
     focusRing: ["color.focusRing", "var(--colors-effects-focus-rings-focus-ring)"]
   };
   const col = (k, anchors, note) => tc(C[k][0], C[k][1], anchors, note);
-  const RAMP_NOTE = "A ramp step, so it does not invert in dark mode. Foundations publishes no semantic presence colour \u2014 raise it if presence needs a dark-mode value of its own.";
+  const RAMP_NOTE = "A ramp step, so it does not invert in dark mode. Foundations publishes no semantic presence color \u2014 raise it if presence needs a dark-mode value of its own.";
 
   /* A drawn stand-in for a photograph: the system ships no sample portraits. */
   const PHOTO = "data:image/svg+xml;utf8," + encodeURIComponent(
@@ -187,12 +187,12 @@
   </div>;
 
   SH.registerPage("avatars", {
-    lead: "An avatar stands in for a person or an organisation \u2014 in tables, menus, comments and account areas. It shows a photograph when there is one, a person's initials when there is not, and a neutral glyph when there is neither, so the shape holds its place either way. Six sizes step from 24 to 64px; everything inside, including the initials and the presence dot, steps with them.",
+    lead: "An avatar stands in for a person or an organization \u2014 in tables, menus, comments and account areas. It shows a photograph when there is one, a person's initials when there is not, and a neutral glyph when there is neither, so the shape holds its place either way. Six sizes step from 24 to 64px; everything inside, including the initials and the presence dot, steps with them.",
     sections: [
       { id: "anatomy", title: "Anatomy",
-        prose: ["One disc, one piece of content, one optional dot. The disc is a full-radius surface with a hairline inset border, which is what keeps a light photograph from bleeding into a white page. Initials are centred on the type scale and step with the size; they are the only text an avatar carries."],
+        prose: ["One disc, one piece of content, one optional dot. The disc is a full-radius surface with a hairline inset border, which is what keeps a light photograph from bleeding into a white page. Initials are centered on the type scale and step with the size; they are the only text an avatar carries."],
         render: () => <div className="sh-stack">
-          <MapDoc sig="avatar" sizes={AV_SIZES} states={[{ id: "structure", label: "Structure" }, { id: "color", label: "Colour" }]} rows={avatarRows} spec={avatarSpec} />
+          <MapDoc sig="avatar" sizes={AV_SIZES} states={[{ id: "structure", label: "Structure" }, { id: "color", label: "Color" }]} rows={avatarRows} spec={avatarSpec} />
           <Parts items={[
             ["avatar", "Positioning root. Sized square; carries the presence dot."],
             ["disc", "The clipped circle: surface, hairline border and the type the initials inherit."],
@@ -201,7 +201,7 @@
           ]} />
         </div> },
       { id: "content", title: "Photo, initials, placeholder",
-        prose: ["Three ways to fill the disc, in order of preference. A photograph is clipped to the circle and covers it. Initials are one or two letters, centred. With neither, a neutral glyph keeps the row aligned rather than leaving a hole \u2014 which matters most in tables, where an empty cell would break the rhythm."],
+        prose: ["Three ways to fill the disc, in order of preference. A photograph is clipped to the circle and covers it. Initials are one or two letters, centered. With neither, a neutral glyph keeps the row aligned rather than leaving a hole \u2014 which matters most in tables, where an empty cell would break the rhythm."],
         render: () => <Matrix cells={[
           ["Photo", <Avatar size="lg" src={PHOTO} alt="" />, "src, clipped to the circle"],
           ["Initials", <Avatar size="lg" initials="OR" />, "One or two letters"],
@@ -234,7 +234,7 @@
       { id: "label-group", title: "Avatar with text",
         prose: ["A name and a supporting line, 12px right of the avatar. The name is semibold and the supporting line regular, one step down or level with it, never larger \u2014 the pair reads as one person, not two facts."],
         render: () => <MapDoc sig="avatar-label" sizes={["sm", "md", "lg", "xl"]}
-          states={[{ id: "structure", label: "Structure" }, { id: "color", label: "Colour" }]}
+          states={[{ id: "structure", label: "Structure" }, { id: "color", label: "Color" }]}
           rows={algRows} spec={algSpec} /> },
       { id: "button", title: "Clickable avatar",
         prose: ["An avatar that is a real control \u2014 the account menu in a header, a link into a profile. Nothing inside the disc changes: hover paints a halo around it and keyboard focus swaps that halo for the focus ring on a gap of page surface, so the ring never lands on the photograph. It is a button, so it needs an accessible name; the avatar supplies none."],
@@ -254,7 +254,7 @@
       { q: "What sizes are available?", a: "Six: <code>xs</code> 24px, <code>sm</code> 32px, <code>md</code> 40px, <code>lg</code> 48px, <code>xl</code> 56px and <code>2xl</code> 64px. Initials and the presence dot step with them." },
       { q: "How do I show initials instead of a photo?", a: "Pass <code>initials</code> and omit <code>src</code>. With neither, the avatar falls back to a neutral placeholder glyph." },
       { q: "Why is the presence dot not a percentage of the disc?", a: "A fraction lands off the spacing scale at most sizes \u2014 10px at md, 14px at xl. The dot steps on the scale instead: 6, 8, 12, 12, 16, 16." },
-      { q: "Does the presence colour work in dark mode?", a: "It is a ramp step, so it holds the same value in both themes. Foundations publishes no semantic presence colour; if one is needed, it should be added there rather than invented in the component." }
+      { q: "Does the presence color work in dark mode?", a: "It is a ramp step, so it holds the same value in both themes. Foundations publishes no semantic presence color; if one is needed, it should be added there rather than invented in the component." }
     ]
   });
 
@@ -321,7 +321,7 @@
     ];
     return [
       col("destructive", [at("item-label", "top", .6)]),
-      col("hover", [at("item", "left", .5)], "Destructive items take the same hover surface \u2014 the colour is in the label and icon, not the fill.")
+      col("hover", [at("item", "left", .5)], "Destructive items take the same hover surface \u2014 the color is in the label and icon, not the fill.")
     ];
   }
   /* One real menu holding one real item, with no trigger above it — the
@@ -376,24 +376,24 @@
       { id: "anatomy", title: "Anatomy",
         prose: ["A trigger and a floating panel, 8px apart. The panel is padded 4px so the first and last items clear the rounded corners, and its 240px minimum keeps short menus from collapsing to the width of their longest word. Nothing about the panel changes with the trigger \u2014 only which edge it aligns to. The diagrams below show the panel on its own, in flow; the last section opens it from real triggers."],
         render: () => <div className="sh-stack">
-          <MapDoc sig="menu" wide states={[{ id: "structure", label: "Structure" }, { id: "color", label: "Colour" }]} rows={menuRows} spec={menuSpec} />
+          <MapDoc sig="menu" wide states={[{ id: "structure", label: "Structure" }, { id: "color", label: "Color" }]} rows={menuRows} spec={menuSpec} />
           <Parts items={[
             ["trigger", "Whatever opens the menu: a button, an icon button, an avatar."],
             ["menu", "The floating panel \u2014 surface, hairline, radius and shadow."],
-            ["header", "Uppercase heading that opens a labelled section."],
+            ["header", "Uppercase heading that opens a labeled section."],
             ["item", "One action. 36px tall; holds the icon, label and shortcut."],
             ["divider", "Hairline rule closing a group."]
           ]} />
         </div> },
       { id: "item-states", title: "Item states",
-        prose: ["Six states on one item. Hover and keyboard focus are separate: hover fills the surface, focus draws the ring, and an item being pointed at is not the same as an item the keyboard has landed on. Selected marks the current choice with a brand-tinted surface and a semibold label. Disabled drops to the disabled text colour and takes no hover fill at all, so it never looks live."],
+        prose: ["Six states on one item. Hover and keyboard focus are separate: hover fills the surface, focus draws the ring, and an item being pointed at is not the same as an item the keyboard has landed on. Selected marks the current choice with a brand-tinted surface and a semibold label. Disabled drops to the disabled text color and takes no hover fill at all, so it never looks live."],
         render: () => <MapDoc sig="menu-item" wide states={ITEM_STATES} rows={itemRows} spec={itemSpec} /> },
       { id: "matrix", title: "States side by side",
         prose: ["The same item across every state, at the size it ships."],
         render: () => <Matrix cells={ITEM_STATES.map((s) => [s.label, <MiniMenu state={s.id} />, null])} /> },
       { id: "sections", title: "Section headings & dividers",
         prose: ["Two ways to group. A heading names a section in uppercase 12px above its items; a divider separates two groups that need no names. Use one or the other in a run \u2014 a heading directly under a divider spends 12px of space saying the same thing twice."],
-        render: () => <MapDoc sig="menu-sections" wide states={[{ id: "structure", label: "Structure" }, { id: "color", label: "Colour" }]} rows={sectionRows} spec={sectionSpec} /> },
+        render: () => <MapDoc sig="menu-sections" wide states={[{ id: "structure", label: "Structure" }, { id: "color", label: "Color" }]} rows={sectionRows} spec={sectionSpec} /> },
       { id: "triggers", title: "Triggers & alignment",
         prose: ["The menu hangs 8px below the trigger, from its left edge by default and from its right with <code>align=\"right\"</code>, which is what keeps a menu opened from a table row inside the table. Live \u2014 click any of them."],
         render: () => <Preview className="pad-lg" style={{ minHeight: 300 }}><div className="sh-row" style={{ gap: 40, alignItems: "flex-start" }}>

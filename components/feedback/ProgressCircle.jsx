@@ -2,7 +2,7 @@ import React from "react";
 
 /**
  * Untitled UI PRO — Progress circle. An SVG ring, or a half-circle gauge, with
- * an optional centred percentage. Four diameters: 64 / 80 / 120 / 160. The
+ * an optional centered percentage. Four diameters: 64 / 80 / 120 / 160. The
  * label is a type-scale step, not a fraction of the diameter — 12/700 at sm,
  * then 16, 24 and 30 at 600.
  */

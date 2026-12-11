@@ -159,8 +159,8 @@
     sections: [
       { id: "markers", title: "Markers",
         prose: ["Three ways to mark a step. A dot is the quietest and suits a flow people already understand. Numbers help when the order matters or when someone will refer to \u201cstep 3\u201d out loud. The featured icon is for onboarding and setup pages, where the stepper is the main thing on screen and each step can carry an icon of its own.",
-          "Whatever the marker, a completed step is a filled brand circle with a check, the current step is a 2px color.primary.600 ring with a dot inside, and upcoming steps are a grey ring. The connector runs between markers only \u2014 no stub before the first or after the last \u2014 and the markers are opaque, so the line looks continuous without any of it showing through.",
-          "The current step's title uses the brand text colour, which Foundations publishes no name for. Flagged rather than annotated with an invented one."],
+          "Whatever the marker, a completed step is a filled brand circle with a check, the current step is a 2px color.primary.600 ring with a dot inside, and upcoming steps are a gray ring. The connector runs between markers only \u2014 no stub before the first or after the last \u2014 and the markers are opaque, so the line looks continuous without any of it showing through.",
+          "The current step's title uses the brand text color, which Foundations publishes no name for. Flagged rather than annotated with an invented one."],
         render: () => <MarkerDoc /> },
 
       { id: "placement", title: "Text placement",
@@ -173,7 +173,7 @@
         render: () => <VerticalDoc /> },
 
       { id: "rail", title: "The rail",
-        prose: ["No marker at all: a 2px rule above the text, brand for the steps already reached and grey for the rest. It is the most compact of the set and the only one that survives at six or more steps horizontally, because it drops the markers that need room around them.",
+        prose: ["No marker at all: a 2px rule above the text, brand for the steps already reached and gray for the rest. It is the most compact of the set and the only one that survives at six or more steps horizontally, because it drops the markers that need room around them.",
           "Use it when the stepper is a progress indicator rather than a map \u2014 people can see how far along they are, but the rail does not invite them to click back."],
         render: () => <RailDoc /> },
 

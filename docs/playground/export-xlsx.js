@@ -25,7 +25,7 @@
     return zipLib;
   }
 
-  /* ---- Colour values: resolve the foundation CSS variables the way the
+  /* ---- Color values: resolve the foundation CSS variables the way the
      Playground preview does (:root aliases, then the theme's overrides). ---- */
   let ROOT = null;
   function rootVars() {
@@ -54,7 +54,7 @@
     }
     return v;
   }
-  /* Colours go into the workbook as hex (#RRGGBB, or #RRGGBBAA when translucent). */
+  /* Colors go into the workbook as hex (#RRGGBB, or #RRGGBBAA when translucent). */
   const h2 = (n) => Math.round(Math.min(255, Math.max(0, n))).toString(16).padStart(2, "0");
   function hex(v) {
     if (!v) return "";

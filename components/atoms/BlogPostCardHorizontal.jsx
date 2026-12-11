@@ -2,7 +2,7 @@ import React from "react";
 import { Badge } from "../data-display/Badge.jsx";
 
 /** Untitled UI PRO — Blog post card (horizontal) (internal). Side-by-side image + text variant. */
-export function BlogPostCardHorizontal({ image, category = "Design", title, excerpt, date = "20 Jan 2026", style = {}, ...rest }) {
+export function BlogPostCardHorizontal({ image, category = "Design", title, excerpt, date = "Jan 20, 2026", style = {}, ...rest }) {
   return (
     <div style={{ display: "flex", gap: 24, fontFamily: "var(--font-body)", ...style }} {...rest}>
       <div style={{ flex: "0 0 40%", aspectRatio: "16 / 10", borderRadius: "var(--radius-md-px)", background: image ? `center/cover no-repeat url(${image})` : "var(--colors-gray-light-mode-200)" }} />

@@ -97,7 +97,7 @@
     lead: "Four ways through a paged list, one component. Numbers when people jump around a short list, the toolbar when they work a long table and need to land on an exact page, compact when the table is narrow, simple when the list has no count worth showing. Give it a page total, or a row total and a page size, and it works the rest out.",
     sections: [
       { id: "numbers", title: "Numbers",
-        prose: ["Page one and the last page are always reachable, with the current page and its two neighbours between them and an ellipsis wherever the run breaks. The row narrows in the middle of a long list and widens at either end, because near the ends there is nothing to collapse.",
+        prose: ["Page one and the last page are always reachable, with the current page and its two neighbors between them and an ellipsis wherever the run breaks. The row narrows in the middle of a long list and widens at either end, because near the ends there is nothing to collapse.",
           "Every variant sits in the same frame — a hairline border, a 12px radius and 16px of padding — so the controls read as one unit under the thing they page rather than as loose links on the page.",
           "Previous and Next are plain text, not buttons. They sit at the edges of the row where nothing competes with them, and a button frame there would outweigh the numbers, which are the actual navigation."],
         render: () => <NumbersDoc /> },
@@ -116,10 +116,10 @@
     ],
     faqs: [
       { q: "Which variant should a table use?", a: "The toolbar, if the table is wide enough for it and people work through the data. Compact when the table sits in a panel. Numbers suit search results and card grids, where people scan and jump rather than work in order." },
-      { q: "Why does the numbered row change width?", a: "Because it always shows the first page, the last page and the current page's immediate neighbours, and near either end there is nothing to collapse into an ellipsis. A fixed-width row would mean padding the middle with pages nobody asked for." },
+      { q: "Why does the numbered row change width?", a: "Because it always shows the first page, the last page and the current page's immediate neighbors, and near either end there is nothing to collapse into an ellipsis. A fixed-width row would mean padding the middle with pages nobody asked for." },
       { q: "What does changing records per page do to the current page?", a: "Nothing, by design — the component reports the new size through <code>onPerPageChange</code> and leaves the decision to you. Most tables should reset to page one, since page 7 of 40 is not page 7 of 8." },
       { q: "Is the jump box validated?", a: "It accepts digits only and clamps to the range on Enter, so 0 lands on page one and 900 on the last page. Escape abandons what was typed and blurring reverts it — only Enter commits." },
-      { q: "How is it announced?", a: "The current chip carries <code>aria-current=\"page\"</code>, and every arrow in the toolbar has a label matching its tooltip. The jump box is labelled Page number." }
+      { q: "How is it announced?", a: "The current chip carries <code>aria-current=\"page\"</code>, and every arrow in the toolbar has a label matching its tooltip. The jump box is labeled Page number." }
     ]
   });
 })();

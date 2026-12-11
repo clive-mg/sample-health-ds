@@ -3,7 +3,7 @@ import { Badge } from "../data-display/Badge.jsx";
 import { Avatar } from "../data-display/Avatar.jsx";
 
 /** Untitled UI PRO — Blog post page header. Category, title, meta and author for an article. */
-export function BlogPostPageHeader({ category = "Design", title, readTime = "8 min read", date = "20 Jan 2026", author = "Olivia Rhye", initials = "OR", style = {}, ...rest }) {
+export function BlogPostPageHeader({ category = "Design", title, readTime = "8 min read", date = "Jan 20, 2026", author = "Olivia Rhye", initials = "OR", style = {}, ...rest }) {
   return (
     <header style={{ padding: "64px 32px 32px", maxWidth: 720, margin: "0 auto", fontFamily: "var(--font-body)", ...style }} {...rest}>
       <Badge color="brand" size="sm">{category}</Badge>

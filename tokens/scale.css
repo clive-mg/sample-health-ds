@@ -1,7 +1,7 @@
 /* Untitled UI PRO — px-unit scale aliases.
    The Figma Variables in fig-tokens.css are UNITLESS floats (e.g. --radius-md: 8).
    These aliases add ready-to-use px values so components can reference the scale
-   directly without calc(). Colour tokens keep their names in fig-tokens.css. */
+   directly without calc(). Color tokens keep their names in fig-tokens.css. */
 
 :root {
   /* Spacing (px) */

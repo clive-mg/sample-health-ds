@@ -8,7 +8,7 @@ user-invocable: true
 
 The documentation site is the authority for this system. **`docs-rules.md` is its
 distilled, binding form — read that file first, before designing or writing anything.**
-It restates every rule the DocSite publishes: Foundations (colour, type, spacing, radius,
+It restates every rule the DocSite publishes: Foundations (color, type, spacing, radius,
 shadow, icons) and the per-component contracts.
 
 Precedence, highest first:

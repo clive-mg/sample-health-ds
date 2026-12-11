@@ -83,7 +83,7 @@
 
       { id: "kinds", title: "Five situations",
         prose: ["The difference between a good empty state and a dead end is whether it says what happened and what to do. Name the emptiness in the title, give the reason in one line, and put the way out in the action — the same three moves each time, however the space came to be empty.",
-          "Only three of these five take a coloured icon. Gray is the default because most emptiness is ordinary: nothing has happened yet. Reach for brand, error or warning when the state carries a consequence."],
+          "Only three of these five take a colored icon. Gray is the default because most emptiness is ordinary: nothing has happened yet. Reach for brand, error or warning when the state carries a consequence."],
         render: () => <Preview className="align-stretch pad-lg"><Col>
           <Eg label="First run — nothing created yet">
             <EmptyState color="brand" icon={<Icon name="FilePlus02" />} title="No claims filed yet"
@@ -119,7 +119,7 @@
         </Col></Preview> },
 
       { id: "card", title: "Framed in a card",
-        prose: ["The bare empty state has no frame of its own — it centres itself in whatever space the parent gives it, which is what a table body or a dashboard panel already provides. Use the card variant only when the empty state has to hold its own edge on a plain page."],
+        prose: ["The bare empty state has no frame of its own — it centers itself in whatever space the parent gives it, which is what a table body or a dashboard panel already provides. Use the card variant only when the empty state has to hold its own edge on a plain page."],
         render: () => <Preview className="align-stretch pad-lg"><Col>
           <Eg label="Bare — the default">
             <EmptyState size="sm" icon={<Icon name="File02" />} title="No documents yet" actions={<Button size="sm">Upload</Button>}>
@@ -135,7 +135,7 @@
     ],
     faqs: [
       { q: "Does every empty state need an action?", a: "No. An action belongs there when the person can end the emptiness — file the first claim, clear the filter, retry the request. When they cannot, as with a permission they do not hold, the supporting line should name who can instead. A button that leads nowhere is worse than no button." },
-      { q: "Which colour should the icon be?", a: "Gray unless the state carries a consequence. Brand for a first run, because that state is an invitation. Error for something that failed. Warning for something blocked. Success is for a finished queue, not an empty one." },
+      { q: "Which color should the icon be?", a: "Gray unless the state carries a consequence. Brand for a first run, because that state is an invitation. Error for something that failed. Warning for something blocked. Success is for a finished queue, not an empty one." },
       { q: "Empty state or alert?", a: "An empty state stands where content would be and is the only thing in that space. An alert sits beside content that is already there. If the table has rows and something also went wrong, that is an alert." },
       { q: "How long should the supporting line be?", a: "One line at the width the size gives it — 320, 400 or 480px. If it needs two, the title is probably doing too little work." },
       { q: "What happened to EmptySearch and EmptyStateIllustration?", a: "Both were retired. <code>EmptySearch</code> was a no-results state that <code>EmptyState</code> already covers, and the concentric-ring illustration was never used in a screen. The five situations above replace both." }

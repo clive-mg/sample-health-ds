@@ -238,10 +238,10 @@
 
   /* ---------------- pages ---------------- */
   SH.registerPage("toggles", {
-    lead: "A toggle switches a single setting on or off, and the change takes effect immediately. The track is a switch button, so it answers to the pointer and to the keyboard: hover darkens it one step and focus draws a brand ring held off the track by a surface-coloured gap. Two sizes step the track, the knob and the label together.",
+    lead: "A toggle switches a single setting on or off, and the change takes effect immediately. The track is a switch button, so it answers to the pointer and to the keyboard: hover darkens it one step and focus draws a brand ring held off the track by a surface-colored gap. Two sizes step the track, the knob and the label together.",
     sections: [
       { id: "toggle", title: "Toggle",
-        prose: ["The control on its own. The track is a full-radius pill and the knob is the track height less a 2px inset on every side, so the knob size follows from the track rather than being set independently. Off and on are two surfaces of the same shape. Disabled is a lighter step of the same ramp rather than an opacity pass, so a disabled toggle still reads as on or off and keeps its own colour instead of bleeding whatever sits behind it."],
+        prose: ["The control on its own. The track is a full-radius pill and the knob is the track height less a 2px inset on every side, so the knob size follows from the track rather than being set independently. Off and on are two surfaces of the same shape. Disabled is a lighter step of the same ramp rather than an opacity pass, so a disabled toggle still reads as on or off and keeps its own color instead of bleeding whatever sits behind it."],
         render: () => <TogDoc sig="toggle" states={TOGGLE_STATES} rows={toggleRows} spec={toggleSpec} /> },
       { id: "toggle-text", title: "Toggle with label & hint",
         prose: ["Label and hint sit 8px right of the track and 2px apart, and they step with the size: 14/20 at sm, 16/24 at md. When a hint is present the track drops 2px so it aligns to the label's first line rather than the block."],

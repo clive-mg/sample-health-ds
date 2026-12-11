@@ -92,7 +92,7 @@
 .sh-tok-group-label { display: flex; align-items: baseline; gap: 10px; font-size: 18px; font-weight: 600; color: var(--colors-text-text-primary-900); margin: 0 0 10px; }
 .sh-tok-group-label small { font-size: 12px; font-weight: 500; color: var(--colors-text-text-quaternary-500); }
 
-/* Colour cell */
+/* Color cell */
 .sh-tok-color { display: flex; align-items: center; gap: 10px; }
 .sh-tok-dot { flex: 0 0 auto; width: 24px; height: 24px; border-radius: 6px; border: 1px solid var(--colors-border-border-secondary); }
 .sh-tok-hex { font-family: var(--font-mono); font-size: 12px; font-weight: 500; color: var(--colors-text-text-secondary-700); text-transform: uppercase; }

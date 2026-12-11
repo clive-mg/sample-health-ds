@@ -50,7 +50,7 @@ export function Pagination({
      latter is neutral 500, one ramp step from the enabled neutral 600, which read
      as barely off. Foundations publishes no icon-disabled semantic token, so this
      references the ramp directly and therefore does NOT invert in dark mode — a
-     Foundations gap, logged in typography-audit.md's sibling colour notes.
+     Foundations gap, logged in typography-audit.md's sibling color notes.
      Disabled label text is unchanged at color.text.disabled. */
   const ICON_OFF = "var(--colors-gray-light-mode-400)";
   const link = (dir) => {

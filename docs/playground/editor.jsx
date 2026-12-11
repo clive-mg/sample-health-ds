@@ -8,7 +8,7 @@
   const V = () => window.SHTheme.V2;
   const HEX = /^#[0-9a-f]{6}$/i;
   const CONTROLS = {
-    brand: { label: "Brand colour", group: "color", hint: "color.primary.600" },
+    brand: { label: "Brand color", group: "color", hint: "color.primary.600" },
     heading: { label: "Heading font", group: "font-h" },
     body: { label: "Body font", group: "font-b" },
     scale: { label: "Type scale", group: "type" },
@@ -49,7 +49,7 @@
       {children}
     </div>;
   }
-  /* Custom colour popover: always opens on HEX (the native picker's format can't be set from the page). */
+  /* Custom color popover: always opens on HEX (the native picker's format can't be set from the page). */
   const hexToHsv = (h) => { const n = parseInt(h.slice(1), 16), r = (n >> 16 & 255) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255, mx = Math.max(r, g, b), d = mx - Math.min(r, g, b);
     const hh = d === 0 ? 0 : mx === r ? ((g - b) / d + 6) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return { h: hh * 60, s: mx ? d / mx : 0, v: mx }; };
   const hsvToHex = ({ h, s, v }) => { const f = (k) => { const x = (k + h / 60) % 6; return v - v * s * Math.max(0, Math.min(x, 4 - x, 1)); }; return "#" + [f(5), f(3), f(1)].map((c) => Math.round(c * 255).toString(16).padStart(2, "0")).join(""); };
@@ -98,7 +98,7 @@
       return () => { document.removeEventListener("mousedown", down); document.removeEventListener("keydown", key); };
     }, [open]);
     const push = (n) => { setHsv(n); onChange(hsvToHex(n)); };
-    /* Keep the current hue when the new colour is grey/black/white, so the area doesn't jump to red. */
+    /* Keep the current hue when the new color is gray/black/white, so the area doesn't jump to red. */
     const setHex = (h, hueHint) => { const n = hexToHsv(h); push(n.s === 0 || n.v === 0 ? { ...n, h: hueHint != null ? hueHint : hsv.h } : n); };
     const drag = (el, fn) => (e) => {
       e.preventDefault();
@@ -126,7 +126,7 @@
             <span className="te-cp-knob" role="slider" tabIndex={0} aria-label="Hue" aria-valuemin={0} aria-valuemax={360} aria-valuenow={Math.round(hsv.h)} onKeyDown={nudge("h")} style={{ left: hsv.h / 3.6 + "%", top: "50%", background: "hsl(" + hsv.h + ",100%,50%)" }}></span>
           </div>
         </div>
-        <div className="te-seg2 te-cp-seg" role="radiogroup" aria-label="Colour format">{FMTS.map((f) => <button type="button" role="radio" key={f} aria-checked={fmt === f} className={fmt === f ? "on" : ""} onClick={() => setFmt(f)}>{f}</button>)}</div>
+        <div className="te-seg2 te-cp-seg" role="radiogroup" aria-label="Color format">{FMTS.map((f) => <button type="button" role="radio" key={f} aria-checked={fmt === f} className={fmt === f ? "on" : ""} onClick={() => setFmt(f)}>{f}</button>)}</div>
         {fmt === "HEX" ? <div className="te-cp-hex">
           <UI.Input size="sm" aria-label={label + " hex"} maxLength={7} value={txt != null ? txt : hex.toUpperCase()}
             onChange={(e) => { let v = e.target.value; if (v && v[0] !== "#") v = "#" + v; setTxt(v); if (HEX.test(v)) setHex(v.toLowerCase()); }} onBlur={() => setTxt(null)} />
@@ -294,7 +294,7 @@
       </div>
       <div className="te-b">
         {tab === "Basics" ? <React.Fragment>
-          <Ctl k="brand"><Hex label="Brand colour" value={t.st.brand} onChange={(v) => t.setColor("brand", v)} /></Ctl>
+          <Ctl k="brand"><Hex label="Brand color" value={t.st.brand} onChange={(v) => t.setColor("brand", v)} /></Ctl>
           <div className="te-fp-stack">
             <FontPick label="Heading font" value={t.st.heading} onChange={(f) => t.set("heading", f)} />
             <FontPick label="Body font" value={t.st.body} onChange={(f) => t.set("body", f)} />

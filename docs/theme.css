@@ -377,7 +377,7 @@
   .sh-tm-chips, .sh-tm-spec { margin-top: 0 !important; }
 }
 
-/* Colour picker beside the size toggle on badge diagrams */
+/* Color picker beside the size toggle on badge diagrams */
 .sh-tm-dots { display: inline-flex; gap: 6px; align-items: center; }
 .sh-tm-dots button { appearance: none; width: 18px; height: 18px; padding: 0; border-radius: 999px; cursor: pointer; border: 1px solid rgba(10,13,18,.12); box-shadow: 0 1px 2px rgba(10,13,18,.05); }
 .sh-tm-dots button.is-on { outline: 2px solid var(--colors-brand-600); outline-offset: 2px; }

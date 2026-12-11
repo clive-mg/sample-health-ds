@@ -16,15 +16,15 @@ const SIZES = {
   lg: { py: "xs", px: "lg", font: 14, line: "20px", weight: 600, gap: "sm", dot: 8, icon: 12 },
 };
 
-/* Colours come from the Foundations ramps: color.primary is --colors-brand-*,
+/* Colors come from the Foundations ramps: color.primary is --colors-brand-*,
    color.neutral is --colors-gray-light-mode-*, the rest carry their own name. */
 const RAMP = { brand: "brand", gray: "gray-light-mode" };
 const ramp = (color, step) => `var(--colors-${RAMP[color] || color}-${step})`;
 
 function palette(color) {
-  /* "white" is a colour like any other: a white fill, a neutral hairline and a
+  /* "white" is a color like any other: a white fill, a neutral hairline and a
      neutral label, so it can be picked wherever a tinted chip would clash. It
-     is the one colour built from semantic tokens, so it follows the theme. */
+     is the one color built from semantic tokens, so it follows the theme. */
   if (color === "white")
     return { bg: "var(--colors-background-bg-primary)", fg: "var(--colors-text-text-secondary-700)", bd: "var(--colors-border-border-primary)", dot: ramp("gray", "500"), cnt: ramp("gray", "100") };
   return { bg: ramp(color, "50"), fg: ramp(color, "700"), bd: ramp(color, "200"), dot: ramp(color, "500"), cnt: ramp(color, "100") };

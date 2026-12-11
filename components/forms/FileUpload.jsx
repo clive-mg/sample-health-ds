@@ -9,7 +9,7 @@ import { FileUploadItem } from "./FileUploadItem.jsx";
  * `files` and it renders a FileUploadItem per entry beneath the zone. The zone
  * wears the same label, help icon, hint and error line as Input, so an upload
  * field lines up with every other field in the form. Disabled is a lighter step
- * of each part rather than an opacity pass, so the zone keeps its own colour.
+ * of each part rather than an opacity pass, so the zone keeps its own color.
  */
 const sp = (k) => `var(--spacing-${k}-px)`;
 

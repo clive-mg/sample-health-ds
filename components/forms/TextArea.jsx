@@ -2,7 +2,7 @@ import React from "react";
 import { FieldHelpIcon } from "../atoms/FieldHelpIcon.jsx";
 
 /**
- * Untitled UI PRO — Textarea. Padding, radius, type and colour follow Input:
+ * Untitled UI PRO — Textarea. Padding, radius, type and color follow Input:
  * sm 8/12 over a 20px line, md 8/16 over a 24px line, with the 1px border as an
  * inset shadow. Height comes from `rows`; the handle resizes vertically only.
  */

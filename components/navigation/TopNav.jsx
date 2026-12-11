@@ -74,7 +74,7 @@ export function TopNav({
   /* Page inset halves when the bar is tight — both values are on the spacing scale. */
   const pad = contain ? 16 : tight ? 16 : inset;
   /* `contain`: each row keeps its full-bleed surface and hairline on an outer band;
-     its content centres inside the page container. */
+     its content centers inside the page container. */
   const boxed = contain ? { maxWidth: contain, marginLeft: "auto", marginRight: "auto", width: "100%", boxSizing: "border-box" } : null;
   const band = (shadow, inner) => contain ? <div style={{ boxShadow: shadow }}>{inner}</div> : inner;
 

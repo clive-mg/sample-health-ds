@@ -21,7 +21,7 @@
     md: { box: "20px", radius: ["radius.sm", "6px"], glyph: "16px", dot: "6.7px \u00b7 control \u00f7 3",
       label: ["style.body.lg", "Inter \u00b7 16/24 \u00b7 400"], hint: ["style.body.lg", "Inter \u00b7 16/24 \u00b7 400"] }
   };
-  /* Label and hint share one weight; colour carries the hierarchy. Line heights
+  /* Label and hint share one weight; color carries the hierarchy. Line heights
      are 20px at 14px — the control step, now also the Body Medium line. */
 
   const C = {
@@ -159,20 +159,20 @@
     lead: "Checkboxes let people select one or many options, or toggle a single setting. Two sizes step the control and its label; the box itself is a square with a stepped radius, and the checked and indeterminate states share one solid brand fill.",
     sections: [
       { id: "checkbox", title: "Checkbox",
-        prose: ["The control on its own, for table rows and other places where a nearby cell carries the meaning. Unchecked, it is a 1px border over the default surface; checked or indeterminate, the border gives way to a solid brand fill and the glyph is drawn in the on-brand text colour."],
+        prose: ["The control on its own, for table rows and other places where a nearby cell carries the meaning. Unchecked, it is a 1px border over the default surface; checked or indeterminate, the border gives way to a solid brand fill and the glyph is drawn in the on-brand text color."],
         render: () => <SelDoc kind="checkbox" /> },
       { id: "checkbox-text", title: "Checkbox with text",
-        prose: ["With a label, and optionally a line of hint text, the control aligns to the top of the text block and offsets by 2px so it sits on the label's optical centre line. Both lines are Regular 400; colour separates the label from its supporting text."],
+        prose: ["With a label, and optionally a line of hint text, the control aligns to the top of the text block and offsets by 2px so it sits on the label's optical center line. Both lines are Regular 400; color separates the label from its supporting text."],
         render: () => <SelDoc kind="checkbox" text /> }
     ]
   });
 
   SH.registerPage("radio-buttons", {
     h1: "Radio button components",
-    lead: "Radio buttons let people choose a single option from a set. They take the same two sizes, spacing and type as checkboxes; only the shape and the selected glyph differ — a full-radius control with a centred dot one third of its width.",
+    lead: "Radio buttons let people choose a single option from a set. They take the same two sizes, spacing and type as checkboxes; only the shape and the selected glyph differ — a full-radius control with a centered dot one third of its width.",
     sections: [
       { id: "radio", title: "Radio button",
-        prose: ["The control on its own. Unchecked, it is a 1px border over the default surface; checked, it takes the solid brand fill with a centred dot in the on-brand text colour."],
+        prose: ["The control on its own. Unchecked, it is a 1px border over the default surface; checked, it takes the solid brand fill with a centered dot in the on-brand text color."],
         render: () => <SelDoc kind="radio" /> },
       { id: "radio-text", title: "Radio button with text",
         prose: ["Label and hint text follow the checkbox exactly: an 8px gap from the control, 2px between the two lines, and the control offset 2px from the top of the text block."],

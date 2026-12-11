@@ -44,7 +44,7 @@
   const CARE = [
     { title: "How do I book an appointment?", supportingText: "Scheduling", content: "Open the practice from your dashboard and pick a slot. You will get a confirmation by email and a reminder the day before." },
     { title: "Where do my test results appear?", supportingText: "Records", content: "Results post to the record they belong to as soon as the lab releases them, and the care team is notified at the same time." },
-    { title: "Which insurers are in network?", supportingText: "Billing", content: "Your plan's network is listed under Billing. Anything outside it needs prior authorisation before the visit." }
+    { title: "Which insurers are in network?", supportingText: "Billing", content: "Your plan's network is listed under Billing. Anything outside it needs prior authorization before the visit." }
   ];
 
   /* ---------------- anatomy ---------------- */
@@ -131,9 +131,9 @@
     </Preview>;
   }
 
-  /* ---------------- behaviour ---------------- */
+  /* ---------------- behavior ---------------- */
   const MODES = [{ id: "single", label: "One at a time" }, { id: "multiple", label: "Several" }];
-  function BehaviourDoc() {
+  function BehaviorDoc() {
     const [m, setM] = React.useState("single");
     return <Preview className="align-stretch pad-lg"><div style={{ display: "flex", flexDirection: "column", gap: "var(--spacing-3xl-px)", width: "100%" }}>
       <Seg label="Open" options={MODES} value={m} onChange={setM} />
@@ -145,7 +145,7 @@
   const RICH = [
     {
       title: "What does the plan cover?",
-      supportingText: "Updated 4 August 2026",
+      supportingText: "Updated August 4, 2026",
       content: <div style={{ display: "flex", flexDirection: "column", gap: "var(--spacing-xl-px)" }}>
         <span>Consultations, diagnostics and prescriptions are covered in full at in-network practices. Out-of-network visits are reimbursed at 60% once the deductible is met.</span>
         <div style={{ display: "flex", gap: "var(--spacing-md-px)", flexWrap: "wrap" }}>
@@ -155,7 +155,7 @@
         <div><Button size="sm" hierarchy="secondary">Download summary</Button></div>
       </div>
     },
-    { title: "How do I add a dependent?", content: "Dependents can be added within 30 days of a qualifying event. Outside that window, wait for open enrolment." },
+    { title: "How do I add a dependent?", content: "Dependents can be added within 30 days of a qualifying event. Outside that window, wait for open enrollment." },
     { title: "Claims history", supportingText: "Available from 1 September", content: "Nothing to show yet.", disabled: true }
   ];
   function ContentDoc() {
@@ -181,21 +181,21 @@
         prose: ["A chevron that rotates is the default and reads as \u201cthere is more below\u201d. Plus and minus is firmer about the state and suits a long list someone will scan rather than read. Putting the chevron before the title makes the list look like a tree, which is right for nested navigation and wrong for an FAQ."],
         render: () => <IndicatorDoc /> },
 
-      { id: "behaviour", title: "One panel or several",
+      { id: "behavior", title: "One panel or several",
         prose: ["By default opening a panel shuts the one before it, so the page never grows under the pointer. Set multiple when the panels are short and people will want to compare them, or when the accordion is a set of filters rather than a set of answers.",
           "Pressing the open header shuts it, in both modes. defaultOpen takes an index, or a list of indices when multiple is set \u2014 pass null to start with everything shut."],
-        render: () => <BehaviourDoc /> },
+        render: () => <BehaviorDoc /> },
 
       { id: "content", title: "What an item holds",
         prose: ["A panel takes any content: paragraphs, badges, a form, a button. Supporting text sits under the title and stays visible whether the panel is open or shut, which is where a date, a category or a count belongs.",
-          "A disabled item is a header nobody can open \u2014 the text and glyph drop to the disabled colour and the row loses its hover. Use it for content that exists but is not ready, not for content someone is not allowed to see."],
+          "A disabled item is a header nobody can open \u2014 the text and glyph drop to the disabled color and the row loses its hover. Use it for content that exists but is not ready, not for content someone is not allowed to see."],
         render: () => <ContentDoc /> }
     ],
     faqs: [
       { q: "Which container should I use?", a: "Dividers unless something else in the layout argues otherwise: it is the quietest and the one that scales to a page of questions. Reach for cards when each item is an object rather than a question." },
       { q: "Can more than one panel be open?", a: "Yes, with <code>multiple</code>. Off by default so the page does not grow under the pointer." },
       { q: "Does it animate?", a: "The panel animates its height over 220ms and the chevron rotates with it. Plus and minus swap instead of rotating." },
-      { q: "How is it announced?", a: "Each header is a <code>button</code> carrying <code>aria-expanded</code> and <code>aria-controls</code>; each panel is a <code>region</code> labelled by its header. The indicator is decorative and hidden from assistive tech." },
+      { q: "How is it announced?", a: "Each header is a <code>button</code> carrying <code>aria-expanded</code> and <code>aria-controls</code>; each panel is a <code>region</code> labeled by its header. The indicator is decorative and hidden from assistive tech." },
       { q: "Is it keyboard accessible?", a: "Tab moves between headers, Enter or Space toggles the panel, and the focused header takes a 2px inset focus ring." }
     ]
   });

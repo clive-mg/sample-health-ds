@@ -10,7 +10,7 @@ import { CloseButton } from "../buttons/CloseButton.jsx";
  *  banner — a full-width band pinned across the top of a page, its content
  *           constrained to the page width.
  *
- * Colours come from the Foundations layer. The neutral alert uses semantic
+ * Colors come from the Foundations layer. The neutral alert uses semantic
  * surface/border tokens, so it flips with the theme; the status alerts take
  * ramp steps (color.<status>.50 / .200), which are declared once in :root and
  * therefore keep their light-mode value on a dark surface.

@@ -45,7 +45,7 @@
     return "#" + rgb.map((v) => Math.round(Math.min(1, Math.max(0, toSrgb(Math.min(1, Math.max(0, v))))) * 255).toString(16).padStart(2, "0")).join("");
   }
 
-  /* Base colour lands on step 600 — the step primary buttons and brand fills use. */
+  /* Base color lands on step 600 — the step primary buttons and brand fills use. */
   function brandRamp(hex) {
     const { L, C, H } = hexToOklch(hex);
     const light = { 25: .985, 50: .97, 100: .935, 200: .885, 300: .81, 400: .72 };
@@ -86,7 +86,7 @@
     { key: "card", label: "Card background", token: "color.surface.default", sem: true },
     { key: "surface", label: "Surface", token: "color.surface.canvas", sem: true }
   ];
-  /* Semantic colours (light mode only). Related tokens are mixed from the three inputs. */
+  /* Semantic colors (light mode only). Related tokens are mixed from the three inputs. */
   const mixHex = (a, b, t) => { const x = hexToRgb(a), y = hexToRgb(b); return "#" + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, "0")).join(""); };
   const lum = (h) => { const c = hexToRgb(h).map((v) => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
   const contrast = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
@@ -239,7 +239,7 @@
   const HEADINGS = (sel) => "\n" + sel + " :is(h1,h2,h3,h4,h5,h6){font-family:var(--font-display)}";
   /* Theme logo (st.logo = { light, dark }): replaces the Sample Health logo in templates.
      Nav logos are <img alt="Sample Health">; the white ones sit on brand or dark bars and take `dark`.
-     The footer logo is a masked <span> or an inline <svg>, both role="img" aria-label="Sample Health"; it takes `light` in its own colours.
+     The footer logo is a masked <span> or an inline <svg>, both role="img" aria-label="Sample Health"; it takes `light` in its own colors.
      Paths are relative to the docs site root. */
   function logoCss(t, sel) {
     const lg = t && t.v === 2 && t.st && t.st.logo;

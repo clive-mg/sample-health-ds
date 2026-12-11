@@ -18,7 +18,7 @@
 window.SH_TOKENS = (function () {
   const FONT_URL = 'https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,400..700;1,400..700&display=swap';
 
-  /* ---------------- Colour ramps (hex, from tokens/*.css) ---------------- */
+  /* ---------------- Color ramps (hex, from tokens/*.css) ---------------- */
   const RAMPS = {
     brand:  ["#F5FAFF","#EFF8FF","#D1E9FF","#B2DDFF","#84CAFF","#53B1FD","#2E90FA","#1570EF","#175CD3","#1849A9","#194185","#102A56"],
     grayBlue:["#FCFCFD","#F8F9FC","#EAECF5","#D5D9EB","#B3B8DB","#717BBC","#4E5BA6","#3E4784","#363F72","#293056","#101323","#0D0F1C"],

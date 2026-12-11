@@ -4,7 +4,7 @@
 
 This is the distilled, binding form of the documentation site (`DocSite.html`).
 The DocSite is the authority for this system, in full and without exception:
-Foundations (colour, type, spacing, radius, shadow, icons) and every per-component
+Foundations (color, type, spacing, radius, shadow, icons) and every per-component
 contract. This file restates it so a consuming project does not have to parse
 40 page modules to find the rules.
 
@@ -83,7 +83,7 @@ stay the single source of truth.
 
 ### Layout
 
-Pages centre their content in one responsive container: 100% below 1200px, with 16px
+Pages center their content in one responsive container: 100% below 1200px, with 16px
 padding each side (Small, `breakpoint.sm` ≥992, is still 100%), then 1140 (Medium,
 `breakpoint.md` ≥1200) and 1320px (Large, `breakpoint.lg` ≥1400) —
 `container.maxWidth.md`, `container.maxWidth.lg`. Max widths include the 16px
@@ -92,9 +92,9 @@ viewport), `margin: 0 auto`, inline padding `var(--container-gutter-px)`. Header
 and footer share the container; header and footer backgrounds stay full-bleed
 (`TopNav contain="var(--container-max-width)"`).
 
-### Colour
+### Color
 
-Colours are named by the **Foundations layer only** — the tokens the Colors page
+Colors are named by the **Foundations layer only** — the tokens the Colors page
 publishes. Ramps are `color.primary.*`, `color.neutral.*`, `color.success.*`,
 `color.error.*`, `color.warning.*`, `color.info.*`, at steps 25–950. **Brand is
 `color.primary`; gray is `color.neutral`.** Semantics are `color.surface.*`,
@@ -138,8 +138,8 @@ Line icons only, the whole icon language — ~2,396 glyphs on a 24×24 grid, pai
 
 ### Gaps — do not fill them with an invented token
 
-Foundations publishes no accent ramp, no semantic presence colour, no semantic
-status-fill for progress, no semantic brand text colour for a current step, no semantic
+Foundations publishes no accent ramp, no semantic presence color, no semantic
+status-fill for progress, no semantic brand text color for a current step, no semantic
 hover for a filled surface, and no border-width, z-index or motion tokens. Typed date
 entry does not exist. In each case the DocSite flags the gap rather than naming
 something that is not there. Do the same, and raise it.
@@ -167,7 +167,7 @@ paper over with a component-layer alias.
 ### Badge · BadgeGroup
 
 Two shapes, three sizes — sm (`spacing.xxs`/`spacing.md`), md (`spacing.xxs`/`spacing.lg`),
-lg (`spacing.xs`/`spacing.lg`) — and six colours: white, gray, brand, error, warning,
+lg (`spacing.xs`/`spacing.lg`) — and six colors: white, gray, brand, error, warning,
 success. Every tinted chip takes the same three steps from its ramp: **50 fill, 200
 border, 700 label and dot**; white takes `color.surface.default`, `color.border.default`,
 `color.text.secondary`. A `count` renders in its own chip one step darker (100). Weight
@@ -177,7 +177,7 @@ height and the 1px border.
 BadgeGroup: two themes — light (white + hairline, for the page background) and gray
 (`color.neutral.50`, for a white card). Padding is deliberately asymmetric,
 `spacing.xs` leading and `spacing.lg` trailing. The leading pill is always a pill Badge
-and takes any badge colour.
+and takes any badge color.
 
 ### Avatar
 
@@ -198,7 +198,7 @@ Panel hangs 8px below the trigger, padded 4px so the first and last items clear 
 corners, minimum 240px, on the lg shadow. Every item is **36px** — 8px block padding on
 a 20px line, the same rung as a small button. Six item states, and hover is not focus:
 hover fills the surface, focus draws the ring. Selected is a brand-tinted surface plus a
-semibold label; disabled drops to the disabled text colour and takes no hover.
+semibold label; disabled drops to the disabled text color and takes no hover.
 An item should not be both selected and destructive. Group with an uppercase 12px
 heading **or** a divider, never a heading directly under a divider. `align="right"` keeps
 a row-triggered menu inside its table. `open` pins it for a screenshot.
@@ -212,27 +212,27 @@ no height and the padding tokens stay authoritative: 8/16 over a 24px line gives
 `helpText` puts a 16px question-mark glyph 6px past the label, after the required
 asterisk, revealing its tooltip on hover **and** keyboard focus; the field itself does not
 change. Hover swaps the fill; focus moves the border to brand and adds a soft brand ring.
-Error recolours the border and hint only — fill and padding hold — and focus keeps the
+Error recolors the border and hint only — fill and padding hold — and focus keeps the
 error border with an error ring.
 
-Select reuses the field exactly; only the trailing chevron and the placeholder colour
+Select reuses the field exactly; only the trailing chevron and the placeholder color
 distinguish it. Its menu sits 4px below the field with a 4px inset frame, and the
 selected option takes the brand tint and the bold step of its type style — **no check
 mark**. Multiselect reports a count rather than a value, gives each option a 20px
 checkbox, reads indeterminate on the All row while only some are chosen, and clears from
 the footer.
 
-Textarea is the same field grown: identical padding, radius, type, colour and inset
+Textarea is the same field grown: identical padding, radius, type, color and inset
 border. Height comes from `rows`, not a token, and it resizes vertically only.
 
 ### Checkbox · Radio
 
 Two sizes, sm 16px and md 20px. Unchecked is a 1px border over the default surface;
 checked or indeterminate replaces the border with a solid brand fill and draws the glyph
-in the on-brand text colour. Checkbox is a square with a stepped radius; radio is
-full-radius with a centred dot one third of its width. Label and hint are both Regular
-400 and separated by colour, 8px from the control, 2px apart, with the control offset 2px
-from the top of the text block so it sits on the label's optical centre.
+in the on-brand text color. Checkbox is a square with a stepped radius; radio is
+full-radius with a centered dot one third of its width. Label and hint are both Regular
+400 and separated by color, 8px from the control, 2px apart, with the control offset 2px
+from the top of the text block so it sits on the label's optical center.
 
 ### Toggle
 
@@ -240,7 +240,7 @@ Two sizes: 36×20 and 44×24. The track is a full-radius pill and the knob is th
 height less a 2px inset on every side — **never set independently**. Label and hint sit
 8px right of the track, 2px apart, stepping 14/20 at sm and 16/24 at md; when a hint is
 present the track drops 2px to align with the label's first line. Hover darkens one step;
-focus draws a brand ring held off the track by a surface-coloured gap. Disabled is a
+focus draws a brand ring held off the track by a surface-colored gap. Disabled is a
 lighter step of the same ramp, not an opacity pass. The track is a button with
 `role="switch"` and `aria-checked`, toggling on space or enter.
 
@@ -255,10 +255,10 @@ alongside your own focus state. An icon-only button needs one to name its action
 
 ### FeaturedIcon
 
-Two parts and no third: a square chip with a glyph centred at half its size — 40/20,
+Two parts and no third: a square chip with a glyph centered at half its size — 40/20,
 64/32, 80/40. The chip is sized, not padded, so there is no padding token. One treatment:
-**50 fill, 600 glyph** from the colour's own ramp; the neutral chip adds a
-`color.border.default` hairline because its fill is the canvas colour. Five colours.
+**50 fill, 600 glyph** from the color's own ramp; the neutral chip adds a
+`color.border.default` hairline because its fill is the canvas color. Five colors.
 `shape` swaps one radius token — circles for people, status and messages, squares for
 files and objects. Both steps are ramp variables, so a chip does not invert in dark mode.
 
@@ -269,7 +269,7 @@ of the track, or 8px under its right edge at full width, in 14px regular seconda
 Status fills (success, warning, error) are for progress that carries a verdict — used
 sparingly, and they are ramp steps that do not invert. The track never changes.
 
-Circles come in 64, 80, 120 and 160px with an 8px stroke. The centred label is a
+Circles come in 64, 80, 120 and 160px with an 8px stroke. The centered label is a
 type-scale step, never a fraction of the diameter: 12/700, then 16, 24 and 30 at 600.
 The half gauge is the same ring as a 180° arc in a box half as tall. Both carry
 `role="progressbar"` with `aria-valuenow/min/max`.
@@ -278,7 +278,7 @@ Bar inline, circle when the percentage itself is the content.
 
 ### Slider
 
-An 8px track with a 24px handle centred on it — a white surface with a 1.5px brand
+An 8px track with a 24px handle centered on it — a white surface with a 1.5px brand
 border and the sm shadow. Hover, focus and drag light the same brand halo; only the
 cursor changes. Pointer-down moves focus to the handle so a drag can finish on the
 keyboard: arrows move one step, PageUp/PageDown ten, Home/End the bounds. Disabled is an
@@ -296,7 +296,7 @@ and follow the table's body size; cells are `style.body.md.regular`. Density is 
 difference between the sizes: sm pads rows 8px for 36px rows, md 16px for 52px rows,
 against the same 20px line, with header padding stepping 8px and 12px. Rows separate by a
 1px divider **or** an alternating fill — never both; hover sits one step darker than the
-fill so it reads on either. Sorting emphasises the active header, not the column. The
+fill so it reads on either. Sorting emphasizes the active header, not the column. The
 footer is a separate band. Row actions end three ways: link buttons when the row can carry
 labels, icon buttons with tooltips when the column must stay narrow, an overflow menu once
 there are more than three actions or one is destructive. Empty, first-run and error bodies
@@ -322,7 +322,7 @@ A count follows the label 8px behind in 12/18 medium, the only place a tab drops
 the count always sits one ramp rung above the chip beneath it so the pill keeps an edge:
 `color.neutral.200` at rest, `color.neutral.300` on hover, and `color.neutral.500` with a
 `color.text.on.brand` label when selected. A leading icon inherits
-the label colour and is hidden from assistive tech. The tablist is one tab stop: arrows
+the label color and is hidden from assistive tech. The tablist is one tab stop: arrows
 move selection, Home/End jump, disabled tabs are skipped, and the focus ring is
 keyboard-only. A `tablist` is single-select by ARIA — a multi-select filter row is a group
 of toggle controls, not tabs, and needs its own component.
@@ -351,18 +351,18 @@ utility strip carries locale, contact, help and auth — never a destination.
 
 ### Modal
 
-A dialogue is a sentence and a choice, always **480px**, with no hairlines to separate
+A dialog is a sentence and a choice, always **480px**, with no hairlines to separate
 anything, and at most one field — two means a content modal. A content modal is a working
 surface: fixed header and footer separated by a hairline, scrolling body, four widths
 (480, 640, 800, 1024) or fullscreen. Both use 24px padding. The scrim is
 `color.surface.overlay` at 70% with no blur; fullscreen drops it, along with the radius
-and the inset. Centre a panel when the task interrupts; slide it out from the right when
+and the inset. Center a panel when the task interrupts; slide it out from the right when
 the task sits beside the page — full height, square corners, same four widths, no
 fullscreen step. Below 640px every content modal becomes a fullscreen sheet and action
 buttons stack primary on top. Escape, the close button and the scrim all dismiss; opt out
 with `dismissOnScrim={false}` and `showClose={false}`. The featured icon carries the tone —
 brand routine, error destructive, warning reversible bulk, success already done — and a
-dialogue with nothing to signal is better with no icon. Count the inputs to choose.
+dialog with nothing to signal is better with no icon. Count the inputs to choose.
 There is no `Drawer`; use `position="right"`.
 
 ### Alert
@@ -381,7 +381,7 @@ width. Status tints are ramp steps and do not invert.
 Bottom-right, 24px from each edge, above everything else — the position is fixed for the
 whole product. Eight seconds, with a progress bar at the foot; the countdown pauses while
 the pointer is over the stack. Three are visible, newest in front, the rest queue and do
-not start ageing until they reach the front. Two link actions is the ceiling. A toast
+not start aging until they reach the front. Two link actions is the ceiling. A toast
 reports something that already happened; a condition that persists is an inline alert.
 
 ### Accordion
@@ -396,25 +396,25 @@ to `color.neutral.100` — a ramp step that does not invert, flagged rather than
 with a name that does not exist. One panel at a time by default; `multiple` for short
 comparable panels or a filter set. `defaultOpen` takes an index, a list, or null. The
 panel animates height over 220ms. Each header is a button with `aria-expanded` and
-`aria-controls`, each panel a region labelled by its header, the indicator decorative;
+`aria-controls`, each panel a region labeled by its header, the indicator decorative;
 the focused header takes a 2px inset ring.
 
 ### Breadcrumbs
 
-A crumb per level, shallowest first, labelled with the name of the level. Every level but
+A crumb per level, shallowest first, labeled with the name of the level. Every level but
 the last is a link; the last is the current page, so it is plain text carrying
 `aria-current="page"`. Chevron by default; the slash is for trails that read as a path.
 Past four levels the middle collapses behind a … menu — the first and last crumbs always
 survive. Labels truncate at 200px rather than wrapping, and the trail never wraps: lower
 `maxItems` for a page that does not fit. No Home crumb; the top-level section comes first.
-The whole trail sits in a `nav` labelled Breadcrumb.
+The whole trail sits in a `nav` labeled Breadcrumb.
 
 ### Date pickers
 
 One calendar surface, three ways to ask. `DatePicker` for one date, `DateRangePicker` for a
 span picked or presetted on a calendar, `DateRangeFields` when the two ends are known facts
 or the column is too narrow for a two-month popover. The calendar renders six week rows
-whatever the month, so the panel never changes height, filling the edges with neighbouring
+whatever the month, so the panel never changes height, filling the edges with neighboring
 days — muted but selectable; outside `minDate`/`maxDate` is not. Today carries a dot under
 its number; the selected day is a brand-filled circle. A single date commits on click. A
 range is a draft until **Apply** — Cancel restores what the field held. The field pair is
@@ -431,9 +431,9 @@ Four parts every time: an icon, a title naming the emptiness, one line explainin
 the action that ends it. Three sizes — sm in a panel, md for a section, lg when the empty
 state is the page — with the supporting line at 320, 400 or 480px. An action belongs there
 only when the person can end the emptiness; when they cannot, name who can in the
-supporting line. Icon colour: gray by default because most emptiness is ordinary, brand
+supporting line. Icon color: gray by default because most emptiness is ordinary, brand
 for a first run, error for a failure, warning for something blocked; success is for a
-finished queue, not an empty one. The bare state centres itself in whatever space the
+finished queue, not an empty one. The bare state centers itself in whatever space the
 parent gives it — use the card variant only when it must hold its own edge. An empty state
 stands where content would be; if there are rows and something also went wrong, that is an
 alert. `EmptySearch` and `EmptyStateIllustration` are retired.
@@ -441,7 +441,7 @@ alert. `EmptySearch` and `EmptyStateIllustration` are retired.
 ### FileUpload
 
 A dropzone that owns its list. Five zone states, and drag-over is the only one that tints
-the whole zone. Disabled is a lighter step of each part, not an opacity pass. Labelled, the
+the whole zone. Disabled is a lighter step of each part, not an opacity pass. Labeled, the
 zone matches Input and Select exactly — label, asterisk, help icon, error line below.
 Rows carry queued, uploading, complete, failed and rejected; only the two in-flight states
 draw a progress bar. Rejected never left the browser and offers only removal with the
@@ -455,7 +455,7 @@ what you pass back. Long names truncate.
 Four variants in one frame — a hairline border, 12px radius, 16px padding: numbers for
 scanning and jumping, the toolbar for a table someone works through, compact for a narrow
 column, simple where the total is unknown or not worth the space. Numbers always show the
-first page, the last page and the current page's two neighbours, with an ellipsis where
+first page, the last page and the current page's two neighbors, with an ellipsis where
 the run breaks, so the row changes width near the ends. Previous and Next are plain text,
 not buttons. The toolbar adds a record count, first/last arrows and a jump box that takes
 digits and clamps on Enter — Escape abandons, blurring reverts, only Enter commits. Every
@@ -473,14 +473,14 @@ invert in dark mode. A Foundations gap to raise, not to alias around.
 
 Four marker types — dot, number, featured icon, and the rail with no marker at all — three
 text placements and both orientations. Complete is a filled brand circle with a check,
-current is a 2px `color.primary.600` ring with a dot, upcoming is a grey ring. The
+current is a 2px `color.primary.600` ring with a dot, upcoming is a gray ring. The
 connector runs between markers only, never a stub before the first or after the last, and
 markers are opaque so the line reads continuous. Four steps fit horizontally with text
 below, five at a squeeze; past that go vertical or use the rail. Error and disabled are set
 per step and override the derived state: an error step turns marker and text error red and
 is always clickable, wherever it sits; a disabled step never becomes a button. Upcoming
 steps are inert — people go back, not ahead. The list is an `ol` with `aria-current="step"`
-and a decorative connector. The current step's title uses a brand text colour Foundations
+and a decorative connector. The current step's title uses a brand text color Foundations
 publishes no name for, flagged rather than annotated with an invented one.
 
 ### Registered but not in the sidebar

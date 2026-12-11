@@ -92,7 +92,7 @@
       { q: "Breadcrumbs or tabs?", a: "Breadcrumbs move you <em>up</em> a hierarchy you descended into. Tabs move you <em>across</em> views of the same thing. A page can carry both — the trail above the title, the tabs below it." },
       { q: "Should the trail include the home page?", a: "No. Sample Health puts the top-level section first — Claims, Coverage, Members. A home crumb spends a level on a destination the product logo already provides." },
       { q: "What happens on a narrow screen?", a: "The trail does not wrap: crumbs truncate at 200px and the middle collapses behind the … menu. If four levels still do not fit, lower <code>maxItems</code> for that page rather than letting the trail run off the edge." },
-      { q: "Is it keyboard reachable?", a: "Yes. Each crumb is a link in one tab sequence, the … is a button, and the menu closes on <code>Escape</code>. The whole trail sits in a <code>nav</code> labelled Breadcrumb." }
+      { q: "Is it keyboard reachable?", a: "Yes. Each crumb is a link in one tab sequence, the … is a button, and the menu closes on <code>Escape</code>. The whole trail sits in a <code>nav</code> labeled Breadcrumb." }
     ]
   });
 })();

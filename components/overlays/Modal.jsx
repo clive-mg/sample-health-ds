@@ -5,13 +5,13 @@ import { FeaturedIcon } from "../feedback/FeaturedIcon.jsx";
 /**
  * Sample Health — Modal. Two kinds on one component.
  *
- * variant="dialogue" is the fixed 480px decision box: icon, title, a sentence
+ * variant="dialog" is the fixed 480px decision box: icon, title, a sentence
  * or two, a pair of actions. It has no dividers and no size prop, because a
- * dialogue that needs to be resized is a content modal.
+ * dialog that needs to be resized is a content modal.
  *
  * variant="content" is the working surface: a header bar, a scrolling body and
  * an optional footer, at 480 / 640 / 800 / 1024 or fullscreen. position="right"
- * turns the same panel into a slide-out; fullscreen is centre-only, so a right
+ * turns the same panel into a slide-out; fullscreen is center-only, so a right
  * slide-out clamps to xl.
  *
  * Padding, gaps and radius come from the spacing scale. Fullscreen drops the
@@ -38,7 +38,7 @@ function useNarrow(px = 640) {
 export function Modal({
   open = true,
   onClose,
-  variant = "dialogue",
+  variant = "dialog",
   size = "md",
   position = "center",
   icon = null,
@@ -82,7 +82,7 @@ export function Modal({
 
   const content = variant === "content";
   const right = content && position === "right";
-  /* Fullscreen is centre-only; a right slide-out takes the widest fixed step. */
+  /* Fullscreen is center-only; a right slide-out takes the widest fixed step. */
   const full = content && !right && (size === "full" || (narrow && content));
   const sheet = content && narrow;
   const width = !content ? SIZES.sm : full ? "100%" : SIZES[size === "full" ? "xl" : size] || SIZES.md;

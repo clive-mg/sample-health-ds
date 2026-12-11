@@ -20,7 +20,7 @@
   SH.registerPage("layout", {
     h1: "Layout",
     wide: true,
-    lead: "Every page template centres its content in one responsive container. The container fills the viewport below 1200px, with 16px of padding on each side, then steps to a fixed max-width at each breakpoint. Header, main content and footer share the same container, so their edges line up; the header and footer backgrounds stay full-bleed.",
+    lead: "Every page template centers its content in one responsive container. The container fills the viewport below 1200px, with 16px of padding on each side, then steps to a fixed max-width at each breakpoint. Header, main content and footer share the same container, so their edges line up; the header and footer backgrounds stay full-bleed.",
     sections: [
       { id: "breakpoints", title: "Breakpoints",
         render: () => <Table columns={BP_COLS} data={BPS} /> },

@@ -167,7 +167,7 @@
     lead: "One calendar surface, three ways to ask for a date. A single picker fills one field from one month. A range picker fills one field from two months, with presets and an Apply step. A start and end pair asks for the two ends separately, the way the rest of a form asks for anything else.",
     sections: [
       { id: "calendar", title: "Calendar",
-        prose: ["The calendar is the surface all three pickers open. It renders six week rows whatever the month, so the panel never changes height as you page through the year, and fills the leading and trailing rows with the neighbouring months' days. Today carries a dot under its number; the selected day is a brand-filled circle.",
+        prose: ["The calendar is the surface all three pickers open. It renders six week rows whatever the month, so the panel never changes height as you page through the year, and fills the leading and trailing rows with the neighboring months' days. Today carries a dot under its number; the selected day is a brand-filled circle.",
           "It is also usable on its own, inline, where a date is the whole question rather than one field in a form."],
         render: () => <CalendarDoc /> },
 
@@ -216,7 +216,7 @@
       { q: "Why does the range picker have an Apply button when the single picker does not?", a: "A single date is complete the moment it is clicked. A range is not complete until both ends are set, so committing on click would push a half-picked value into the form. Apply is the commit; Cancel restores the previous range." },
       { q: "Can someone type a date instead?", a: "Not yet. The trigger is a button, not a text input — it takes the Input field's construction, but nothing typed. Typed entry with parsing and masking is a gap; raise it before shipping a form where people arrive with the date already in hand." },
       { q: "What works from the keyboard?", a: "The grid takes a single tab stop. Arrow keys move a day at a time, up and down move a week, <code>Home</code> and <code>End</code> jump to the ends of the week, <code>PageUp</code> and <code>PageDown</code> move a month — paging the view when the focused day falls outside it. <code>Enter</code> or <code>Space</code> selects, <code>Escape</code> closes the popover." },
-      { q: "What about dark mode?", a: "The selection fill, the in-range band, hover and every surface and text colour are semantic tokens, so they flip with the theme. The focus ring is <code>color.primary.50</code>, a ramp step, which is declared once and keeps its light-mode value on a dark surface." },
+      { q: "What about dark mode?", a: "The selection fill, the in-range band, hover and every surface and text color are semantic tokens, so they flip with the theme. The focus ring is <code>color.primary.50</code>, a ramp step, which is declared once and keeps its light-mode value on a dark surface." },
       { q: "Where did the Calendars page go?", a: "Here. The calendar and the pickers were documented apart while they were the same surface twice; <code>#/calendars</code> now lands on this page." }
     ]
   });

@@ -49,8 +49,8 @@ This settles two components of item 1. The rest of the list is untouched.
 `Checkbox` and `RadioButton` were part of the 14px / Medium 500 group in item 1.
 Both are resolved, and the call for item 1 is **Regular 400**:
 
-- `forms/Checkbox.jsx`, `forms/RadioButton.jsx` — the label moves from **500 to 400** at 14px (`sm`) and 16px (`md`), and its colour from `color.text.secondary` to `color.text.primary` so the darker value carries the hierarchy the weight used to.
-- Hint text was already 400. Label and hint now share one weight and are told apart by colour alone: the hint moves from `color.text.tertiary` to `color.text.quaternary` (#717680, 4.6:1 on the default surface — the lightest step that still clears AA for body text).
+- `forms/Checkbox.jsx`, `forms/RadioButton.jsx` — the label moves from **500 to 400** at 14px (`sm`) and 16px (`md`), and its color from `color.text.secondary` to `color.text.primary` so the darker value carries the hierarchy the weight used to.
+- Hint text was already 400. Label and hint now share one weight and are told apart by color alone: the hint moves from `color.text.tertiary` to `color.text.quaternary` (#717680, 4.6:1 on the default surface — the lightest step that still clears AA for body text).
 - Line heights stay 20px at 14px and 24px at 16px, matching Button and Badge. **The 14/21 body row was settled 2026-08-07 at 14/20.**
 
 The rest of item 1 is untouched: form labels (`Input`, `Select`, `TextArea`, `Toggle`, `DatePicker`), menu and list items, calendar cells, `Pagination`, `Divider`, `ProgressBar`, `FileUploadItem`, `ToastSimple`, `TagCheckbox`, the metric and stat cards, and the docs chrome. They now differ from the two settled components.
@@ -118,23 +118,23 @@ sizes that no step covers.
 - `overlays/Dropdown.jsx` — the shortcut hint was 12px at the inherited 400. Now 12/18 · 500,
   and the new section heading is `style.overline` (12/18 · 700 · +6% · uppercase).
 
-## Fixed — 2026-08-09, Avatar & Dropdown spacing and colour
+## Fixed — 2026-08-09, Avatar & Dropdown spacing and color
 
-Same pass, recorded here so the spacing and colour changes travel with the type ones.
+Same pass, recorded here so the spacing and color changes travel with the type ones.
 
 - Spacing: Avatar's presence dot was `max(8, 25% of the disc)` — 10px at md, 14px at xl.
   It now steps 6 / 8 / 12 / 12 / 16 / 16 and its ring is 2px, not 1.5px. AvatarGroup's overlap
   was 30% of the disc (−7.2 / −9.6 / −12 / −14.4) and now steps −8 / −8 / −12 / −16.
   Dropdown items were 8px/10px with a 10px gap; they are now `spacing.md`/`spacing.lg` with a
   `spacing.md` gap, which puts the item at the 36px control height.
-- Colour: Avatar dropped `--component-colors-components-avatars-avatar-bg` and
+- Color: Avatar dropped `--component-colors-components-avatars-avatar-bg` and
   `-avatar-contrast-border` for `color.surface.canvas` and `color.border.subtle`, and the
   invented `color.text.quaternary` for `color.text.tertiary`. Dropdown dropped
   `--colors-foreground-fg-quaternary-400` and `--colors-text-text-quaternary-500` for
   `color.text.tertiary`, and the destructive icon now takes the label's
   `color.text.status.error` rather than a separate foreground variable.
 - Still open: the presence dot uses `color.success.500` and `color.neutral.300`, ramp steps
-  that do not invert in dark mode. Foundations publishes no semantic presence colour. Flagged
+  that do not invert in dark mode. Foundations publishes no semantic presence color. Flagged
   on the Avatars page rather than papered over.
 - Still open elsewhere: `docs/pages/switches-tooltips.jsx` annotates Toggle's hint as
   `color.text.quaternary` and its track as `color.surface.tertiary` / `.quaternary`. None of
@@ -143,7 +143,7 @@ Same pass, recorded here so the spacing and colour changes travel with the type 
 
 ## Fixed — 2026-08-10, Progress indicators & Sliders revamp
 
-- `feedback/ProgressCircle.jsx` — the centred percentage was `size × 0.22`, landing on
+- `feedback/ProgressCircle.jsx` — the centered percentage was `size × 0.22`, landing on
   12.3 / 17.6 / 26.4 / 35.2px at sm / md / lg / xl, none of them a step, all at 600 (which
   12px does not allow). It now steps 12/18 · 700, 16/24 · 600, 24/28 · 600, 30/36 · 600
   (`style.body.sm.bold`, `style.heading.h6`, `h3`, `h2`).
@@ -162,7 +162,7 @@ follow the table's body text. 700 is not available at 14px, so the bold weight i
   `atoms/TableHeaderLabel.jsx` were 12/18 · 700, now 14/20 · 600. Their body cells are
   14/20, so the header no longer sits below its rows. This is a visible change to shipped
   components, made on the explicit instruction to apply the rule throughout.
-- Header colour is unchanged (`--colors-text-text-quaternary-500`) and the sort arrow stays
+- Header color is unchanged (`--colors-text-text-quaternary-500`) and the sort arrow stays
   at 12px.
 
 ## Fixed — 2026-08-11, Table revamp
@@ -174,7 +174,7 @@ follow the table's body text. 700 is not available at 14px, so the bold weight i
   resolve to 16px (size key `md`). No table in the product renders at 16px, so the docs
   annotate the header and cells with the Body md pair and note the discrepancy. If 16px is
   the intent, the component and the docs both need to move.
-- Flagged, not changed: the resting column-header colour is
+- Flagged, not changed: the resting column-header color is
   `--colors-text-text-quaternary-500`, which Foundations does not name. The token maps
   print the variable rather than an invented `color.text.quaternary`.
 
@@ -183,11 +183,11 @@ follow the table's body text. 700 is not available at 14px, so the bold weight i
 `navigation/Tabs.jsx` used 14px at weight **700**, a pairing the scale does not allow
 (14px is 400 or 600). Labels are now `style.body.md` / `style.body.lg` at rest (14/20/400, 16/24/400) and
 `style.body.md.bold` / `style.body.lg.bold` when selected (600) — both weights are the
-ones the scale binds to those sizes, so selection reads through weight, colour and the
+ones the scale binds to those sizes, so selection reads through weight, color and the
 indicator together. The count badge
 was 12px with no weight set; it is now 12/18/500 (Body Small Medium).
 
-Colour, in the same pass: the badge read `--component-colors-utility-brand-*`. It now
+Color, in the same pass: the badge read `--component-colors-utility-brand-*`. It now
 takes `color.surface.selected` and `color.text.brand.primary`, both semantic and both
 theme-flipping. Resting labels moved from `--colors-text-text-quaternary-500` — which
 Foundations does not publish — to `color.text.tertiary`.

@@ -3718,7 +3718,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 /** Untitled UI PRO — Legal page (internal). Titled long-form prose column for legal/policy pages. */
 function LegalPage({
   title = "Privacy Policy",
-  updated = "Last updated 20 Jan 2026",
+  updated = "Last updated Jan 20, 2026",
   children,
   style = {},
   ...rest
@@ -8573,7 +8573,7 @@ Object.assign(__ds_scope, { YAxis, __ds_default_components_atoms_YAxis_rtutaz: Y
 // components/brand/SampleHealthLogo.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/** Sample Health logo lockup (mark + two-line wordmark), drawn in a single colour.
+/** Sample Health logo lockup (mark + two-line wordmark), drawn in a single color.
  * Defaults to the theme's primary (color.primary.600), so it follows the active theme. */
 const D = ["M62.2195 8.86705C62.2949 8.86573 62.3633 8.8683 62.4384 8.87182C67.0742 9.05612 71.4367 11.1139 74.5272 14.5741C79.2555 19.7786 80.0164 28.7719 76.4017 34.8281C75.1587 36.9107 73.0224 39.164 71.4285 41.0581L62.2404 51.9681L55.0277 60.5641C54.1875 61.585 53.3463 62.5698 52.493 63.5778C51.5078 64.7417 50.5133 66.068 49.377 67.0896C46.0656 70.0705 41.7024 71.6084 37.2537 71.3626C27.4981 70.8524 25.0587 65.1346 19.4133 58.8673C18.2012 57.3378 16.9059 55.8792 15.6483 54.3878L9.31868 46.8322C7.85251 45.0774 5.84276 43.0173 4.80844 41.0391C3.23765 38.0307 2.53125 34.646 2.76763 31.2605C3.01403 26.8137 5.02359 22.6489 8.35103 19.6887C14.998 13.8406 25.1057 14.0981 31.4113 20.3655C32.3336 21.2821 33.2143 22.4256 34.0462 23.4312C35.3249 24.9631 36.6168 26.4839 37.9217 27.9936C39.2491 26.0197 41.8214 23.2056 43.4038 21.3077C44.7695 19.6593 46.1456 18.0196 47.5321 16.3888C49.2405 14.3631 50.2252 12.9924 52.5515 11.5523C55.656 9.63041 58.6156 8.88166 62.2195 8.86705ZM40.154 39.0695C39.5237 38.3584 38.3701 37.0824 37.9127 36.3058C35.9956 38.6471 34.0549 40.9692 32.0912 43.2715C30.8413 44.7456 29.0756 46.5843 28.1221 48.2279C26.4853 51.5117 26.0681 54.8473 27.2525 58.3614C28.1958 61.1057 30.1846 63.3666 32.7864 64.6519C37.507 66.9764 43.4022 65.867 46.8077 61.8178C47.9261 60.4881 49.0488 59.1749 50.1534 57.8312L55.8929 50.9696C59.7199 46.4539 63.5181 41.9138 67.2874 37.3498C68.7742 35.542 70.9562 33.3403 71.9588 31.324C73.335 28.556 73.5127 24.9145 72.4922 21.9928C71.5214 19.1693 69.4618 16.8514 66.7721 15.5553C65.5593 14.975 63.6466 14.4327 62.3013 14.4048C55.4579 14.6076 53.8812 17.416 49.8916 22.2052L45.5312 27.3944C44.619 28.4841 43.6996 29.5677 42.7731 30.6451C41.5038 32.1101 41.0341 31.8981 42.6699 33.6175C43.205 34.1799 43.8444 35.4256 44.5861 35.1726C55.8515 31.3287 60.2013 48.5224 49.3324 50.9236C47.1075 51.4224 44.7756 51.0096 42.8569 49.7777C39.2514 47.4664 38.1947 42.8245 40.154 39.0695ZM21.2026 52.4513C21.2586 51.6787 21.4929 50.3242 21.7045 49.5595C22.7532 45.136 24.9189 43.2401 27.7108 39.8903C29.0221 38.3169 30.3472 36.7271 31.6808 35.1572C32.1878 34.5603 33.8294 32.759 34.2201 32.1887C32.4417 29.9821 30.4605 27.9228 28.7275 25.6771C26.4317 22.702 22.8768 20.7885 19.0619 21.0812C18.8335 21.0992 18.5509 21.0884 18.3245 21.1253C11.8191 21.6623 7.54772 27.7108 8.30572 33.8928C8.83892 38.2406 10.2904 39.355 12.8092 42.3867L18.6752 49.406C19.5267 50.4267 20.3862 51.3847 21.2026 52.4513ZM47.5385 45.576C49.0179 45.5128 50.1685 44.2669 50.1142 42.7872C50.0599 41.3076 48.8211 40.1494 47.3411 40.1946C45.8484 40.2403 44.678 41.4922 44.7327 42.9847C44.7875 44.4771 46.0465 45.6399 47.5385 45.576Z", "M192.643 35.1761C191.107 35.1761 189.741 34.8348 188.547 34.1521C187.352 33.4481 186.424 32.4668 185.763 31.2081C185.101 29.9281 184.771 28.4241 184.771 26.6961C184.771 25.2028 185.101 23.8054 185.763 22.5041C186.424 21.2028 187.352 20.1574 188.547 19.3681C189.763 18.5574 191.171 18.1521 192.771 18.1521C193.667 18.1521 194.531 18.2801 195.363 18.5361C196.195 18.7921 196.941 19.2188 197.603 19.8161C198.264 20.4134 198.787 21.2028 199.171 22.1841C199.576 23.1654 199.768 24.3601 199.747 25.7681L188.995 25.9601C188.995 27.2828 189.144 28.4561 189.443 29.4801C189.763 30.4828 190.275 31.2828 190.979 31.8801C191.683 32.4561 192.611 32.7441 193.763 32.7441C194.275 32.7441 194.819 32.6588 195.395 32.4881C195.992 32.2961 196.579 32.0188 197.155 31.6561C197.731 31.2721 198.243 30.8028 198.691 30.2481L199.907 31.3681C199.203 32.3921 198.424 33.1814 197.571 33.7361C196.717 34.2908 195.864 34.6641 195.011 34.8561C194.157 35.0694 193.368 35.1761 192.643 35.1761ZM189.155 24.0401H195.811C195.789 23.1868 195.661 22.4721 195.427 21.8961C195.213 21.2988 194.893 20.8508 194.467 20.5521C194.04 20.2321 193.517 20.0721 192.899 20.0721C191.853 20.0721 191.011 20.4241 190.371 21.1281C189.752 21.8108 189.347 22.7814 189.155 24.0401Z", "M174.984 32.9682C175.603 32.9682 176.04 32.8402 176.296 32.5842C176.574 32.3068 176.734 31.9228 176.776 31.4322C176.84 30.9415 176.872 30.3868 176.872 29.7682V15.9442C176.872 15.5815 176.883 15.1868 176.904 14.7602C176.926 14.3122 176.958 13.8535 177 13.3842C176.638 13.4055 176.243 13.4268 175.816 13.4482C175.39 13.4695 175.027 13.4908 174.728 13.5122V11.4322C175.71 11.4322 176.51 11.3895 177.128 11.3042C177.768 11.1975 178.259 11.0695 178.6 10.9202C178.963 10.7708 179.219 10.6322 179.368 10.5042H180.808L180.84 30.0882C180.84 30.4295 180.83 30.8455 180.808 31.3362C180.787 31.8055 180.744 32.2642 180.68 32.7122C181.043 32.6695 181.416 32.6482 181.8 32.6482C182.184 32.6268 182.504 32.6162 182.76 32.6162V34.6642H174.984V32.9682Z", "M156.019 42.8241V41.1281C156.637 41.1281 157.075 40.9894 157.331 40.7121C157.608 40.4561 157.779 40.0828 157.843 39.5921C157.907 39.1014 157.939 38.5468 157.939 37.9281L157.971 23.7521C157.971 23.3681 157.971 22.9628 157.971 22.5361C157.992 22.1094 158.035 21.6721 158.099 21.2241C157.736 21.2454 157.331 21.2668 156.883 21.2881C156.456 21.3094 156.104 21.3308 155.827 21.3521V19.2721C156.808 19.2721 157.597 19.2294 158.195 19.1441C158.813 19.0374 159.283 18.9094 159.603 18.7601C159.944 18.6108 160.189 18.4721 160.339 18.3441H161.715C161.757 18.5574 161.789 18.8134 161.811 19.1121C161.832 19.4108 161.853 19.6881 161.875 19.9441C162.579 19.3254 163.325 18.8774 164.115 18.6001C164.904 18.3014 165.661 18.1521 166.387 18.1521C167.667 18.1521 168.808 18.4828 169.811 19.1441C170.813 19.7841 171.603 20.7121 172.179 21.9281C172.755 23.1228 173.043 24.5414 173.043 26.1841C173.043 27.9334 172.691 29.4908 171.987 30.8561C171.304 32.2001 170.365 33.2561 169.171 34.0241C167.976 34.7921 166.6 35.1761 165.043 35.1761C164.403 35.1761 163.827 35.1014 163.315 34.9521C162.803 34.8241 162.323 34.6534 161.875 34.4401V38.2481C161.875 38.5894 161.864 38.9948 161.843 39.4641C161.843 39.9548 161.811 40.4241 161.747 40.8721C162.088 40.8294 162.451 40.7974 162.835 40.7761C163.219 40.7761 163.539 40.7761 163.795 40.7761V42.8241H156.019ZM164.691 33.1601C165.672 33.1388 166.461 32.8401 167.059 32.2641C167.677 31.6668 168.125 30.8774 168.403 29.8961C168.68 28.9148 168.819 27.8481 168.819 26.6961C168.819 25.6508 168.68 24.6588 168.403 23.7201C168.147 22.7814 167.731 22.0241 167.155 21.4481C166.579 20.8721 165.811 20.5841 164.851 20.5841C164.253 20.6054 163.688 20.7548 163.155 21.0321C162.643 21.3094 162.216 21.6721 161.875 22.1201C161.875 22.5894 161.875 23.0694 161.875 23.5601C161.875 24.0508 161.875 24.5734 161.875 25.1281C161.875 25.6828 161.875 26.3121 161.875 27.0161C161.875 27.6988 161.875 28.4774 161.875 29.3521C161.875 30.2268 161.875 31.2294 161.875 32.3601C162.216 32.5948 162.632 32.7868 163.123 32.9361C163.613 33.0854 164.136 33.1601 164.691 33.1601Z", "M127.276 34.6641V32.9681C127.895 32.9681 128.332 32.8401 128.588 32.5841C128.844 32.3068 129.004 31.9228 129.068 31.4321C129.132 30.9414 129.164 30.3868 129.164 29.7681V23.7521C129.164 23.3681 129.175 22.9628 129.196 22.5361C129.217 22.1094 129.249 21.6721 129.292 21.2241C128.929 21.2454 128.535 21.2668 128.108 21.2881C127.681 21.3094 127.329 21.3308 127.052 21.3521V19.2721C128.012 19.2721 128.801 19.2294 129.42 19.1441C130.039 19.0374 130.519 18.9094 130.86 18.7601C131.201 18.6108 131.447 18.4721 131.596 18.3441H132.94C132.983 18.5574 133.004 18.8241 133.004 19.1441C133.025 19.4428 133.047 19.7201 133.068 19.9761C133.772 19.4214 134.54 18.9841 135.372 18.6641C136.204 18.3228 137.015 18.1521 137.804 18.1521C138.807 18.1521 139.639 18.3334 140.3 18.6961C140.983 19.0588 141.516 19.5814 141.9 20.2641C142.647 19.6454 143.489 19.1441 144.428 18.7601C145.367 18.3548 146.273 18.1521 147.148 18.1521C148.919 18.1521 150.241 18.6748 151.116 19.7201C152.012 20.7441 152.449 22.4934 152.428 24.9681V30.0881C152.428 30.4294 152.417 30.8454 152.396 31.3361C152.375 31.8054 152.343 32.2641 152.3 32.7121C152.641 32.6694 153.004 32.6481 153.388 32.6481C153.772 32.6268 154.092 32.6161 154.348 32.6161V34.6641H146.764V32.9681C147.319 32.9681 147.713 32.8401 147.948 32.5841C148.183 32.3068 148.321 31.9228 148.364 31.4321C148.428 30.9414 148.46 30.3868 148.46 29.7681V25.0001C148.46 23.4641 148.215 22.3654 147.724 21.7041C147.233 21.0428 146.54 20.7121 145.644 20.7121C145.047 20.6908 144.471 20.8081 143.916 21.0641C143.383 21.2988 142.913 21.5868 142.508 21.9281C142.615 22.3334 142.689 22.7708 142.732 23.2401C142.775 23.7094 142.796 24.2108 142.796 24.7441C142.796 25.6401 142.796 26.5361 142.796 27.4321C142.796 28.3068 142.785 29.1921 142.764 30.0881C142.764 30.4294 142.753 30.8454 142.732 31.3361C142.732 31.8054 142.7 32.2641 142.636 32.7121C142.977 32.6694 143.34 32.6481 143.724 32.6481C144.108 32.6268 144.439 32.6161 144.716 32.6161V34.6641H137.036V32.9681C137.612 32.9681 138.017 32.8401 138.252 32.5841C138.508 32.3068 138.668 31.9228 138.732 31.4321C138.796 30.9414 138.828 30.3868 138.828 29.7681V24.9361C138.828 23.4001 138.593 22.3121 138.124 21.6721C137.676 21.0108 137.004 20.6694 136.108 20.6481C135.532 20.6481 134.977 20.7761 134.444 21.0321C133.932 21.2881 133.484 21.5974 133.1 21.9601C133.1 22.2374 133.1 22.5148 133.1 22.7921C133.1 23.0481 133.1 23.3148 133.1 23.5921V30.0881C133.1 30.4294 133.089 30.8454 133.068 31.3361C133.068 31.8054 133.036 32.2641 132.972 32.7121C133.313 32.6694 133.655 32.6481 133.996 32.6481C134.359 32.6268 134.668 32.6161 134.924 32.6161V34.6641H127.276Z", "M119.773 34.6641C119.709 34.3441 119.666 34.0774 119.645 33.8641C119.645 33.6294 119.634 33.3628 119.613 33.0641C118.887 33.7894 118.109 34.3228 117.277 34.6641C116.466 35.0054 115.623 35.1761 114.749 35.1761C113.298 35.1761 112.178 34.7814 111.389 33.9921C110.621 33.2028 110.237 32.2321 110.237 31.0801C110.237 30.0561 110.514 29.1921 111.069 28.4881C111.623 27.7628 112.349 27.1761 113.245 26.7281C114.141 26.2588 115.133 25.9068 116.221 25.6721C117.309 25.4161 118.386 25.2774 119.453 25.2561V23.4961C119.453 22.8774 119.378 22.3121 119.229 21.8001C119.101 21.2668 118.855 20.8508 118.493 20.5521C118.13 20.2321 117.597 20.0721 116.893 20.0721C116.423 20.0934 115.943 20.2001 115.453 20.3921C114.983 20.5628 114.61 20.8401 114.333 21.2241C114.503 21.4161 114.61 21.6294 114.653 21.8641C114.695 22.0774 114.717 22.2694 114.717 22.4401C114.717 22.8241 114.567 23.2294 114.269 23.6561C113.97 24.0614 113.49 24.2534 112.829 24.2321C112.253 24.2108 111.805 24.0081 111.485 23.6241C111.186 23.2401 111.037 22.7814 111.037 22.2481C111.037 21.4374 111.325 20.7334 111.901 20.1361C112.498 19.5174 113.298 19.0374 114.301 18.6961C115.303 18.3334 116.423 18.1521 117.661 18.1521C119.495 18.1521 120.903 18.6321 121.885 19.5921C122.866 20.5521 123.346 22.0881 123.325 24.2001C123.325 24.9468 123.325 25.6294 123.325 26.2481C123.325 26.8454 123.314 27.4534 123.293 28.0721C123.293 28.6694 123.293 29.3414 123.293 30.0881C123.293 30.4081 123.282 30.8134 123.261 31.3041C123.239 31.7734 123.207 32.2428 123.165 32.7121C123.549 32.6694 123.933 32.6481 124.317 32.6481C124.722 32.6268 125.053 32.6054 125.309 32.5841V34.6641H119.773ZM119.421 27.1441C118.781 27.1868 118.151 27.2934 117.533 27.4641C116.914 27.6134 116.359 27.8268 115.869 28.1041C115.378 28.3814 114.983 28.7334 114.685 29.1601C114.407 29.5654 114.279 30.0348 114.301 30.5681C114.322 31.2294 114.535 31.7201 114.941 32.0401C115.346 32.3388 115.815 32.4881 116.349 32.4881C116.967 32.4881 117.522 32.3601 118.013 32.1041C118.525 31.8481 118.994 31.5068 119.421 31.0801C119.421 30.8668 119.421 30.6428 119.421 30.4081C119.421 30.1734 119.421 29.9388 119.421 29.7041C119.421 29.4054 119.421 29.0321 119.421 28.5841C119.421 28.1361 119.421 27.6561 119.421 27.1441Z", "M104.896 19.304C104.747 18.1733 104.437 17.192 103.968 16.36C103.499 15.5066 102.869 14.856 102.08 14.408C101.312 13.9386 100.384 13.704 99.296 13.704C98.2507 13.704 97.376 14.0026 96.672 14.6C95.9893 15.1973 95.648 15.9333 95.648 16.808C95.648 17.5333 95.8507 18.1626 96.256 18.696C96.6827 19.2293 97.2907 19.72 98.08 20.168C98.8693 20.5946 99.808 21.0426 100.896 21.512C101.707 21.8533 102.528 22.2373 103.36 22.664C104.192 23.0693 104.96 23.56 105.664 24.136C106.368 24.712 106.933 25.384 107.36 26.152C107.808 26.8986 108.032 27.7946 108.032 28.84C108.032 30.0773 107.701 31.176 107.04 32.136C106.4 33.096 105.483 33.8426 104.288 34.376C103.093 34.9093 101.685 35.176 100.064 35.176C99.168 35.176 98.2187 35.0373 97.216 34.76C96.2133 34.504 95.296 34.1093 94.464 33.576L94.56 34.952H92.384L92.32 27.688H94.144C94.3787 29.5013 95.0507 30.8773 96.16 31.816C97.2693 32.7333 98.6027 33.192 100.16 33.192C100.949 33.192 101.653 33.0533 102.272 32.776C102.891 32.4773 103.371 32.0826 103.712 31.592C104.075 31.08 104.256 30.504 104.256 29.864C104.256 29.032 104 28.3493 103.488 27.816C102.976 27.2826 102.325 26.824 101.536 26.44C100.747 26.056 99.9253 25.6826 99.072 25.32C98.112 24.9146 97.2053 24.488 96.352 24.04C95.4987 23.5706 94.7413 23.048 94.08 22.472C93.44 21.8746 92.928 21.192 92.544 20.424C92.1813 19.656 92 18.7493 92 17.704C92 17.0853 92.1173 16.4346 92.352 15.752C92.5867 15.048 92.9707 14.3973 93.504 13.8C94.0587 13.2026 94.7947 12.712 95.712 12.328C96.6293 11.944 97.7707 11.752 99.136 11.752C99.9893 11.752 100.917 11.88 101.92 12.136C102.944 12.3706 103.84 12.7653 104.608 13.32L104.48 11.976H106.688V19.304H104.896Z", "M182.503 67.2882C183.122 67.2882 183.559 67.1602 183.815 66.9042C184.071 66.6269 184.231 66.2429 184.295 65.7522C184.359 65.2616 184.391 64.7069 184.391 64.0882V59.5442C184.37 58.0082 184.125 56.8669 183.655 56.1202C183.186 55.3736 182.45 55.0002 181.447 55.0002C180.829 55.0002 180.21 55.1389 179.591 55.4162C178.994 55.6936 178.503 56.0349 178.119 56.4402V64.4082C178.119 64.7496 178.109 65.1656 178.087 65.6562C178.066 66.1256 178.023 66.5842 177.959 67.0322C178.322 66.9896 178.695 66.9682 179.079 66.9682C179.463 66.9469 179.783 66.9362 180.039 66.9362V68.9842H172.263V67.2882C172.882 67.2882 173.319 67.1602 173.575 66.9042C173.853 66.6269 174.013 66.2429 174.055 65.7522C174.119 65.2616 174.151 64.7069 174.151 64.0882V50.2642C174.151 49.9016 174.162 49.5069 174.183 49.0802C174.205 48.6322 174.237 48.1736 174.279 47.7042C173.917 47.7256 173.522 47.7469 173.095 47.7682C172.669 47.7896 172.317 47.8109 172.039 47.8322V45.7522C173.021 45.7522 173.821 45.7096 174.439 45.6242C175.058 45.5176 175.538 45.3896 175.879 45.2402C176.242 45.0909 176.498 44.9522 176.647 44.8242H178.119V54.3602C178.546 53.9976 179.037 53.6776 179.591 53.4002C180.167 53.1229 180.754 52.8989 181.351 52.7282C181.949 52.5576 182.493 52.4722 182.983 52.4722C184.903 52.4722 186.269 53.0376 187.079 54.1682C187.911 55.2989 188.327 57.1016 188.327 59.5762L188.359 64.4082C188.359 64.7496 188.349 65.1656 188.327 65.6562C188.306 66.1256 188.274 66.5842 188.231 67.0322C188.573 66.9896 188.925 66.9682 189.287 66.9682C189.671 66.9469 190.002 66.9362 190.279 66.9362V68.9842H182.503V67.2882Z", "M166.014 69.4962C165.416 69.4962 164.83 69.4215 164.254 69.2722C163.699 69.1228 163.187 68.8455 162.718 68.4402C162.27 68.0348 161.907 67.4375 161.63 66.6482C161.352 65.8375 161.214 64.7708 161.214 63.4482L161.278 55.1922L159.006 55.2242V52.9842C159.646 52.9628 160.264 52.7495 160.862 52.3442C161.459 51.9175 161.982 51.3628 162.43 50.6802C162.878 49.9975 163.176 49.2722 163.326 48.5042H165.278L165.246 52.9842H169.758V55.0322L165.246 55.1282L165.214 63.3522C165.214 63.9922 165.267 64.5895 165.374 65.1442C165.502 65.6775 165.715 66.1042 166.014 66.4242C166.334 66.7442 166.76 66.9042 167.294 66.9042C167.699 66.9042 168.158 66.7762 168.67 66.5202C169.203 66.2642 169.736 65.7522 170.27 64.9842L171.582 66.1682C171.048 66.9788 170.494 67.6082 169.918 68.0562C169.363 68.5042 168.819 68.8348 168.286 69.0482C167.774 69.2615 167.315 69.3895 166.91 69.4322C166.504 69.4748 166.206 69.4962 166.014 69.4962Z", "M149.857 67.2882C150.476 67.2882 150.913 67.1602 151.169 66.9042C151.446 66.6269 151.606 66.2429 151.649 65.7522C151.713 65.2616 151.745 64.7069 151.745 64.0882V50.2642C151.745 49.9016 151.756 49.5069 151.777 49.0802C151.798 48.6322 151.83 48.1736 151.873 47.7042C151.51 47.7256 151.116 47.7469 150.689 47.7682C150.262 47.7896 149.9 47.8109 149.601 47.8322V45.7522C150.582 45.7522 151.382 45.7096 152.001 45.6242C152.641 45.5176 153.132 45.3896 153.473 45.2402C153.836 45.0909 154.092 44.9522 154.241 44.8242H155.681L155.713 64.4082C155.713 64.7496 155.702 65.1656 155.681 65.6562C155.66 66.1256 155.617 66.5842 155.553 67.0322C155.916 66.9896 156.289 66.9682 156.673 66.9682C157.057 66.9469 157.377 66.9362 157.633 66.9362V68.9842H149.857V67.2882Z", "M142.802 68.9842C142.738 68.6642 142.695 68.3975 142.674 68.1842C142.674 67.9495 142.663 67.6828 142.642 67.3842C141.916 68.1095 141.138 68.6428 140.306 68.9842C139.495 69.3255 138.652 69.4962 137.778 69.4962C136.327 69.4962 135.207 69.1015 134.418 68.3122C133.65 67.5228 133.266 66.5522 133.266 65.4002C133.266 64.3762 133.543 63.5122 134.098 62.8082C134.652 62.0828 135.378 61.4962 136.274 61.0482C137.17 60.5788 138.162 60.2268 139.25 59.9922C140.338 59.7362 141.415 59.5975 142.482 59.5762V57.8162C142.482 57.1975 142.407 56.6322 142.258 56.1202C142.13 55.5868 141.884 55.1708 141.522 54.8722C141.159 54.5522 140.626 54.3922 139.922 54.3922C139.452 54.4135 138.972 54.5202 138.482 54.7122C138.012 54.8828 137.639 55.1602 137.362 55.5442C137.532 55.7362 137.639 55.9495 137.682 56.1842C137.724 56.3975 137.746 56.5895 137.746 56.7602C137.746 57.1442 137.596 57.5495 137.298 57.9762C136.999 58.3815 136.519 58.5735 135.858 58.5522C135.282 58.5308 134.834 58.3282 134.514 57.9442C134.215 57.5602 134.066 57.1015 134.066 56.5682C134.066 55.7575 134.354 55.0535 134.93 54.4562C135.527 53.8375 136.327 53.3575 137.33 53.0162C138.332 52.6535 139.452 52.4722 140.69 52.4722C142.524 52.4722 143.932 52.9522 144.914 53.9122C145.895 54.8722 146.375 56.4082 146.354 58.5202C146.354 59.2668 146.354 59.9495 146.354 60.5682C146.354 61.1655 146.343 61.7735 146.322 62.3922C146.322 62.9895 146.322 63.6615 146.322 64.4082C146.322 64.7282 146.311 65.1335 146.29 65.6242C146.268 66.0935 146.236 66.5628 146.194 67.0322C146.578 66.9895 146.962 66.9682 147.346 66.9682C147.751 66.9468 148.082 66.9255 148.338 66.9042V68.9842H142.802ZM142.45 61.4642C141.81 61.5068 141.18 61.6135 140.562 61.7842C139.943 61.9335 139.388 62.1468 138.898 62.4242C138.407 62.7015 138.012 63.0535 137.714 63.4802C137.436 63.8855 137.308 64.3548 137.33 64.8882C137.351 65.5495 137.564 66.0402 137.97 66.3602C138.375 66.6588 138.844 66.8082 139.378 66.8082C139.996 66.8082 140.551 66.6802 141.042 66.4242C141.554 66.1682 142.023 65.8268 142.45 65.4002C142.45 65.1868 142.45 64.9628 142.45 64.7282C142.45 64.4935 142.45 64.2588 142.45 64.0242C142.45 63.7255 142.45 63.3522 142.45 62.9042C142.45 62.4562 142.45 61.9762 142.45 61.4642Z", "M124.047 69.4962C122.511 69.4962 121.145 69.1548 119.951 68.4722C118.756 67.7682 117.828 66.7868 117.167 65.5282C116.505 64.2482 116.175 62.7442 116.175 61.0162C116.175 59.5228 116.505 58.1255 117.167 56.8242C117.828 55.5228 118.756 54.4775 119.951 53.6882C121.167 52.8775 122.575 52.4722 124.175 52.4722C125.071 52.4722 125.935 52.6002 126.767 52.8562C127.599 53.1122 128.345 53.5388 129.007 54.1362C129.668 54.7335 130.191 55.5228 130.575 56.5042C130.98 57.4855 131.172 58.6802 131.151 60.0882L120.399 60.2802C120.399 61.6028 120.548 62.7762 120.847 63.8002C121.167 64.8028 121.679 65.6028 122.383 66.2002C123.087 66.7762 124.015 67.0642 125.167 67.0642C125.679 67.0642 126.223 66.9788 126.799 66.8082C127.396 66.6162 127.983 66.3388 128.559 65.9762C129.135 65.5922 129.647 65.1228 130.095 64.5682L131.311 65.6882C130.607 66.7122 129.828 67.5015 128.975 68.0562C128.121 68.6108 127.268 68.9842 126.415 69.1762C125.561 69.3895 124.772 69.4962 124.047 69.4962ZM120.559 58.3602H127.215C127.193 57.5068 127.065 56.7922 126.831 56.2162C126.617 55.6188 126.297 55.1708 125.871 54.8722C125.444 54.5522 124.921 54.3922 124.303 54.3922C123.257 54.3922 122.415 54.7442 121.775 55.4482C121.156 56.1308 120.751 57.1015 120.559 58.3602Z", "M92 68.9842V67.2242C92.5973 67.2029 93.056 67.1069 93.376 66.9362C93.696 66.7442 93.92 66.4242 94.048 65.9762C94.176 65.5069 94.24 64.8669 94.24 64.0562V51.2882C94.24 50.7549 94.2507 50.2429 94.272 49.7522C94.3147 49.2616 94.3467 48.8776 94.368 48.6002C94.0053 48.6216 93.5893 48.6429 93.12 48.6642C92.6507 48.6642 92.2773 48.6749 92 48.6962V46.5842H100.512V48.3442C99.936 48.3656 99.4773 48.4722 99.136 48.6642C98.816 48.8349 98.592 49.1442 98.464 49.5922C98.336 50.0402 98.272 50.6802 98.272 51.5122V56.6002H107.936V51.2882C107.936 50.7549 107.947 50.2429 107.968 49.7522C107.989 49.2616 108.021 48.8776 108.064 48.6002C107.701 48.6216 107.285 48.6429 106.816 48.6642C106.347 48.6642 105.973 48.6749 105.696 48.6962V46.5842H114.208V48.3442C113.632 48.3656 113.173 48.4722 112.832 48.6642C112.512 48.8349 112.288 49.1442 112.16 49.5922C112.032 50.0402 111.968 50.6802 111.968 51.5122V64.2162C111.968 64.7922 111.957 65.3256 111.936 65.8162C111.915 66.3069 111.883 66.6909 111.84 66.9682C112.203 66.9469 112.619 66.9256 113.088 66.9042C113.579 66.8829 113.952 66.8722 114.208 66.8722V68.9842H105.696V67.2242C106.293 67.2029 106.752 67.1069 107.072 66.9362C107.392 66.7442 107.616 66.4242 107.744 65.9762C107.872 65.5069 107.936 64.8669 107.936 64.0562V58.6482L98.272 58.7762V64.2162C98.272 64.7922 98.2613 65.3256 98.24 65.8162C98.2187 66.3069 98.1867 66.6909 98.144 66.9682C98.5067 66.9469 98.9227 66.9256 99.392 66.9042C99.8613 66.8829 100.235 66.8722 100.512 66.8722V68.9842H92Z"];
 function SampleHealthLogo({
@@ -8612,7 +8612,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
  * Untitled UI PRO — Button
  * Sizes sm/md/lg/xl · hierarchies primary, secondary (gray), tertiary (outlined),
  * link-gray, link-color, and their destructive counterparts.
- * Colours, padding and radius come from tokens only: every padding and gap is a
+ * Colors, padding and radius come from tokens only: every padding and gap is a
  * step on the spacing scale (spacing.md 8, lg 12, xl 16, 2xl 20). Height is not
  * pinned — it derives from block padding + line height (sm/md 36, lg/xl 48).
  */
@@ -8646,7 +8646,7 @@ const SIZES = {
 };
 const SKEUO = "inset 0px 0px 0px 1px rgba(0,0,0,0.18), 0px 1px 2px 0px var(--colors-effects-shadows-shadow-xs)";
 
-/* Disabled is a colour swap, never an opacity dim. */
+/* Disabled is a color swap, never an opacity dim. */
 const DISABLED_BY_KIND = {
   solid: {
     background: "var(--colors-background-bg-disabled)",
@@ -11828,7 +11828,7 @@ const SIZES = {
   }
 };
 
-/* Colours come from the Foundations ramps: color.primary is --colors-brand-*,
+/* Colors come from the Foundations ramps: color.primary is --colors-brand-*,
    color.neutral is --colors-gray-light-mode-*, the rest carry their own name. */
 const RAMP = {
   brand: "brand",
@@ -11836,9 +11836,9 @@ const RAMP = {
 };
 const ramp = (color, step) => `var(--colors-${RAMP[color] || color}-${step})`;
 function palette(color) {
-  /* "white" is a colour like any other: a white fill, a neutral hairline and a
+  /* "white" is a color like any other: a white fill, a neutral hairline and a
      neutral label, so it can be picked wherever a tinted chip would clash. It
-     is the one colour built from semantic tokens, so it follows the theme. */
+     is the one color built from semantic tokens, so it follows the theme. */
   if (color === "white") return {
     bg: "var(--colors-background-bg-primary)",
     fg: "var(--colors-text-text-secondary-700)",
@@ -11922,7 +11922,7 @@ function BlogPostCardHorizontal({
   category = "Design",
   title,
   excerpt,
-  date = "20 Jan 2026",
+  date = "Jan 20, 2026",
   style = {},
   ...rest
 }) {
@@ -13194,7 +13194,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 /**
  * Untitled UI PRO — Field help icon (internal). A HelpCircle glyph that sits
  * beside a field label and reveals a tooltip on hover and on keyboard focus.
- * 16px at both field sizes, drawn in the quaternary icon colour. The hit area is
+ * 16px at both field sizes, drawn in the quaternary icon color. The hit area is
  * the glyph itself, so it adds no height to the label row.
  */
 function FieldHelpIcon({
@@ -14252,10 +14252,10 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
  * alerts, empty states, modals and feature lists.
  * sizes sm40 md64 lg80 · 5 colors · circle or square.
  *
- * Colours come from the Foundations layer: brand is the color.primary ramp,
+ * Colors come from the Foundations layer: brand is the color.primary ramp,
  * gray is color.neutral. Ramp variables are declared once in :root, so a chip
  * keeps its light-mode value on a dark surface. The neutral chip adds a
- * color.border.default hairline — its 50 fill is the canvas colour, so without
+ * color.border.default hairline — its 50 fill is the canvas color, so without
  * one there is no chip to see.
  */
 const SZ = {
@@ -14842,7 +14842,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
  *  banner — a full-width band pinned across the top of a page, its content
  *           constrained to the page width.
  *
- * Colours come from the Foundations layer. The neutral alert uses semantic
+ * Colors come from the Foundations layer. The neutral alert uses semantic
  * surface/border tokens, so it flips with the theme; the status alerts take
  * ramp steps (color.<status>.50 / .200), which are declared once in :root and
  * therefore keep their light-mode value on a dark surface.
@@ -15035,7 +15035,7 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
  * Untitled UI PRO — Empty state. A featured icon, a title, a line of
- * supporting text and the action that resolves the emptiness, centred in
+ * supporting text and the action that resolves the emptiness, centered in
  * whatever space has nothing in it. Three sizes: sm for a panel or a card, md
  * for a section, lg for a whole page. `variant="card"` draws its own frame;
  * bare leaves the framing to the parent.
@@ -15345,7 +15345,7 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
  * Untitled UI PRO — Progress circle. An SVG ring, or a half-circle gauge, with
- * an optional centred percentage. Four diameters: 64 / 80 / 120 / 160. The
+ * an optional centered percentage. Four diameters: 64 / 80 / 120 / 160. The
  * label is a type-scale step, not a fraction of the diameter — 12/700 at sm,
  * then 16, 24 and 30 at 600.
  */
@@ -15524,7 +15524,7 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
  * Untitled UI PRO — Toast / notification. Floating card with icon, title, text,
- * actions and a dismiss control. Colours come from the Foundations layer: the
+ * actions and a dismiss control. Colors come from the Foundations layer: the
  * status glyph takes its ramp's 600 step, which is declared once in :root and
  * therefore keeps its light-mode value on a dark surface.
  */
@@ -15941,7 +15941,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
  * `files` and it renders a FileUploadItem per entry beneath the zone. The zone
  * wears the same label, help icon, hint and error line as Input, so an upload
  * field lines up with every other field in the form. Disabled is a lighter step
- * of each part rather than an opacity pass, so the zone keeps its own colour.
+ * of each part rather than an opacity pass, so the zone keeps its own color.
  */
 const sp = k => `var(--spacing-${k}-px)`;
 function FileUpload({
@@ -17254,7 +17254,7 @@ Object.assign(__ds_scope, { Slider, __ds_default_components_forms_Slider_k8j26r:
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /**
- * Untitled UI PRO — Textarea. Padding, radius, type and colour follow Input:
+ * Untitled UI PRO — Textarea. Padding, radius, type and color follow Input:
  * sm 8/12 over a 20px line, md 8/16 over a 24px line, with the 1px border as an
  * inset shadow. Height comes from `rows`; the handle resizes vertically only.
  */
@@ -17369,9 +17369,9 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
  * Untitled UI PRO — Toggle switch. sm = 36×20, md = 44×24; the knob is the track
  * height less a 2px inset on every side. The track is a real switch button, so
  * it takes hover and keyboard focus: hover darkens the track one step, focus
- * draws a brand ring held off the track by a surface-coloured gap. Disabled is
+ * draws a brand ring held off the track by a surface-colored gap. Disabled is
  * a lighter step of the same ramp rather than an opacity pass, so the control
- * keeps its own colour instead of bleeding whatever sits behind it. Label and
+ * keeps its own color instead of bleeding whatever sits behind it. Label and
  * hint step with the size (sm 14/20, md 16/24), sit spacing.md from the track
  * and spacing.xxs apart.
  */
@@ -18204,7 +18204,7 @@ function BlogPostCard({
   title,
   excerpt,
   author = "Olivia Rhye",
-  date = "20 Jan 2026",
+  date = "Jan 20, 2026",
   initials = "OR",
   style = {},
   ...rest
@@ -18278,7 +18278,7 @@ function BlogPostPageHeader({
   category = "Design",
   title,
   readTime = "8 min read",
-  date = "20 Jan 2026",
+  date = "Jan 20, 2026",
   author = "Olivia Rhye",
   initials = "OR",
   style = {},
@@ -19928,7 +19928,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
  * product navigation: locale, contact routes, help, and the signed-out auth
  * links. Never put primary destinations here.
  *
- * Every colour is a Foundations token; every padding and gap is a step on the
+ * Every color is a Foundations token; every padding and gap is a step on the
  * spacing scale (spacing.md 8, lg 12, xl 16, 4xl 32). Height is not pinned — it
  * derives from block padding + line height (8 + 18 + 8 = 34px). Links are
  * style.body.sm.regular (12/18 · 500) — a step below the destination list, so the
@@ -20144,7 +20144,7 @@ function Pagination({
      latter is neutral 500, one ramp step from the enabled neutral 600, which read
      as barely off. Foundations publishes no icon-disabled semantic token, so this
      references the ramp directly and therefore does NOT invert in dark mode — a
-     Foundations gap, logged in typography-audit.md's sibling colour notes.
+     Foundations gap, logged in typography-audit.md's sibling color notes.
      Disabled label text is unchanged at color.text.disabled. */
   const ICON_OFF = "var(--colors-gray-light-mode-400)";
   const link = dir => {
@@ -21326,8 +21326,8 @@ function ProgressSteps({
   }, s.description) : null);
   const track = i => {
     /* The line only runs between markers — no stub before the first or after the last. */
-    /* Vertically the split sits on the marker centre, not the row's midpoint, so the
-       line meets the marker on both sides; horizontally the marker is already centred. */
+    /* Vertically the split sits on the marker center, not the row's midpoint, so the
+       line meets the marker on both sides; horizontally the marker is already centered. */
     const seg = (on, hide, size) => /*#__PURE__*/React.createElement("span", {
       style: {
         ...(size ? {
@@ -21570,7 +21570,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
  * pinned — it derives from block padding + line height (button, segmented and
  * chip 36/48px, line 40/52px, the extra step making room for the indicator).
  *
- * Colours come from the Foundations layer only — color.surface.*,
+ * Colors come from the Foundations layer only — color.surface.*,
  * color.border.*, color.text.* — so every value flips with the theme. Six ramp
  * steps are the exception, and none inverts for dark mode: the line indicator
  * (color.primary.600), the focus halo (color.primary.100), and all four chip
@@ -21613,7 +21613,7 @@ const Z = {
 /* Chip fills. Foundations publishes no surface token that reads as an unselected
    chip against a white page, and none at the dark end that is not the brand or
    the near-black surface.inverse, so all four take neutral ramp steps directly
-   and do NOT invert in dark mode — a Foundations gap, not a licence to
+   and do NOT invert in dark mode — a Foundations gap, not a license to
    reintroduce the component-token layer. The selected label takes
    color.text.on.brand: the name is a poor fit on a neutral chip, but it is the
    only published text token that stays light in both themes. */
@@ -21977,7 +21977,7 @@ function TopNav({
   /* Page inset halves when the bar is tight — both values are on the spacing scale. */
   const pad = contain ? 16 : tight ? 16 : inset;
   /* `contain`: each row keeps its full-bleed surface and hairline on an outer band;
-     its content centres inside the page container. */
+     its content centers inside the page container. */
   const boxed = contain ? {
     maxWidth: contain,
     marginLeft: "auto",
@@ -22937,7 +22937,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
  * hairline, padded spacing.xs. Items are spacing.md / spacing.lg over a 20px
  * line, so every item is 36px tall — the same control step as a sm button.
  * Hover, keyboard focus, selected and disabled are item states; a header item
- * opens a labelled section and a divider closes one.
+ * opens a labeled section and a divider closes one.
  *
  * `inline` renders the panel in normal flow instead of floating it under a
  * trigger — same surface, padding and items, for documentation and for menus
@@ -23092,13 +23092,13 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 /**
  * Sample Health — Modal. Two kinds on one component.
  *
- * variant="dialogue" is the fixed 480px decision box: icon, title, a sentence
+ * variant="dialog" is the fixed 480px decision box: icon, title, a sentence
  * or two, a pair of actions. It has no dividers and no size prop, because a
- * dialogue that needs to be resized is a content modal.
+ * dialog that needs to be resized is a content modal.
  *
  * variant="content" is the working surface: a header bar, a scrolling body and
  * an optional footer, at 480 / 640 / 800 / 1024 or fullscreen. position="right"
- * turns the same panel into a slide-out; fullscreen is centre-only, so a right
+ * turns the same panel into a slide-out; fullscreen is center-only, so a right
  * slide-out clamps to xl.
  *
  * Padding, gaps and radius come from the spacing scale. Fullscreen drops the
@@ -23141,7 +23141,7 @@ function useNarrow(px = 640) {
 function Modal({
   open = true,
   onClose,
-  variant = "dialogue",
+  variant = "dialog",
   size = "md",
   position = "center",
   icon = null,
@@ -23187,7 +23187,7 @@ function Modal({
   if (!open) return null;
   const content = variant === "content";
   const right = content && position === "right";
-  /* Fullscreen is centre-only; a right slide-out takes the widest fixed step. */
+  /* Fullscreen is center-only; a right slide-out takes the widest fixed step. */
   const full = content && !right && (size === "full" || narrow && content);
   const sheet = content && narrow;
   const width = !content ? SIZES.sm : full ? "100%" : SIZES[size === "full" ? "xl" : size] || SIZES.md;
@@ -24493,7 +24493,7 @@ try { (() => {
   }, {
     title: "Which insurers are in network?",
     supportingText: "Billing",
-    content: "Your plan's network is listed under Billing. Anything outside it needs prior authorisation before the visit."
+    content: "Your plan's network is listed under Billing. Anything outside it needs prior authorization before the visit."
   }];
 
   /* ---------------- anatomy ---------------- */
@@ -24608,7 +24608,7 @@ try { (() => {
     }))));
   }
 
-  /* ---------------- behaviour ---------------- */
+  /* ---------------- behavior ---------------- */
   const MODES = [{
     id: "single",
     label: "One at a time"
@@ -24616,7 +24616,7 @@ try { (() => {
     id: "multiple",
     label: "Several"
   }];
-  function BehaviourDoc() {
+  function BehaviorDoc() {
     const [m, setM] = React.useState("single");
     return /*#__PURE__*/React.createElement(Preview, {
       className: "align-stretch pad-lg"
@@ -24643,7 +24643,7 @@ try { (() => {
   /* ---------------- content ---------------- */
   const RICH = [{
     title: "What does the plan cover?",
-    supportingText: "Updated 4 August 2026",
+    supportingText: "Updated August 4, 2026",
     content: /*#__PURE__*/React.createElement("div", {
       style: {
         display: "flex",
@@ -24670,7 +24670,7 @@ try { (() => {
     }, "Download summary")))
   }, {
     title: "How do I add a dependent?",
-    content: "Dependents can be added within 30 days of a qualifying event. Outside that window, wait for open enrolment."
+    content: "Dependents can be added within 30 days of a qualifying event. Outside that window, wait for open enrollment."
   }, {
     title: "Claims history",
     supportingText: "Available from 1 September",
@@ -24705,14 +24705,14 @@ try { (() => {
       prose: ["A chevron that rotates is the default and reads as \u201cthere is more below\u201d. Plus and minus is firmer about the state and suits a long list someone will scan rather than read. Putting the chevron before the title makes the list look like a tree, which is right for nested navigation and wrong for an FAQ."],
       render: () => /*#__PURE__*/React.createElement(IndicatorDoc, null)
     }, {
-      id: "behaviour",
+      id: "behavior",
       title: "One panel or several",
       prose: ["By default opening a panel shuts the one before it, so the page never grows under the pointer. Set multiple when the panels are short and people will want to compare them, or when the accordion is a set of filters rather than a set of answers.", "Pressing the open header shuts it, in both modes. defaultOpen takes an index, or a list of indices when multiple is set \u2014 pass null to start with everything shut."],
-      render: () => /*#__PURE__*/React.createElement(BehaviourDoc, null)
+      render: () => /*#__PURE__*/React.createElement(BehaviorDoc, null)
     }, {
       id: "content",
       title: "What an item holds",
-      prose: ["A panel takes any content: paragraphs, badges, a form, a button. Supporting text sits under the title and stays visible whether the panel is open or shut, which is where a date, a category or a count belongs.", "A disabled item is a header nobody can open \u2014 the text and glyph drop to the disabled colour and the row loses its hover. Use it for content that exists but is not ready, not for content someone is not allowed to see."],
+      prose: ["A panel takes any content: paragraphs, badges, a form, a button. Supporting text sits under the title and stays visible whether the panel is open or shut, which is where a date, a category or a count belongs.", "A disabled item is a header nobody can open \u2014 the text and glyph drop to the disabled color and the row loses its hover. Use it for content that exists but is not ready, not for content someone is not allowed to see."],
       render: () => /*#__PURE__*/React.createElement(ContentDoc, null)
     }],
     faqs: [{
@@ -24726,7 +24726,7 @@ try { (() => {
       a: "The panel animates its height over 220ms and the chevron rotates with it. Plus and minus swap instead of rotating."
     }, {
       q: "How is it announced?",
-      a: "Each header is a <code>button</code> carrying <code>aria-expanded</code> and <code>aria-controls</code>; each panel is a <code>region</code> labelled by its header. The indicator is decorative and hidden from assistive tech."
+      a: "Each header is a <code>button</code> carrying <code>aria-expanded</code> and <code>aria-controls</code>; each panel is a <code>region</code> labeled by its header. The indicator is decorative and hidden from assistive tech."
     }, {
       q: "Is it keyboard accessible?",
       a: "Tab moves between headers, Enter or Space toggles the panel, and the focused header takes a 2px inset focus ring."
@@ -25089,7 +25089,7 @@ try { (() => {
     focusRing: ["color.focusRing", "var(--colors-effects-focus-rings-focus-ring)"]
   };
   const col = (k, anchors, note) => tc(C[k][0], C[k][1], anchors, note);
-  const RAMP_NOTE = "A ramp step, so it does not invert in dark mode. Foundations publishes no semantic presence colour \u2014 raise it if presence needs a dark-mode value of its own.";
+  const RAMP_NOTE = "A ramp step, so it does not invert in dark mode. Foundations publishes no semantic presence color \u2014 raise it if presence needs a dark-mode value of its own.";
 
   /* A drawn stand-in for a photograph: the system ships no sample portraits. */
   const PHOTO = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96"><rect width="96" height="96" fill="#D5D7DA"/><circle cx="48" cy="37" r="15" fill="#94979C"/><path d="M13 96c0-19 16-31 35-31s35 12 35 31z" fill="#94979C"/></svg>');
@@ -25288,11 +25288,11 @@ try { (() => {
     label: "Open account menu"
   }));
   SH.registerPage("avatars", {
-    lead: "An avatar stands in for a person or an organisation \u2014 in tables, menus, comments and account areas. It shows a photograph when there is one, a person's initials when there is not, and a neutral glyph when there is neither, so the shape holds its place either way. Six sizes step from 24 to 64px; everything inside, including the initials and the presence dot, steps with them.",
+    lead: "An avatar stands in for a person or an organization \u2014 in tables, menus, comments and account areas. It shows a photograph when there is one, a person's initials when there is not, and a neutral glyph when there is neither, so the shape holds its place either way. Six sizes step from 24 to 64px; everything inside, including the initials and the presence dot, steps with them.",
     sections: [{
       id: "anatomy",
       title: "Anatomy",
-      prose: ["One disc, one piece of content, one optional dot. The disc is a full-radius surface with a hairline inset border, which is what keeps a light photograph from bleeding into a white page. Initials are centred on the type scale and step with the size; they are the only text an avatar carries."],
+      prose: ["One disc, one piece of content, one optional dot. The disc is a full-radius surface with a hairline inset border, which is what keeps a light photograph from bleeding into a white page. Initials are centered on the type scale and step with the size; they are the only text an avatar carries."],
       render: () => /*#__PURE__*/React.createElement("div", {
         className: "sh-stack"
       }, /*#__PURE__*/React.createElement(MapDoc, {
@@ -25303,7 +25303,7 @@ try { (() => {
           label: "Structure"
         }, {
           id: "color",
-          label: "Colour"
+          label: "Color"
         }],
         rows: avatarRows,
         spec: avatarSpec
@@ -25313,7 +25313,7 @@ try { (() => {
     }, {
       id: "content",
       title: "Photo, initials, placeholder",
-      prose: ["Three ways to fill the disc, in order of preference. A photograph is clipped to the circle and covers it. Initials are one or two letters, centred. With neither, a neutral glyph keeps the row aligned rather than leaving a hole \u2014 which matters most in tables, where an empty cell would break the rhythm."],
+      prose: ["Three ways to fill the disc, in order of preference. A photograph is clipped to the circle and covers it. Initials are one or two letters, centered. With neither, a neutral glyph keeps the row aligned rather than leaving a hole \u2014 which matters most in tables, where an empty cell would break the rhythm."],
       render: () => /*#__PURE__*/React.createElement(Matrix, {
         cells: [["Photo", /*#__PURE__*/React.createElement(Avatar, {
           size: "lg",
@@ -25412,7 +25412,7 @@ try { (() => {
           label: "Structure"
         }, {
           id: "color",
-          label: "Colour"
+          label: "Color"
         }],
         rows: algRows,
         spec: algSpec
@@ -25477,8 +25477,8 @@ try { (() => {
       q: "Why is the presence dot not a percentage of the disc?",
       a: "A fraction lands off the spacing scale at most sizes \u2014 10px at md, 14px at xl. The dot steps on the scale instead: 6, 8, 12, 12, 16, 16."
     }, {
-      q: "Does the presence colour work in dark mode?",
-      a: "It is a ramp step, so it holds the same value in both themes. Foundations publishes no semantic presence colour; if one is needed, it should be added there rather than invented in the component."
+      q: "Does the presence color work in dark mode?",
+      a: "It is a ramp step, so it holds the same value in both themes. Foundations publishes no semantic presence color; if one is needed, it should be added there rather than invented in the component."
     }]
   });
 
@@ -25560,7 +25560,7 @@ try { (() => {
     if (state === "focus") return [col("focusRing", [at("item", "bottom", .5)]), col("item", [at("item-label", "top", .6)])];
     if (state === "selected") return [col("selected", [at("item", "left", .5)]), tv("style.body.md.bold", "Inter \u00b7 14/20 \u00b7 600", [at("item-label", "bottom", .6)]), col("item", [at("item-label", "top", .6)])];
     if (state === "disabled") return [col("disabled", [at("item-label", "top", .6)]), tv("cursor", "default \u00b7 no hover surface", [at("item", "left", .5)])];
-    return [col("destructive", [at("item-label", "top", .6)]), col("hover", [at("item", "left", .5)], "Destructive items take the same hover surface \u2014 the colour is in the label and icon, not the fill.")];
+    return [col("destructive", [at("item-label", "top", .6)]), col("hover", [at("item", "left", .5)], "Destructive items take the same hover surface \u2014 the color is in the label and icon, not the fill.")];
   }
   /* One real menu holding one real item, with no trigger above it — the
      matrix wants a single row, not a whole menu. */
@@ -25703,17 +25703,17 @@ try { (() => {
           label: "Structure"
         }, {
           id: "color",
-          label: "Colour"
+          label: "Color"
         }],
         rows: menuRows,
         spec: menuSpec
       }), /*#__PURE__*/React.createElement(Parts, {
-        items: [["trigger", "Whatever opens the menu: a button, an icon button, an avatar."], ["menu", "The floating panel \u2014 surface, hairline, radius and shadow."], ["header", "Uppercase heading that opens a labelled section."], ["item", "One action. 36px tall; holds the icon, label and shortcut."], ["divider", "Hairline rule closing a group."]]
+        items: [["trigger", "Whatever opens the menu: a button, an icon button, an avatar."], ["menu", "The floating panel \u2014 surface, hairline, radius and shadow."], ["header", "Uppercase heading that opens a labeled section."], ["item", "One action. 36px tall; holds the icon, label and shortcut."], ["divider", "Hairline rule closing a group."]]
       }))
     }, {
       id: "item-states",
       title: "Item states",
-      prose: ["Six states on one item. Hover and keyboard focus are separate: hover fills the surface, focus draws the ring, and an item being pointed at is not the same as an item the keyboard has landed on. Selected marks the current choice with a brand-tinted surface and a semibold label. Disabled drops to the disabled text colour and takes no hover fill at all, so it never looks live."],
+      prose: ["Six states on one item. Hover and keyboard focus are separate: hover fills the surface, focus draws the ring, and an item being pointed at is not the same as an item the keyboard has landed on. Selected marks the current choice with a brand-tinted surface and a semibold label. Disabled drops to the disabled text color and takes no hover fill at all, so it never looks live."],
       render: () => /*#__PURE__*/React.createElement(MapDoc, {
         sig: "menu-item",
         wide: true,
@@ -25742,7 +25742,7 @@ try { (() => {
           label: "Structure"
         }, {
           id: "color",
-          label: "Colour"
+          label: "Color"
         }],
         rows: sectionRows,
         spec: sectionSpec
@@ -26075,7 +26075,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       close: "14px"
     }
   };
-  /* Badge colours use the Foundations naming from Colors: brand is the Primary
+  /* Badge colors use the Foundations naming from Colors: brand is the Primary
      ramp, gray is Neutral, and white takes the neutral surface tokens. */
   const BADGE_RAMP = {
     brand: "primary",
@@ -26109,7 +26109,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     if (state === "dot") return [tv("dot.size", z.dot, [at("dot", "top", .5)]), tv(z.gap[0], "gap \u00b7 " + z.gap[1], [at("dot", "right", .5)]), tc(fgTok, fgVal, [at("dot", "bottom", .5), at("label", "bottom", .6)])];
     if (state === "icon") return [tv("icon.size", z.icon, [at("icon", "top", .5)]), tv(z.gap[0], "gap \u00b7 " + z.gap[1], [at("icon", "right", .5)]), tc(fgTok, fgVal, [at("icon", "bottom", .5), at("label", "bottom", .6)])];
     /* The count chip sits one step darker than the badge fill so it reads as a
-       surface of its own without introducing a second colour. */
+       surface of its own without introducing a second color. */
     if (state === "count") return [tc(white ? "color.neutral.100" : ctok(color, "100"), white ? cvar("gray", "100") : cvar(color, "100"), [at("count", "top", .5)]), tv(z.gap[0], "gap \u00b7 " + z.gap[1], [at("count", "left", .5)]), tv("spacing.xs", "Left & right \u00b7 4px", [at("count", "right", .5)]), tv("radius.xs", "4px", [at("count", "bottom", .18)]), tc(fgTok, fgVal, [at("count", "bottom", .8), at("label", "bottom", .6)])];
     return [tv("icon.size", z.close, [at("close", "top", .5)]), tv(z.gap[0], "gap \u00b7 " + z.gap[1], [at("close", "left", .5)]), tv("radius.xxs", "2px", [at("close", "bottom", .2)]), tc(fgTok, fgVal, [at("close", "bottom", .8), at("label", "bottom", .6)])];
   }
@@ -26218,7 +26218,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "pill",
       title: "Pill badges",
-      prose: ["The same colours at a full radius. Pills read as counts, tags and filters, and lead every badge group."],
+      prose: ["The same colors at a full radius. Pills read as counts, tags and filters, and lead every badge group."],
       render: () => /*#__PURE__*/React.createElement(BadgeTokenDoc, {
         type: "pill-color"
       })
@@ -26234,7 +26234,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       a: "<code>white</code>, neutral <code>gray</code>, <code>brand</code>, and the semantic <code>error</code>, <code>warning</code> and <code>success</code>. Each maps to a ramp on the Colors page — <code>brand</code> is <code>color.primary</code>, <code>gray</code> is <code>color.neutral</code> — and every tinted chip takes the same three steps from it: 50 fill, 200 border, 700 label and dot. <code>white</code> takes the neutral surface tokens instead (<code>color.surface.default</code>, <code>color.border.default</code>, <code>color.text.secondary</code>), for surfaces where a tint would clash."
     }, {
       q: "How do I show a quantity?",
-      a: "Pass <code>count</code>. It renders in its own chip at the trailing edge, filled one ramp step darker than the badge (<code>100</code> against the <code>50</code> fill) so it reads as a surface without adding a second colour."
+      a: "Pass <code>count</code>. It renders in its own chip at the trailing edge, filled one ramp step darker than the badge (<code>100</code> against the <code>50</code> fill) so it reads as a surface without adding a second color."
     }, {
       q: "Why do sm and md use different weights?",
       a: "Weight is bound to size. The 12px <code>sm</code> label takes 500; the 14px <code>md</code> and <code>lg</code> labels take 600. Neither size may use the other's weight."
@@ -26344,7 +26344,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   }
   SH.registerPage("badge-groups", {
     h1: "Badge group components",
-    lead: "A badge group pairs a leading pill with a short line of trailing text — ideal for announcements, version notes and inline callouts. Two themes suit a white or a tinted surface; the pill takes any badge colour.",
+    lead: "A badge group pairs a leading pill with a short line of trailing text — ideal for announcements, version notes and inline callouts. Two themes suit a white or a tinted surface; the pill takes any badge color.",
     sections: [{
       id: "light",
       title: "Light theme",
@@ -26364,7 +26364,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       q: "Why is the padding asymmetric?",
       a: "The pill sits flush against the left edge on <code>spacing.xs</code>, while the trailing text needs <code>spacing.lg</code> of breathing room on the right. Both edges are spacing steps."
     }, {
-      q: "Can the pill take any badge colour?",
+      q: "Can the pill take any badge color?",
       a: "Yes — <code>color</code> is passed straight through to the leading <code>Badge</code>, which always renders as <code>pill-color</code>."
     }]
   });
@@ -26495,7 +26495,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   function tmColorRows(id, state) {
     const cfg = TM_CFG[id],
       rows = [];
-    /* Disabled swaps the resting colours for the disabled tokens — no opacity. */
+    /* Disabled swaps the resting colors for the disabled tokens — no opacity. */
     if (state === "disabled") {
       const fg = tc("color.text.disabled", "var(--colors-text-text-disabled)", cfg.link ? TM_FG_LINK : TM_FG);
       if (cfg.kind === "solid") return [tc("color.surface.disabled", "var(--colors-background-bg-disabled)", [at("root", "left", .5)]), fg];
@@ -26981,7 +26981,7 @@ try { (() => {
     id: "lg",
     label: "lg"
   }];
-  /* The chip is a fixed square with a centred glyph — no padding token is
+  /* The chip is a fixed square with a centered glyph — no padding token is
      involved, so each size is one control size and one icon size. */
   const FI_SZ = {
     sm: {
@@ -27038,7 +27038,7 @@ try { (() => {
     id: "structure",
     label: "Structure"
   }, {
-    id: "colour",
+    id: "color",
     label: "Fill & glyph"
   }];
   function fiRows(state, size, color) {
@@ -27110,7 +27110,7 @@ try { (() => {
       specimen: fiSpec(s.id, size, color)
     })))));
   }
-  const FI_PARTS = [["chip", "The square itself. It carries the fill, the radius, and on the neutral colour a hairline border. Its size is fixed per step, so nothing inside it is padded."], ["glyph", "A centred stroke icon at 20 / 32 / 40px. It inherits the chip's colour rather than setting its own."]];
+  const FI_PARTS = [["chip", "The square itself. It carries the fill, the radius, and on the neutral color a hairline border. Its size is fixed per step, so nothing inside it is padded."], ["glyph", "A centered stroke icon at 20 / 32 / 40px. It inherits the chip's color rather than setting its own."]];
   function FiParts() {
     return /*#__PURE__*/React.createElement("div", {
       className: "sh-parts"
@@ -27188,11 +27188,11 @@ try { (() => {
   }, "FileUpload is not in this bundle."));
   SH.registerPage("featured-icons", {
     h1: "Featured icon components",
-    lead: "Featured icons are the icon chips that open an empty state, an alert, an upload zone or a feature row. Three sizes step the chip and its glyph, and five colours carry the meaning. Colours come from the Foundations ramps \u2014 brand is color.primary, gray is color.neutral.",
+    lead: "Featured icons are the icon chips that open an empty state, an alert, an upload zone or a feature row. Three sizes step the chip and its glyph, and five colors carry the meaning. Colors come from the Foundations ramps \u2014 brand is color.primary, gray is color.neutral.",
     sections: [{
       id: "anatomy",
       title: "Anatomy",
-      prose: ["Two parts, and no third: a square chip and a glyph centred inside it. Because the chip is sized rather than padded, the space around the glyph is a consequence of the two sizes, not a spacing token."],
+      prose: ["Two parts, and no third: a square chip and a glyph centered inside it. Because the chip is sized rather than padded, the space around the glyph is a consequence of the two sizes, not a spacing token."],
       render: () => /*#__PURE__*/React.createElement("div", {
         className: "sh-stack"
       }, /*#__PURE__*/React.createElement(Preview, {
@@ -27217,12 +27217,12 @@ try { (() => {
     }, {
       id: "tokens",
       title: "Tokens",
-      prose: ["One treatment: the chip is tinted from the colour's own ramp, 50 for the fill and 600 for the glyph. The neutral chip adds a color.border.default hairline, because its fill is the canvas colour and would otherwise leave the glyph floating.", "Both are ramp steps, declared once in :root, so a chip keeps its light-mode value on a dark surface. Hover a token to trace it onto the specimen."],
+      prose: ["One treatment: the chip is tinted from the color's own ramp, 50 for the fill and 600 for the glyph. The neutral chip adds a color.border.default hairline, because its fill is the canvas color and would otherwise leave the glyph floating.", "Both are ramp steps, declared once in :root, so a chip keeps its light-mode value on a dark surface. Hover a token to trace it onto the specimen."],
       render: () => /*#__PURE__*/React.createElement(FiTokenDoc, null)
     }, {
       id: "colors",
       title: "Colors",
-      prose: ["Five colours, each one ramp: the same two steps every time \u2014 50 for the fill and 600 for the glyph. Neutral adds a hairline border; the four tinted colours need none."],
+      prose: ["Five colors, each one ramp: the same two steps every time \u2014 50 for the fill and 600 for the glyph. Neutral adds a hairline border; the four tinted colors need none."],
       render: () => /*#__PURE__*/React.createElement(FiMatrix, {
         cells: FI_COLORS.map(c => [c, /*#__PURE__*/React.createElement("div", {
           className: "sh-row",
@@ -27247,7 +27247,7 @@ try { (() => {
     }, {
       id: "sizes",
       title: "Sizes",
-      prose: ["Three steps: 40, 64 and 80px, each pairing one chip size with one glyph size at half the chip; nothing between them is tokenised. Use sm inline beside text, md for alerts, upload zones and list rows, lg for empty states and anywhere the chip opens the page."],
+      prose: ["Three steps: 40, 64 and 80px, each pairing one chip size with one glyph size at half the chip; nothing between them is tokenized. Use sm inline beside text, md for alerts, upload zones and list rows, lg for empty states and anywhere the chip opens the page."],
       render: () => /*#__PURE__*/React.createElement(Preview, {
         className: "align-stretch canvas pad-lg"
       }, /*#__PURE__*/React.createElement("div", {
@@ -27309,7 +27309,7 @@ try { (() => {
     }, {
       id: "in-context",
       title: "In context",
-      prose: ["Where the chip actually appears, and which shape, size and colour each surface takes."],
+      prose: ["Where the chip actually appears, and which shape, size and color each surface takes."],
       render: () => /*#__PURE__*/React.createElement(Preview, {
         className: "align-stretch canvas pad-lg"
       }, /*#__PURE__*/React.createElement("div", {
@@ -27428,7 +27428,7 @@ try { (() => {
       a: "No. Both steps are ramp variables, declared once in <code>:root</code>, so a chip holds its light-mode values on a dark surface. If a tinted chip has to invert, raise it on Foundations rather than reaching back for a component-layer alias."
     }, {
       q: "Why isn't there a padding token?",
-      a: "The chip is a fixed square (40 / 64 / 80px) with a centred glyph at half that (20 / 32 / 40px), so the inset is a consequence of the two sizes rather than a value anyone sets."
+      a: "The chip is a fixed square (40 / 64 / 80px) with a centered glyph at half that (20 / 32 / 40px), so the inset is a consequence of the two sizes rather than a value anyone sets."
     }]
   });
 
@@ -27823,7 +27823,7 @@ try { (() => {
     sections: [{
       id: "default",
       title: "Default select",
-      prose: ["A labelled dropdown for choosing one option from a list."],
+      prose: ["A labeled dropdown for choosing one option from a list."],
       render: () => /*#__PURE__*/React.createElement(Preview, {
         className: "align-stretch",
         style: {
@@ -28545,7 +28545,7 @@ try { (() => {
       a: "The trail does not wrap: crumbs truncate at 200px and the middle collapses behind the … menu. If four levels still do not fit, lower <code>maxItems</code> for that page rather than letting the trail run off the edge."
     }, {
       q: "Is it keyboard reachable?",
-      a: "Yes. Each crumb is a link in one tab sequence, the … is a button, and the menu closes on <code>Escape</code>. The whole trail sits in a <code>nav</code> labelled Breadcrumb."
+      a: "Yes. Each crumb is a link in one tab sequence, the … is a button, and the menu closes on <code>Escape</code>. The whole trail sits in a <code>nav</code> labeled Breadcrumb."
     }]
   });
 })();
@@ -28772,7 +28772,7 @@ try { (() => {
     sections: [{
       id: "calendar",
       title: "Calendar",
-      prose: ["The calendar is the surface all three pickers open. It renders six week rows whatever the month, so the panel never changes height as you page through the year, and fills the leading and trailing rows with the neighbouring months' days. Today carries a dot under its number; the selected day is a brand-filled circle.", "It is also usable on its own, inline, where a date is the whole question rather than one field in a form."],
+      prose: ["The calendar is the surface all three pickers open. It renders six week rows whatever the month, so the panel never changes height as you page through the year, and fills the leading and trailing rows with the neighboring months' days. Today carries a dot under its number; the selected day is a brand-filled circle.", "It is also usable on its own, inline, where a date is the whole question rather than one field in a form."],
       render: () => /*#__PURE__*/React.createElement(CalendarDoc, null)
     }, {
       id: "states",
@@ -28883,7 +28883,7 @@ try { (() => {
       a: "The grid takes a single tab stop. Arrow keys move a day at a time, up and down move a week, <code>Home</code> and <code>End</code> jump to the ends of the week, <code>PageUp</code> and <code>PageDown</code> move a month — paging the view when the focused day falls outside it. <code>Enter</code> or <code>Space</code> selects, <code>Escape</code> closes the popover."
     }, {
       q: "What about dark mode?",
-      a: "The selection fill, the in-range band, hover and every surface and text colour are semantic tokens, so they flip with the theme. The focus ring is <code>color.primary.50</code>, a ramp step, which is declared once and keeps its light-mode value on a dark surface."
+      a: "The selection fill, the in-range band, hover and every surface and text color are semantic tokens, so they flip with the theme. The focus ring is <code>color.primary.50</code>, a ramp step, which is declared once and keeps its light-mode value on a dark surface."
     }, {
       q: "Where did the Calendars page go?",
       a: "Here. The calendar and the pickers were documented apart while they were the same surface twice; <code>#/calendars</code> now lands on this page."
@@ -29058,7 +29058,7 @@ try { (() => {
     }, {
       id: "kinds",
       title: "Five situations",
-      prose: ["The difference between a good empty state and a dead end is whether it says what happened and what to do. Name the emptiness in the title, give the reason in one line, and put the way out in the action — the same three moves each time, however the space came to be empty.", "Only three of these five take a coloured icon. Gray is the default because most emptiness is ordinary: nothing has happened yet. Reach for brand, error or warning when the state carries a consequence."],
+      prose: ["The difference between a good empty state and a dead end is whether it says what happened and what to do. Name the emptiness in the title, give the reason in one line, and put the way out in the action — the same three moves each time, however the space came to be empty.", "Only three of these five take a colored icon. Gray is the default because most emptiness is ordinary: nothing has happened yet. Reach for brand, error or warning when the state carries a consequence."],
       render: () => /*#__PURE__*/React.createElement(Preview, {
         className: "align-stretch pad-lg"
       }, /*#__PURE__*/React.createElement(Col, null, /*#__PURE__*/React.createElement(Eg, {
@@ -29122,7 +29122,7 @@ try { (() => {
     }, {
       id: "card",
       title: "Framed in a card",
-      prose: ["The bare empty state has no frame of its own — it centres itself in whatever space the parent gives it, which is what a table body or a dashboard panel already provides. Use the card variant only when the empty state has to hold its own edge on a plain page."],
+      prose: ["The bare empty state has no frame of its own — it centers itself in whatever space the parent gives it, which is what a table body or a dashboard panel already provides. Use the card variant only when the empty state has to hold its own edge on a plain page."],
       render: () => /*#__PURE__*/React.createElement(Preview, {
         className: "align-stretch pad-lg"
       }, /*#__PURE__*/React.createElement(Col, null, /*#__PURE__*/React.createElement(Eg, {
@@ -29158,7 +29158,7 @@ try { (() => {
       q: "Does every empty state need an action?",
       a: "No. An action belongs there when the person can end the emptiness — file the first claim, clear the filter, retry the request. When they cannot, as with a permission they do not hold, the supporting line should name who can instead. A button that leads nowhere is worse than no button."
     }, {
-      q: "Which colour should the icon be?",
+      q: "Which color should the icon be?",
       a: "Gray unless the state carries a consequence. Brand for a first run, because that state is an invitation. Error for something that failed. Warning for something blocked. Success is for a finished queue, not an empty one."
     }, {
       q: "Empty state or alert?",
@@ -29427,20 +29427,20 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     sections: [{
       id: "zone",
       title: "The dropzone",
-      prose: ["Five states. Hover and drag-over are frozen in the diagram so both can be read. Drag-over is the only one that tints the whole zone: it has to be legible from the corner of the eye while a file is under the cursor.", "Disabled is a lighter step of each part rather than an opacity pass, so a disabled zone keeps its own colour instead of showing whatever sits behind it."],
+      prose: ["Five states. Hover and drag-over are frozen in the diagram so both can be read. Drag-over is the only one that tints the whole zone: it has to be legible from the corner of the eye while a file is under the cursor.", "Disabled is a lighter step of each part rather than an opacity pass, so a disabled zone keeps its own color instead of showing whatever sits behind it."],
       render: () => /*#__PURE__*/React.createElement(ZoneDoc, null)
     }, {
       id: "label",
       title: "With and without a label",
-      prose: ["Labelled, the zone matches Input and Select exactly: label above, required asterisk, help icon, error line below. Unlabelled, it is just the zone \u2014 for a page where a heading already says what to upload."],
+      prose: ["Labeled, the zone matches Input and Select exactly: label above, required asterisk, help icon, error line below. Unlabelled, it is just the zone \u2014 for a page where a heading already says what to upload."],
       render: () => /*#__PURE__*/React.createElement(Preview, {
         className: "align-stretch pad-lg"
       }, /*#__PURE__*/React.createElement(Col, null, /*#__PURE__*/React.createElement(Eg, {
-        label: "Labelled, required, with help"
+        label: "Labeled, required, with help"
       }, /*#__PURE__*/React.createElement(FileUpload, {
         label: "Supporting documents",
         required: true,
-        helpText: "Itemised bills and receipts. We do not need the claim form itself."
+        helpText: "Itemized bills and receipts. We do not need the claim form itself."
       })), /*#__PURE__*/React.createElement(Eg, {
         label: "No label"
       }, /*#__PURE__*/React.createElement(FileUpload, null)), /*#__PURE__*/React.createElement(Eg, {
@@ -29952,7 +29952,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "input-icon",
       title: "Input with icon",
-      prose: ["A leading icon sits inside the padding box, 8px from the text, drawn in the quaternary icon colour so it stays behind the value."],
+      prose: ["A leading icon sits inside the padding box, 8px from the text, drawn in the quaternary icon color so it stays behind the value."],
       render: () => /*#__PURE__*/React.createElement(FieldDoc, {
         sig: "input-icon",
         states: ICON_STATES,
@@ -29966,7 +29966,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "input-help",
       title: "Input with help icon",
-      prose: ["Set helpText to add a question-mark glyph after the label \u2014 for a field whose value needs explaining, such as where to find a claim number. It sits 6px past the label, after the required asterisk, at 16px in the quaternary icon colour, and reveals its tooltip on hover and on keyboard focus. The field itself is unchanged: the glyph belongs to the label row, so padding and height stay put."],
+      prose: ["Set helpText to add a question-mark glyph after the label \u2014 for a field whose value needs explaining, such as where to find a claim number. It sits 6px past the label, after the required asterisk, at 16px in the quaternary icon color, and reveals its tooltip on hover and on keyboard focus. The field itself is unchanged: the glyph belongs to the label row, so padding and height stay put."],
       render: () => /*#__PURE__*/React.createElement(FieldDoc, {
         sig: "input-help",
         states: HELP_STATES,
@@ -29976,7 +29976,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "input-error",
       title: "Input with error",
-      prose: ["The error state recolours the border and the hint; the fill and padding do not change. Focus keeps the error border and swaps the ring to the error ramp."],
+      prose: ["The error state recolors the border and the hint; the fill and padding do not change. Focus keeps the error border and swaps the ring to the error ramp."],
       render: () => /*#__PURE__*/React.createElement(FieldDoc, {
         sig: "input-error",
         states: ERROR_STATES,
@@ -29990,11 +29990,11 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }]
   });
   SH.registerPage("select", {
-    lead: "Select pairs a field-shaped trigger with a menu of options. The trigger takes the same padding, radius, height and type as Input; only the trailing chevron and the placeholder colour distinguish it when empty. Multiselect swaps the value for a count and gives every option a checkbox.",
+    lead: "Select pairs a field-shaped trigger with a menu of options. The trigger takes the same padding, radius, height and type as Input; only the trailing chevron and the placeholder color distinguish it when empty. Multiselect swaps the value for a count and gives every option a checkbox.",
     sections: [{
       id: "select",
       title: "Select",
-      prose: ["The closed trigger. Its value reads in the primary text colour and the placeholder in the placeholder colour, with the chevron in the quaternary icon colour at the far edge."],
+      prose: ["The closed trigger. Its value reads in the primary text color and the placeholder in the placeholder color, with the chevron in the quaternary icon color at the far edge."],
       render: () => /*#__PURE__*/React.createElement(FieldDoc, {
         sig: "select",
         states: FIELD_STATES,
@@ -30112,7 +30112,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, /*#__PURE__*/React.createElement(TextArea, p));
   }
   SH.registerPage("textareas", {
-    lead: "Textarea is the Input field grown to several lines. Padding, radius, type, colour and the inset border are identical \u2014 only the height differs, and it comes from the rows attribute rather than a token. The handle resizes vertically only.",
+    lead: "Textarea is the Input field grown to several lines. Padding, radius, type, color and the inset border are identical \u2014 only the height differs, and it comes from the rows attribute rather than a token. The handle resizes vertically only.",
     sections: [{
       id: "textarea",
       title: "Textarea",
@@ -30140,7 +30140,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "textarea-help",
       title: "Textarea with help icon",
-      prose: ["helpText behaves as it does on Input: the question-mark glyph follows the label and the required asterisk, 6px past it at 16px in the quaternary icon colour, and reveals its tooltip on hover and on keyboard focus. The field below it is untouched."],
+      prose: ["helpText behaves as it does on Input: the question-mark glyph follows the label and the required asterisk, 6px past it at 16px in the quaternary icon color, and reveals its tooltip on hover and on keyboard focus. The field below it is untouched."],
       render: () => /*#__PURE__*/React.createElement(FieldDoc, {
         sig: "textarea-help",
         states: HELP_STATES,
@@ -30150,7 +30150,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "textarea-error",
       title: "Textarea with error",
-      prose: ["The error state recolours the border and the hint; the fill and padding do not change. Focus keeps the error border and swaps the ring to the error ramp."],
+      prose: ["The error state recolors the border and the hint; the fill and padding do not change. Focus keeps the error border and swaps the ring to the error ramp."],
       render: () => /*#__PURE__*/React.createElement(FieldDoc, {
         sig: "textarea-error",
         states: TA_ERROR_STATES,
@@ -30169,7 +30169,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 // docs/pages/modals.jsx
 try { (() => {
 /* Sample Health docs — Modals. One component, two kinds: the fixed 480px
-   dialogue and the sized content modal, centred or as a right slide-out. */
+   dialog and the sized content modal, centered or as a right slide-out. */
 (function () {
   const SH = window.SH;
   const React = SH.React;
@@ -30403,8 +30403,8 @@ try { (() => {
 
   /* ---------------- live triggers ---------------- */
   const KINDS = [{
-    id: "dialogue",
-    label: "Dialogue"
+    id: "dialog",
+    label: "Dialog"
   }, {
     id: "content",
     label: "Content · md"
@@ -30431,7 +30431,7 @@ try { (() => {
       hierarchy: "secondary",
       onClick: () => setOpen(k.id)
     }, k.label)), /*#__PURE__*/React.createElement(Modal, {
-      open: open === "dialogue",
+      open: open === "dialog",
       onClose: close,
       icon: /*#__PURE__*/React.createElement(Icon, {
         name: "UserPlus01"
@@ -30448,7 +30448,7 @@ try { (() => {
       variant: "content",
       size: "md",
       title: "Invite a care team member",
-      description: "They'll get an email with a link to join your organisation.",
+      description: "They'll get an email with a link to join your organization.",
       actions: /*#__PURE__*/React.createElement(Pair, {
         onClose: close
       })
@@ -30459,7 +30459,7 @@ try { (() => {
       position: "right",
       size: "md",
       title: "Invite a care team member",
-      description: "They'll get an email with a link to join your organisation.",
+      description: "They'll get an email with a link to join your organization.",
       actions: /*#__PURE__*/React.createElement(Pair, {
         onClose: close
       })
@@ -30469,7 +30469,7 @@ try { (() => {
       variant: "content",
       size: "full",
       title: "Invite a care team member",
-      description: "They'll get an email with a link to join your organisation.",
+      description: "They'll get an email with a link to join your organization.",
       actions: /*#__PURE__*/React.createElement(Pair, {
         onClose: close
       })
@@ -30479,13 +30479,13 @@ try { (() => {
   }
 
   /* ---------------- anatomy ---------------- */
-  const dialogueRows = [tv("radius.xl", "12px", [at("panel", "top", .06)]), tc("color.surface.default", "var(--colors-background-bg-primary)", [at("panel", "left", .5)]), tv("shadow.xl", "0px 20px 24px -4px · 0px 8px 8px -4px", [at("panel", "bottom", .82)]), tv("spacing.3xl", "Padding · 24px on all sides", [at("panel", "left", .16)]), tv("spacing.xl", "Icon \u2192 text · 16px", [at("icon", "right", .5)]), tv("style.heading.h5", "Title · Inter 18/22 · 600", [at("title", "top", .5)]), tc("color.text.primary", "var(--colors-text-text-primary-900)", [at("title", "bottom", .4)]), tv("spacing.xs", "Title \u2192 supporting · 4px", [at("desc", "top", .2)]), tv("style.body.md.regular", "Supporting · Inter 14/20 · 400", [at("desc", "left", .5)]), tc("color.text.tertiary", "var(--colors-text-text-tertiary-600)", [at("desc", "bottom", .5)]), tv("spacing.3xl", "Text \u2192 actions · 24px", [at("actions", "top", .12)]), tv("spacing.lg", "Button gap · 12px", [at("actions", "bottom", .62)])];
+  const dialogRows = [tv("radius.xl", "12px", [at("panel", "top", .06)]), tc("color.surface.default", "var(--colors-background-bg-primary)", [at("panel", "left", .5)]), tv("shadow.xl", "0px 20px 24px -4px · 0px 8px 8px -4px", [at("panel", "bottom", .82)]), tv("spacing.3xl", "Padding · 24px on all sides", [at("panel", "left", .16)]), tv("spacing.xl", "Icon \u2192 text · 16px", [at("icon", "right", .5)]), tv("style.heading.h5", "Title · Inter 18/22 · 600", [at("title", "top", .5)]), tc("color.text.primary", "var(--colors-text-text-primary-900)", [at("title", "bottom", .4)]), tv("spacing.xs", "Title \u2192 supporting · 4px", [at("desc", "top", .2)]), tv("style.body.md.regular", "Supporting · Inter 14/20 · 400", [at("desc", "left", .5)]), tc("color.text.tertiary", "var(--colors-text-text-tertiary-600)", [at("desc", "bottom", .5)]), tv("spacing.3xl", "Text \u2192 actions · 24px", [at("actions", "top", .12)]), tv("spacing.lg", "Button gap · 12px", [at("actions", "bottom", .62)])];
   const contentRows = [tv("radius.xl", "12px", [at("panel", "top", .04)]), tc("color.surface.default", "var(--colors-background-bg-primary)", [at("panel", "left", .55)]), tv("shadow.xl", "0px 20px 24px -4px · 0px 8px 8px -4px", [at("panel", "bottom", .9)]), tv("spacing.3xl", "Header padding · 24px", [at("header", "left", .3)]), tv("style.heading.h5", "Title · Inter 18/22 · 600", [at("title", "top", .5)]), tc("color.text.primary", "var(--colors-text-text-primary-900)", [at("title", "right", .5)]), tv("style.body.md.regular", "Supporting · Inter 14/20 · 400", [at("desc", "left", .5)]), tc("color.border.subtle", "var(--colors-border-border-secondary)", [at("header", "bottom", .62)]), tv("spacing.3xl", "Body padding · 24px", [at("body", "left", .5)]), tv("spacing.3xl", "Footer padding · 24px", [at("footer", "left", .4)]), tv("spacing.lg", "Button gap · 12px", [at("actions", "bottom", .55)])];
   function AnatomyDoc() {
     return /*#__PURE__*/React.createElement(Stage, null, /*#__PURE__*/React.createElement(Group, {
-      label: "Dialogue modal example",
+      label: "Dialog modal example",
       sig: "md/dlg",
-      rows: dialogueRows,
+      rows: dialogRows,
       specimen: /*#__PURE__*/React.createElement(Flat, {
         width: 480
       }, /*#__PURE__*/React.createElement(Modal, {
@@ -30515,7 +30515,7 @@ try { (() => {
         variant: "content",
         size: "md",
         title: "Invite a care team member",
-        description: "They'll get an email with a link to join your organisation.",
+        description: "They'll get an email with a link to join your organization.",
         actions: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Button, {
           hierarchy: "secondary"
         }, "Cancel"), /*#__PURE__*/React.createElement(Button, null, "Send invite"))
@@ -30526,7 +30526,7 @@ try { (() => {
   /* ---------------- sizes ---------------- */
   const POS_OPTS = [{
     id: "center",
-    label: "Centre"
+    label: "Center"
   }, {
     id: "right",
     label: "Slide-out"
@@ -30607,14 +30607,14 @@ try { (() => {
       position: pos,
       size: size,
       title: "Invite a care team member",
-      description: "They'll get an email with a link to join your organisation.",
+      description: "They'll get an email with a link to join your organization.",
       actions: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Button, {
         hierarchy: "secondary"
       }, "Cancel"), /*#__PURE__*/React.createElement(Button, null, "Send invite"))
     }, SIZE_BODY[size]))));
   }
 
-  /* ---------------- dialogue treatments ---------------- */
+  /* ---------------- dialog treatments ---------------- */
   const Cancel = () => /*#__PURE__*/React.createElement(Button, {
     hierarchy: "secondary"
   }, "Cancel");
@@ -30633,7 +30633,7 @@ try { (() => {
     })
   }, {
     id: "center",
-    label: "Icon centred",
+    label: "Icon centered",
     el: /*#__PURE__*/React.createElement(Modal, {
       inline: true,
       onClose: NOOP,
@@ -30748,40 +30748,40 @@ try { (() => {
   SH.registerPage("modals", {
     h1: "Modals",
     wide: true,
-    lead: "Two kinds of overlay on one component. A dialogue asks for a decision and is always 480px wide. A content modal is a working surface with a header, a scrolling body and an optional footer, at one of four widths or fullscreen, centred or slid out from the right.",
+    lead: "Two kinds of overlay on one component. A dialog asks for a decision and is always 480px wide. A content modal is a working surface with a header, a scrolling body and an optional footer, at one of four widths or fullscreen, centered or slid out from the right.",
     sections: [{
       id: "kinds",
       title: "Two kinds",
-      prose: ["A dialogue is a sentence and a choice: an icon, a title, a line of supporting text, two buttons. It has one width because a dialogue that needs resizing has stopped being a dialogue and become a form.", "A content modal is a surface people work on. The header and footer stay put while the body scrolls, so the title and the actions are always in view no matter how long the form runs.", "Open each one to see it over the real page. Escape closes, so does the scrim and the close button."],
+      prose: ["A dialog is a sentence and a choice: an icon, a title, a line of supporting text, two buttons. It has one width because a dialog that needs resizing has stopped being a dialog and become a form.", "A content modal is a surface people work on. The header and footer stay put while the body scrolls, so the title and the actions are always in view no matter how long the form runs.", "Open each one to see it over the real page. Escape closes, so does the scrim and the close button."],
       render: () => /*#__PURE__*/React.createElement(LiveDemo, null)
     }, {
       id: "anatomy",
       title: "Anatomy",
-      prose: ["Both kinds are built from the same parts and the same 24px padding. The difference is the rules: a content modal separates its header and footer from the body with a hairline, because they are fixed regions the body scrolls under. A dialogue has no rules — there is nothing to separate.", "The scrim is color.surface.overlay at 70%, with no blur. Fullscreen drops it entirely."],
+      prose: ["Both kinds are built from the same parts and the same 24px padding. The difference is the rules: a content modal separates its header and footer from the body with a hairline, because they are fixed regions the body scrolls under. A dialog has no rules — there is nothing to separate.", "The scrim is color.surface.overlay at 70%, with no blur. Fullscreen drops it entirely."],
       render: () => /*#__PURE__*/React.createElement(AnatomyDoc, null)
     }, {
       id: "sizes",
       title: "Sizes and position",
-      prose: ["Four fixed widths and fullscreen. 480 for a single decision or one field, 640 for a short form, 800 when the form has two columns or a preview beside it, 1024 for a table or a side-by-side comparison. Pick by what the content needs, not by how important the task feels.", "The same panel can be centred or slid out from the right. Centre it when the task interrupts — it has to be finished or abandoned before anything else happens. Slide it out when the task sits beside the page: a detail panel, a filter set, a record someone is reading while the list stays where it was. A slide-out is full height with square corners and takes the same four widths; it has no fullscreen step, because at that width there is no page left beside it.", "Fullscreen is edge to edge — no radius, no scrim, no inset. The header and footer bars run the full width and so does the body, which is why it suits a table or a canvas rather than a narrow form. Below 640px every content modal becomes a fullscreen sheet regardless of its size, because 800px of form on a phone is a horizontal scroll."],
+      prose: ["Four fixed widths and fullscreen. 480 for a single decision or one field, 640 for a short form, 800 when the form has two columns or a preview beside it, 1024 for a table or a side-by-side comparison. Pick by what the content needs, not by how important the task feels.", "The same panel can be centered or slid out from the right. Center it when the task interrupts — it has to be finished or abandoned before anything else happens. Slide it out when the task sits beside the page: a detail panel, a filter set, a record someone is reading while the list stays where it was. A slide-out is full height with square corners and takes the same four widths; it has no fullscreen step, because at that width there is no page left beside it.", "Fullscreen is edge to edge — no radius, no scrim, no inset. The header and footer bars run the full width and so does the body, which is why it suits a table or a canvas rather than a narrow form. Below 640px every content modal becomes a fullscreen sheet regardless of its size, because 800px of form on a phone is a horizontal scroll."],
       render: () => /*#__PURE__*/React.createElement(SizeDemo, null)
     }, {
       id: "treatments",
-      title: "Dialogue treatments",
-      prose: ["The featured icon carries the tone: brand for a routine confirmation, error for anything destructive, warning for a reversible bulk action, success to confirm something already done. A dialogue with nothing to signal is better with no icon at all.", "The icon usually sits top-left with the text beside it. Centre it when the dialogue is an announcement rather than a question — the whole panel centres with it, buttons included.", "A single field is the most a dialogue should hold. Two fields means a content modal at 480."],
+      title: "Dialog treatments",
+      prose: ["The featured icon carries the tone: brand for a routine confirmation, error for anything destructive, warning for a reversible bulk action, success to confirm something already done. A dialog with nothing to signal is better with no icon at all.", "The icon usually sits top-left with the text beside it. Center it when the dialog is an announcement rather than a question — the whole panel centers with it, buttons included.", "A single field is the most a dialog should hold. Two fields means a content modal at 480."],
       render: () => /*#__PURE__*/React.createElement(Treatments, null)
     }],
     faqs: [{
-      q: "Dialogue or content modal?",
-      a: "Count the inputs. None or one, and it's a dialogue. Two or more, or anything that scrolls, and it's a content modal — the header and footer need to stay put while the body moves."
+      q: "Dialog or content modal?",
+      a: "Count the inputs. None or one, and it's a dialog. Two or more, or anything that scrolls, and it's a content modal — the header and footer need to stay put while the body moves."
     }, {
       q: "Can I drop the footer?",
-      a: "Yes. A content modal with no <code>actions</code> and no <code>footerLeading</code> renders no footer bar and no rule — right for a read-only panel, where the close button is the only way out. Dialogues always have actions."
+      a: "Yes. A content modal with no <code>actions</code> and no <code>footerLeading</code> renders no footer bar and no rule — right for a read-only panel, where the close button is the only way out. Dialogs always have actions."
     }, {
       q: "Why can't a slide-out be fullscreen?",
       a: "A fullscreen slide-out is a fullscreen modal with a slower animation. Use <code>size=\"full\"</code> at <code>position=\"center\"</code>."
     }, {
       q: "What happens on a phone?",
-      a: "Content modals become fullscreen sheets below 640px and their action buttons stack, primary on top. Dialogues keep their width, which is already narrower than most phones, and stack their buttons the same way."
+      a: "Content modals become fullscreen sheets below 640px and their action buttons stack, primary on top. Dialogs keep their width, which is already narrower than most phones, and stack their buttons the same way."
     }, {
       q: "How is it dismissed?",
       a: "Escape, the close button, or a click on the scrim. Pass <code>dismissOnScrim={false}</code> for a task that shouldn't be abandoned by a stray click, and <code>showClose={false}</code> to force a deliberate choice from the actions."
@@ -31204,7 +31204,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   })))));
 
   /* ---------------- token rows ---------------- */
-  /* Only the colour rows differ by theme, and they differ substantially: light draws
+  /* Only the color rows differ by theme, and they differ substantially: light draws
      from the semantic layer, brand from the primary ramp. The anatomy diagram therefore
      rebuilds its rows from the selected theme rather than naming light's tokens under both. */
   const BAR_COL = {
@@ -31243,7 +31243,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   };
   const utilRowsFor = th => {
     const k = UTIL_COL[th];
-    return [tv("spacing.md", "Strip padding \u00b7 top & bottom \u00b7 8px", [at("utility", "top", .3)]), tv("Strip height", "34px \u00b7 padding + line height", [at("utility", "right", .5)]), tv("spacing.lg", "Gap between links \u00b7 12px", [at("util-divider", "top", .5)]), tv("Divider", "1px \u00d7 16px between links", [at("util-divider", "bottom", .5)]), th === "light" ? col("n300", [at("util-divider", "left", .5)]) : tv("Divider colour", "White \u2014 neutral 300 is invisible on a saturated surface", [at("util-divider", "left", .5)]), col(k.surface, [at("utility", "bottom", .6)], th === "light" ? undefined : "One step off the bar beneath it, so the two rows read apart."), col(k.text, [at("util-item", "bottom", .8)]), tv("style.body.sm.regular", "Inter 12/18 \u00b7 500", [at("util-item", "left", .5)])];
+    return [tv("spacing.md", "Strip padding \u00b7 top & bottom \u00b7 8px", [at("utility", "top", .3)]), tv("Strip height", "34px \u00b7 padding + line height", [at("utility", "right", .5)]), tv("spacing.lg", "Gap between links \u00b7 12px", [at("util-divider", "top", .5)]), tv("Divider", "1px \u00d7 16px between links", [at("util-divider", "bottom", .5)]), th === "light" ? col("n300", [at("util-divider", "left", .5)]) : tv("Divider color", "White \u2014 neutral 300 is invisible on a saturated surface", [at("util-divider", "left", .5)]), col(k.surface, [at("utility", "bottom", .6)], th === "light" ? undefined : "One step off the bar beneath it, so the two rows read apart."), col(k.text, [at("util-item", "bottom", .8)]), tv("style.body.sm.regular", "Inter 12/18 \u00b7 500", [at("util-item", "left", .5)])];
   };
   const sideRows = [tv("Panel width", "280px \u00b7 64px collapsed", [at("panel", "bottom", .5)]), tv("spacing.xl", "Panel padding \u00b7 all sides \u00b7 16px", [at("group-label", "top", .5)]), tv("spacing.3xl", "Gap between groups \u00b7 24px", [at("list", "right", .55)]), tv("spacing.lg", "Icon \u2192 label \u00b7 12px", [at("icon", "right", .5)]), tv("Row height", "36px \u00b7 8px padding + 20px line", [at("item-on", "right", .5)]), tv("radius.md", "Row \u00b7 8px", [at("item-on", "left", .12)]), tv("radius.full", "Count chip \u00b7 9999px", [at("badge", "bottom", .12)]), col("surface", [at("panel", "right", .42)]), col("selected", [at("item-on", "bottom", .5)]), col("iconOn", [at("icon-on", "left", .5)]), col("label", [at("item", "left", .5)]), col("rule", [at("panel", "right", .8)]), tv("style.overline", "Group title \u00b7 Inter 12/18 \u00b7 700 \u00b7 uppercase +6%", [at("group-label", "right", .5)]), tv("style.body.md.regular", "Rest label \u00b7 Inter 14/20 \u00b7 400", [at("item", "bottom", .85)]), tv("style.body.md.bold", "Current label \u00b7 Inter 14/20 \u00b7 600", [at("item-on", "top", .5)])];
 
@@ -31625,7 +31625,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 try { (() => {
 /* Sample Health docs — Notifications. Every section carries a trigger that
    fires the real toast into the corner of the page, so the stacking and
-   auto-dismiss behaviour can be seen rather than described. */
+   auto-dismiss behavior can be seen rather than described. */
 (function () {
   const SH = window.SH;
   const React = SH.React;
@@ -32105,7 +32105,7 @@ try { (() => {
       a: "Bottom-right of the viewport, 24px from each edge, above everything else on the page. The position is fixed for the whole product so people learn where to look."
     }, {
       q: "How long do they stay?",
-      a: "Eight seconds. The countdown pauses while the pointer is over the stack, and toasts queued behind the top three do not start ageing until they reach the front."
+      a: "Eight seconds. The countdown pauses while the pointer is over the stack, and toasts queued behind the top three do not start aging until they reach the front."
     }, {
       q: "How many can stack?",
       a: "Three are visible: the newest in front, with the two behind it peeking out. Further toasts queue and appear as the ones in front clear."
@@ -32977,7 +32977,7 @@ try { (() => {
     sections: [{
       id: "numbers",
       title: "Numbers",
-      prose: ["Page one and the last page are always reachable, with the current page and its two neighbours between them and an ellipsis wherever the run breaks. The row narrows in the middle of a long list and widens at either end, because near the ends there is nothing to collapse.", "Every variant sits in the same frame — a hairline border, a 12px radius and 16px of padding — so the controls read as one unit under the thing they page rather than as loose links on the page.", "Previous and Next are plain text, not buttons. They sit at the edges of the row where nothing competes with them, and a button frame there would outweigh the numbers, which are the actual navigation."],
+      prose: ["Page one and the last page are always reachable, with the current page and its two neighbors between them and an ellipsis wherever the run breaks. The row narrows in the middle of a long list and widens at either end, because near the ends there is nothing to collapse.", "Every variant sits in the same frame — a hairline border, a 12px radius and 16px of padding — so the controls read as one unit under the thing they page rather than as loose links on the page.", "Previous and Next are plain text, not buttons. They sit at the edges of the row where nothing competes with them, and a button frame there would outweigh the numbers, which are the actual navigation."],
       render: () => /*#__PURE__*/React.createElement(NumbersDoc, null)
     }, {
       id: "toolbar",
@@ -33008,7 +33008,7 @@ try { (() => {
       a: "The toolbar, if the table is wide enough for it and people work through the data. Compact when the table sits in a panel. Numbers suit search results and card grids, where people scan and jump rather than work in order."
     }, {
       q: "Why does the numbered row change width?",
-      a: "Because it always shows the first page, the last page and the current page's immediate neighbours, and near either end there is nothing to collapse into an ellipsis. A fixed-width row would mean padding the middle with pages nobody asked for."
+      a: "Because it always shows the first page, the last page and the current page's immediate neighbors, and near either end there is nothing to collapse into an ellipsis. A fixed-width row would mean padding the middle with pages nobody asked for."
     }, {
       q: "What does changing records per page do to the current page?",
       a: "Nothing, by design — the component reports the new size through <code>onPerPageChange</code> and leaves the decision to you. Most tables should reset to page one, since page 7 of 40 is not page 7 of 8."
@@ -33017,7 +33017,7 @@ try { (() => {
       a: "It accepts digits only and clamps to the range on Enter, so 0 lands on page one and 900 on the last page. Escape abandons what was typed and blurring reverts it — only Enter commits."
     }, {
       q: "How is it announced?",
-      a: "The current chip carries <code>aria-current=\"page\"</code>, and every arrow in the toolbar has a label matching its tooltip. The jump box is labelled Page number."
+      a: "The current chip carries <code>aria-current=\"page\"</code>, and every arrow in the toolbar has a label matching its tooltip. The jump box is labeled Page number."
     }]
   });
 })();
@@ -33136,7 +33136,7 @@ try { (() => {
     id: "structure",
     label: "Structure"
   }, {
-    id: "colour",
+    id: "color",
     label: "Track & fill"
   }];
   const BAR_LABEL_STATES = [{
@@ -33211,7 +33211,7 @@ try { (() => {
     id: "structure",
     label: "Structure"
   }, {
-    id: "colour",
+    id: "color",
     label: "Track & fill"
   }];
   const GAUGE_STATES = [{
@@ -33260,7 +33260,7 @@ try { (() => {
     id: "structure",
     label: "Structure"
   }, {
-    id: "colour",
+    id: "color",
     label: "Track, fill & handle"
   }];
   const SLIDER_INTERACTION_STATES = [{
@@ -33303,7 +33303,7 @@ try { (() => {
     if (state === "hover") return [col("halo", [at("handle", "top", .5)], "Hover, focus and drag light the same halo; only the cursor and the tooltip differ."), tv("cursor", "grab", [at("handle", "bottom", .5)])];
     if (state === "focus") return [col("halo", [at("handle", "top", .5)]), tv("shadow.sm", "Kept under the halo", [at("handle", "bottom", .5)]), tv("outline", "none \u00b7 the halo is the focus indicator", [at("handle", "right", .5)])];
     if (state === "drag") return [col("halo", [at("handle", "top", .5)]), tv("cursor", "grabbing", [at("handle", "bottom", .5)]), col("fill", [at("fill", "bottom", .5)])];
-    return [tv("opacity", "60%", [at("root", "left", .5)], "Disabled is an opacity pass over the whole control, not a token \u2014 the fill keeps its brand colour."), tv("cursor", "not-allowed", [at("handle", "bottom", .5)])];
+    return [tv("opacity", "60%", [at("root", "left", .5)], "Disabled is an opacity pass over the whole control, not a token \u2014 the fill keeps its brand color."), tv("cursor", "not-allowed", [at("handle", "bottom", .5)])];
   }
   function interactionSpec(state) {
     const lit = state === "hover" || state === "focus" || state === "drag";
@@ -33559,7 +33559,7 @@ try { (() => {
     }, {
       id: "circle",
       title: "Progress circle",
-      prose: ["Four diameters: 64, 80, 120 and 160px, all with an 8px stroke. The centred percentage is a type-scale step rather than a fraction of the diameter \u2014 12/700, then 16, 24 and 30 at 600 \u2014 so it matches the text around it at every size."],
+      prose: ["Four diameters: 64, 80, 120 and 160px, all with an 8px stroke. The centered percentage is a type-scale step rather than a fraction of the diameter \u2014 12/700, then 16, 24 and 30 at 600 \u2014 so it matches the text around it at every size."],
       render: () => /*#__PURE__*/React.createElement(MapDoc, {
         sig: "circle",
         sizes: CIRCLE_SIZES,
@@ -33620,7 +33620,7 @@ try { (() => {
     sections: [{
       id: "slider",
       title: "Track & handle",
-      prose: ["An 8px track with a 24px handle centred on it. The handle is a white surface with a 1.5px brand border and the sm shadow, so it stays legible where it overlaps the fill."],
+      prose: ["An 8px track with a 24px handle centered on it. The handle is a white surface with a 1.5px brand border and the sm shadow, so it stays legible where it overlaps the fill."],
       render: () => /*#__PURE__*/React.createElement(MapDoc, {
         sig: "slider",
         states: SLIDER_STATES,
@@ -34071,7 +34071,7 @@ try { (() => {
     sections: [{
       id: "markers",
       title: "Markers",
-      prose: ["Three ways to mark a step. A dot is the quietest and suits a flow people already understand. Numbers help when the order matters or when someone will refer to \u201cstep 3\u201d out loud. The featured icon is for onboarding and setup pages, where the stepper is the main thing on screen and each step can carry an icon of its own.", "Whatever the marker, a completed step is a filled brand circle with a check, the current step is a 2px color.primary.600 ring with a dot inside, and upcoming steps are a grey ring. The connector runs between markers only \u2014 no stub before the first or after the last \u2014 and the markers are opaque, so the line looks continuous without any of it showing through.", "The current step's title uses the brand text colour, which Foundations publishes no name for. Flagged rather than annotated with an invented one."],
+      prose: ["Three ways to mark a step. A dot is the quietest and suits a flow people already understand. Numbers help when the order matters or when someone will refer to \u201cstep 3\u201d out loud. The featured icon is for onboarding and setup pages, where the stepper is the main thing on screen and each step can carry an icon of its own.", "Whatever the marker, a completed step is a filled brand circle with a check, the current step is a 2px color.primary.600 ring with a dot inside, and upcoming steps are a gray ring. The connector runs between markers only \u2014 no stub before the first or after the last \u2014 and the markers are opaque, so the line looks continuous without any of it showing through.", "The current step's title uses the brand text color, which Foundations publishes no name for. Flagged rather than annotated with an invented one."],
       render: () => /*#__PURE__*/React.createElement(MarkerDoc, null)
     }, {
       id: "placement",
@@ -34086,7 +34086,7 @@ try { (() => {
     }, {
       id: "rail",
       title: "The rail",
-      prose: ["No marker at all: a 2px rule above the text, brand for the steps already reached and grey for the rest. It is the most compact of the set and the only one that survives at six or more steps horizontally, because it drops the markers that need room around them.", "Use it when the stepper is a progress indicator rather than a map \u2014 people can see how far along they are, but the rail does not invite them to click back."],
+      prose: ["No marker at all: a 2px rule above the text, brand for the steps already reached and gray for the rest. It is the most compact of the set and the only one that survives at six or more steps horizontally, because it drops the markers that need room around them.", "Use it when the stepper is a progress indicator rather than a map \u2014 people can see how far along they are, but the rail does not invite them to click back."],
       render: () => /*#__PURE__*/React.createElement(RailDoc, null)
     }, {
       id: "states",
@@ -34178,7 +34178,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       hint: ["style.body.lg", "Inter \u00b7 16/24 \u00b7 400"]
     }
   };
-  /* Label and hint share one weight; colour carries the hierarchy. Line heights
+  /* Label and hint share one weight; color carries the hierarchy. Line heights
      are 20px at 14px — the control step, now also the Body Medium line. */
 
   const C = {
@@ -34334,14 +34334,14 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     sections: [{
       id: "checkbox",
       title: "Checkbox",
-      prose: ["The control on its own, for table rows and other places where a nearby cell carries the meaning. Unchecked, it is a 1px border over the default surface; checked or indeterminate, the border gives way to a solid brand fill and the glyph is drawn in the on-brand text colour."],
+      prose: ["The control on its own, for table rows and other places where a nearby cell carries the meaning. Unchecked, it is a 1px border over the default surface; checked or indeterminate, the border gives way to a solid brand fill and the glyph is drawn in the on-brand text color."],
       render: () => /*#__PURE__*/React.createElement(SelDoc, {
         kind: "checkbox"
       })
     }, {
       id: "checkbox-text",
       title: "Checkbox with text",
-      prose: ["With a label, and optionally a line of hint text, the control aligns to the top of the text block and offsets by 2px so it sits on the label's optical centre line. Both lines are Regular 400; colour separates the label from its supporting text."],
+      prose: ["With a label, and optionally a line of hint text, the control aligns to the top of the text block and offsets by 2px so it sits on the label's optical center line. Both lines are Regular 400; color separates the label from its supporting text."],
       render: () => /*#__PURE__*/React.createElement(SelDoc, {
         kind: "checkbox",
         text: true
@@ -34350,11 +34350,11 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   });
   SH.registerPage("radio-buttons", {
     h1: "Radio button components",
-    lead: "Radio buttons let people choose a single option from a set. They take the same two sizes, spacing and type as checkboxes; only the shape and the selected glyph differ — a full-radius control with a centred dot one third of its width.",
+    lead: "Radio buttons let people choose a single option from a set. They take the same two sizes, spacing and type as checkboxes; only the shape and the selected glyph differ — a full-radius control with a centered dot one third of its width.",
     sections: [{
       id: "radio",
       title: "Radio button",
-      prose: ["The control on its own. Unchecked, it is a 1px border over the default surface; checked, it takes the solid brand fill with a centred dot in the on-brand text colour."],
+      prose: ["The control on its own. Unchecked, it is a 1px border over the default surface; checked, it takes the solid brand fill with a centered dot in the on-brand text color."],
       render: () => /*#__PURE__*/React.createElement(SelDoc, {
         kind: "radio"
       })
@@ -34670,11 +34670,11 @@ try { (() => {
 
   /* ---------------- pages ---------------- */
   SH.registerPage("toggles", {
-    lead: "A toggle switches a single setting on or off, and the change takes effect immediately. The track is a switch button, so it answers to the pointer and to the keyboard: hover darkens it one step and focus draws a brand ring held off the track by a surface-coloured gap. Two sizes step the track, the knob and the label together.",
+    lead: "A toggle switches a single setting on or off, and the change takes effect immediately. The track is a switch button, so it answers to the pointer and to the keyboard: hover darkens it one step and focus draws a brand ring held off the track by a surface-colored gap. Two sizes step the track, the knob and the label together.",
     sections: [{
       id: "toggle",
       title: "Toggle",
-      prose: ["The control on its own. The track is a full-radius pill and the knob is the track height less a 2px inset on every side, so the knob size follows from the track rather than being set independently. Off and on are two surfaces of the same shape. Disabled is a lighter step of the same ramp rather than an opacity pass, so a disabled toggle still reads as on or off and keeps its own colour instead of bleeding whatever sits behind it."],
+      prose: ["The control on its own. The track is a full-radius pill and the knob is the track height less a 2px inset on every side, so the knob size follows from the track rather than being set independently. Off and on are two surfaces of the same shape. Disabled is a lighter step of the same ramp rather than an opacity pass, so a disabled toggle still reads as on or off and keeps its own color instead of bleeding whatever sits behind it."],
       render: () => /*#__PURE__*/React.createElement(TogDoc, {
         sig: "toggle",
         states: TOGGLE_STATES,
@@ -35621,12 +35621,12 @@ try { (() => {
     }, {
       id: "row-states",
       title: "Row states",
-      prose: ["Hover and selection each swap a single surface \u2014 hover sits one step darker than the alternating fill, so it reads on both row treatments. Sorting emphasises the active column header rather than tinting the column."],
+      prose: ["Hover and selection each swap a single surface \u2014 hover sits one step darker than the alternating fill, so it reads on both row treatments. Sorting emphasizes the active column header rather than tinting the column."],
       render: () => /*#__PURE__*/React.createElement(StatesDoc, null)
     }, {
       id: "pagination",
       title: "Pagination footer",
-      prose: ["The footer is a separate band below the last row: previous and next controls at the edges, the page label centred."],
+      prose: ["The footer is a separate band below the last row: previous and next controls at the edges, the page label centered."],
       render: () => /*#__PURE__*/React.createElement(PaginationDoc, null)
     }, {
       id: "providers",
@@ -35708,7 +35708,7 @@ try { (() => {
     }, {
       id: "empty-first",
       title: "Nothing yet",
-      prose: ["A first-run table swaps the neutral icon for the brand colour and leads with the action that fills the table."],
+      prose: ["A first-run table swaps the neutral icon for the brand color and leads with the action that fills the table."],
       render: () => /*#__PURE__*/React.createElement(ExampleDoc, {
         label: "First run",
         sig: "st/first",
@@ -35998,7 +35998,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     sections: [{
       id: "line",
       title: "Line tabs",
-      prose: ["A hairline rule spans the tablist and the selected tab carries a 2px indicator that sits on the rule, so the pair reads as one mark rather than a bar floating above a line. Selection also changes the label colour \u2014 nothing else moves. This is the default and the right choice for page-level navigation."],
+      prose: ["A hairline rule spans the tablist and the selected tab carries a 2px indicator that sits on the rule, so the pair reads as one mark rather than a bar floating above a line. Selection also changes the label color \u2014 nothing else moves. This is the default and the right choice for page-level navigation."],
       render: () => one("tabs/line", "Structure", lineRows, strip({}))
     }, {
       id: "button",
@@ -36033,7 +36033,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "chip",
       title: "Chip tabs",
-      prose: ["Filter chips on a row that scrolls rather than wraps, for scoping a result set \u2014 a claims list, a search result, a feed. The chip sits on a filled neutral at rest and goes to a near-black neutral with a white label when selected, so the active scope is legible at a glance across a long row without spending the brand colour on a filter. Corners are the md radius, matching button tabs, and the chips are 8px apart, which reads as a set of filters rather than a row of controls.", "Because it is single-select, the leading chip is conventionally <code>All</code> and is the default: selecting it is how the scope clears, so no separate reset control is needed. Counts and leading icons work here as they do everywhere else.", "All four chip fills come from the neutral ramp \u2014 resting, hover, selected and selected-hover \u2014 because Foundations publishes no surface token that reads as an unselected chip against a white page, and none at the dark end that is not the brand or the near-black surface.inverse. None of them inverts in dark mode; that is a Foundations gap to raise, not a reason to alias around it. The selected label takes color.text.on.brand, which is a poor name on a neutral chip but the only published text token that stays light in both themes."],
+      prose: ["Filter chips on a row that scrolls rather than wraps, for scoping a result set \u2014 a claims list, a search result, a feed. The chip sits on a filled neutral at rest and goes to a near-black neutral with a white label when selected, so the active scope is legible at a glance across a long row without spending the brand color on a filter. Corners are the md radius, matching button tabs, and the chips are 8px apart, which reads as a set of filters rather than a row of controls.", "Because it is single-select, the leading chip is conventionally <code>All</code> and is the default: selecting it is how the scope clears, so no separate reset control is needed. Counts and leading icons work here as they do everywhere else.", "All four chip fills come from the neutral ramp \u2014 resting, hover, selected and selected-hover \u2014 because Foundations publishes no surface token that reads as an unselected chip against a white page, and none at the dark end that is not the brand or the near-black surface.inverse. None of them inverts in dark mode; that is a Foundations gap to raise, not a reason to alias around it. The selected label takes color.text.on.brand, which is a poor name on a neutral chip but the only published text token that stays light in both themes."],
       render: () => /*#__PURE__*/React.createElement(TabDoc, {
         sig: "tabs/chip",
         groups: [{
@@ -36053,7 +36053,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "icons-counts",
       title: "Icons & counts",
-      prose: ["Both are per-item and both work on all three types. A leading icon inherits the label colour, so it lights with the tab rather than ahead of it, and it is hidden from assistive tech \u2014 it repeats the label, it does not add to it. A count follows the label 8px behind, in 12/18 medium: the smallest type in the system and the only place a tab drops below 14px. On a selected tab it takes the next step of the selected surface, so the chip still reads as a chip against the tab beneath it. Give a count a countLabel when the number alone would be ambiguous out of context."],
+      prose: ["Both are per-item and both work on all three types. A leading icon inherits the label color, so it lights with the tab rather than ahead of it, and it is hidden from assistive tech \u2014 it repeats the label, it does not add to it. A count follows the label 8px behind, in 12/18 medium: the smallest type in the system and the only place a tab drops below 14px. On a selected tab it takes the next step of the selected surface, so the chip still reads as a chip against the tab beneath it. Give a count a countLabel when the number alone would be ambiguous out of context."],
       render: () => /*#__PURE__*/React.createElement(TabDoc, {
         sig: "tabs/extras",
         groups: [{
@@ -36097,7 +36097,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, {
       id: "states",
       title: "States",
-      prose: ["Three states sit on top of selection. Hover fills an unselected tab and steps its label from tertiary to secondary. Focus draws the same soft brand halo the form fields use, and only on keyboard focus \u2014 clicking a tab does not ring it. Disabled swaps the label for the disabled colour and stays in the list, announced but unselectable. Hover and focus are frozen in the first two diagrams so they can be read; the third is live."],
+      prose: ["Three states sit on top of selection. Hover fills an unselected tab and steps its label from tertiary to secondary. Focus draws the same soft brand halo the form fields use, and only on keyboard focus \u2014 clicking a tab does not ring it. Disabled swaps the label for the disabled color and stays in the list, announced but unselectable. Hover and focus are frozen in the first two diagrams so they can be read; the third is live."],
       render: () => /*#__PURE__*/React.createElement(TabDoc, {
         sig: "tabs/states",
         groups: stateGroups
@@ -36141,7 +36141,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
   const HEX = /^#[0-9a-f]{6}$/i;
   const CONTROLS = {
     brand: {
-      label: "Brand colour",
+      label: "Brand color",
       group: "color",
       hint: "color.primary.600"
     },
@@ -36269,7 +36269,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       className: "te-ctl-l"
     }, label || c.label), right), children);
   }
-  /* Custom colour popover: always opens on HEX (the native picker's format can't be set from the page). */
+  /* Custom color popover: always opens on HEX (the native picker's format can't be set from the page). */
   const hexToHsv = h => {
     const n = parseInt(h.slice(1), 16),
       r = (n >> 16 & 255) / 255,
@@ -36425,7 +36425,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
       setHsv(n);
       onChange(hsvToHex(n));
     };
-    /* Keep the current hue when the new colour is grey/black/white, so the area doesn't jump to red. */
+    /* Keep the current hue when the new color is gray/black/white, so the area doesn't jump to red. */
     const setHex = (h, hueHint) => {
       const n = hexToHsv(h);
       push(n.s === 0 || n.v === 0 ? {
@@ -36547,7 +36547,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }))), /*#__PURE__*/React.createElement("div", {
       className: "te-seg2 te-cp-seg",
       role: "radiogroup",
-      "aria-label": "Colour format"
+      "aria-label": "Color format"
     }, FMTS.map(f => /*#__PURE__*/React.createElement("button", {
       type: "button",
       role: "radio",
@@ -37047,7 +37047,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
     }, tab === "Basics" ? /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement(Ctl, {
       k: "brand"
     }, /*#__PURE__*/React.createElement(Hex, {
-      label: "Brand colour",
+      label: "Brand color",
       value: t.st.brand,
       onChange: v => t.setColor("brand", v)
     })), /*#__PURE__*/React.createElement("div", {
@@ -38015,7 +38015,7 @@ try { (() => {
     readonly: true
   };
   /* Starter themes: read-only (duplicate to edit) but deletable; "Restore starter themes" brings them back.
-     Each one pushes a different corner of the system — colour, type, scale, density, radius, shadow, shapes. */
+     Each one pushes a different corner of the system — color, type, scale, density, radius, shadow, shapes. */
   const W8 = (names, w) => Object.fromEntries(names.map(n => [n + ".fontWeight", w]));
   const HEADS = ["style.display.1", "style.display.2", "style.display.3", "style.heading.h1", "style.heading.h2", "style.heading.h3"];
   const STARTERS = [{
@@ -38548,7 +38548,7 @@ try { (() => {
     return "#" + rgb.map(v => Math.round(Math.min(1, Math.max(0, toSrgb(Math.min(1, Math.max(0, v))))) * 255).toString(16).padStart(2, "0")).join("");
   }
 
-  /* Base colour lands on step 600 — the step primary buttons and brand fills use. */
+  /* Base color lands on step 600 — the step primary buttons and brand fills use. */
   function brandRamp(hex) {
     const {
       L,
@@ -38744,7 +38744,7 @@ try { (() => {
     token: "color.surface.canvas",
     sem: true
   }];
-  /* Semantic colours (light mode only). Related tokens are mixed from the three inputs. */
+  /* Semantic colors (light mode only). Related tokens are mixed from the three inputs. */
   const mixHex = (a, b, t) => {
     const x = hexToRgb(a),
       y = hexToRgb(b);
@@ -39917,7 +39917,7 @@ try { (() => {
   const React = SH.React;
   const h = React.createElement;
 
-  /* Colour chips print their resolved hex plus the ramp step it lands on. Both
+  /* Color chips print their resolved hex plus the ramp step it lands on. Both
      are probed from the live document so they can never drift from the CSS. */
   const RAMPS = [["brand", "Primary"], ["gray-light-mode", "Neutral"], ["error", "Error"], ["warning", "Warning"], ["success", "Success"], ["gray-blue", "Info"]];
   const STEPS = [25, 50, 100, 200, 300, 400, 500, 600, 700, 800, 900, 950];
@@ -40990,7 +40990,7 @@ try { (() => {
   SH.registerPage("layout", {
     h1: "Layout",
     wide: true,
-    lead: "Every page template centres its content in one responsive container. The container fills the viewport below 1200px, with 16px of padding on each side, then steps to a fixed max-width at each breakpoint. Header, main content and footer share the same container, so their edges line up; the header and footer backgrounds stay full-bleed.",
+    lead: "Every page template centers its content in one responsive container. The container fills the viewport below 1200px, with 16px of padding on each side, then steps to a fixed max-width at each breakpoint. Header, main content and footer share the same container, so their edges line up; the header and footer backgrounds stay full-bleed.",
     sections: [{
       id: "breakpoints",
       title: "Breakpoints",
@@ -41262,7 +41262,7 @@ try { (() => {
     const styles = all.filter(function (r) {
       return r.px;
     }).length;
-    const cards = [[mapped + " / " + T.color.length, "Colour tokens mapped", "Accent (12), neutral.150, surface.accent and text.brand.accent / link.visited have no Sample Health equivalent."], [lay + " / " + T.layout.length, "Layout tokens mapped", "Border widths, z-index and motion are not defined in Sample Health."], [faces + " / " + T.typeBase.length, "Font faces mapped", "Serif is not shipped; Roboto Mono starts at 400."], [styles + " / " + all.length, "Type styles resolved", "2xs and every serif style resolve to nothing."]];
+    const cards = [[mapped + " / " + T.color.length, "Color tokens mapped", "Accent (12), neutral.150, surface.accent and text.brand.accent / link.visited have no Sample Health equivalent."], [lay + " / " + T.layout.length, "Layout tokens mapped", "Border widths, z-index and motion are not defined in Sample Health."], [faces + " / " + T.typeBase.length, "Font faces mapped", "Serif is not shipped; Roboto Mono starts at 400."], [styles + " / " + all.length, "Type styles resolved", "2xs and every serif style resolve to nothing."]];
     return /*#__PURE__*/React.createElement("div", {
       className: "sh-tok-stats"
     }, cards.map(function (c) {
@@ -41315,7 +41315,7 @@ try { (() => {
     }]
   });
 
-  /* ================= Colour ================= */
+  /* ================= Color ================= */
   function ColorTable() {
     const [q, setQ] = React.useState("");
     const query = q.trim().toLowerCase();
@@ -41325,7 +41325,7 @@ try { (() => {
     return /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement(Bar, {
       q: q,
       setQ: setQ,
-      placeholder: "Filter colour tokens\u2026"
+      placeholder: "Filter color tokens\u2026"
     }), groupBy(rows, "cat").map(function (g) {
       return /*#__PURE__*/React.createElement("div", {
         className: "sh-tok-group",
@@ -41362,7 +41362,7 @@ try { (() => {
     lead: "Our design system leverages a purposeful set of color styles as the perfect starting point for any brand or project. When it comes to color, contrast is critical for ensuring text is legible",
     sections: [{
       id: "colors",
-      title: "All colour tokens",
+      title: "All color tokens",
       render: () => /*#__PURE__*/React.createElement(ColorTable, null)
     }]
   });
@@ -41621,7 +41621,7 @@ try { (() => {
 window.SH_TOKENS = function () {
   const FONT_URL = 'https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,400..700;1,400..700&display=swap';
 
-  /* ---------------- Colour ramps (hex, from tokens/*.css) ---------------- */
+  /* ---------------- Color ramps (hex, from tokens/*.css) ---------------- */
   const RAMPS = {
     brand: ["#F5FAFF", "#EFF8FF", "#D1E9FF", "#B2DDFF", "#84CAFF", "#53B1FD", "#2E90FA", "#1570EF", "#175CD3", "#1849A9", "#194185", "#102A56"],
     grayBlue: ["#FCFCFD", "#F8F9FC", "#EAECF5", "#D5D9EB", "#B3B8DB", "#717BBC", "#4E5BA6", "#3E4784", "#363F72", "#293056", "#101323", "#0D0F1C"],

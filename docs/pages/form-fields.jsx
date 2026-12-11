@@ -340,24 +340,24 @@
         render: () => <FieldDoc sig="input" states={FIELD_STATES}
           rows={(s, z) => fieldRows(s, z, { required: true })} spec={(s, z) => inputSpec(s, z, {})} /> },
       { id: "input-icon", title: "Input with icon",
-        prose: ["A leading icon sits inside the padding box, 8px from the text, drawn in the quaternary icon colour so it stays behind the value."],
+        prose: ["A leading icon sits inside the padding box, 8px from the text, drawn in the quaternary icon color so it stays behind the value."],
         render: () => <FieldDoc sig="input-icon" states={ICON_STATES}
           rows={(s, z) => fieldRows(s, z, { icon: true })} spec={(s, z) => inputSpec(s, z, { icon: true })} /> },
       { id: "input-help", title: "Input with help icon",
-        prose: ["Set helpText to add a question-mark glyph after the label \u2014 for a field whose value needs explaining, such as where to find a claim number. It sits 6px past the label, after the required asterisk, at 16px in the quaternary icon colour, and reveals its tooltip on hover and on keyboard focus. The field itself is unchanged: the glyph belongs to the label row, so padding and height stay put."],
+        prose: ["Set helpText to add a question-mark glyph after the label \u2014 for a field whose value needs explaining, such as where to find a claim number. It sits 6px past the label, after the required asterisk, at 16px in the quaternary icon color, and reveals its tooltip on hover and on keyboard focus. The field itself is unchanged: the glyph belongs to the label row, so padding and height stay put."],
         render: () => <FieldDoc sig="input-help" states={HELP_STATES} rows={helpRows} spec={inputHelpSpec} /> },
       { id: "input-error", title: "Input with error",
-        prose: ["The error state recolours the border and the hint; the fill and padding do not change. Focus keeps the error border and swaps the ring to the error ramp."],
+        prose: ["The error state recolors the border and the hint; the fill and padding do not change. Focus keeps the error border and swaps the ring to the error ramp."],
         render: () => <FieldDoc sig="input-error" states={ERROR_STATES}
           rows={(s, z) => fieldRows(s, z, { error: true })} spec={(s, z) => inputSpec(s, z, { error: true })} /> }
     ]
   });
 
   SH.registerPage("select", {
-    lead: "Select pairs a field-shaped trigger with a menu of options. The trigger takes the same padding, radius, height and type as Input; only the trailing chevron and the placeholder colour distinguish it when empty. Multiselect swaps the value for a count and gives every option a checkbox.",
+    lead: "Select pairs a field-shaped trigger with a menu of options. The trigger takes the same padding, radius, height and type as Input; only the trailing chevron and the placeholder color distinguish it when empty. Multiselect swaps the value for a count and gives every option a checkbox.",
     sections: [
       { id: "select", title: "Select",
-        prose: ["The closed trigger. Its value reads in the primary text colour and the placeholder in the placeholder colour, with the chevron in the quaternary icon colour at the far edge."],
+        prose: ["The closed trigger. Its value reads in the primary text color and the placeholder in the placeholder color, with the chevron in the quaternary icon color at the far edge."],
         render: () => <FieldDoc sig="select" states={FIELD_STATES}
           rows={(s, z) => fieldRows(s, z, { chevron: true, required: true })} spec={selectSpec} /> },
       { id: "select-help", title: "Select with help icon",
@@ -452,7 +452,7 @@
   }
 
   SH.registerPage("textareas", {
-    lead: "Textarea is the Input field grown to several lines. Padding, radius, type, colour and the inset border are identical \u2014 only the height differs, and it comes from the rows attribute rather than a token. The handle resizes vertically only.",
+    lead: "Textarea is the Input field grown to several lines. Padding, radius, type, color and the inset border are identical \u2014 only the height differs, and it comes from the rows attribute rather than a token. The handle resizes vertically only.",
     sections: [
       { id: "textarea", title: "Textarea",
         prose: ["The field on its own. Hovering swaps the fill; focus moves the border to brand and adds a soft brand ring, exactly as on a single-line input."],
@@ -463,10 +463,10 @@
         render: () => <FieldDoc sig="textarea-text" states={TA_TEXT_STATES}
           rows={(s, z) => taRows(s, z, { required: true })} spec={(s, z) => taSpec(s, z, { text: true })} /> },
       { id: "textarea-help", title: "Textarea with help icon",
-        prose: ["helpText behaves as it does on Input: the question-mark glyph follows the label and the required asterisk, 6px past it at 16px in the quaternary icon colour, and reveals its tooltip on hover and on keyboard focus. The field below it is untouched."],
+        prose: ["helpText behaves as it does on Input: the question-mark glyph follows the label and the required asterisk, 6px past it at 16px in the quaternary icon color, and reveals its tooltip on hover and on keyboard focus. The field below it is untouched."],
         render: () => <FieldDoc sig="textarea-help" states={HELP_STATES} rows={helpRows} spec={taHelpSpec} /> },
       { id: "textarea-error", title: "Textarea with error",
-        prose: ["The error state recolours the border and the hint; the fill and padding do not change. Focus keeps the error border and swaps the ring to the error ramp."],
+        prose: ["The error state recolors the border and the hint; the fill and padding do not change. Focus keeps the error border and swaps the ring to the error ramp."],
         render: () => <FieldDoc sig="textarea-error" states={TA_ERROR_STATES}
           rows={(s, z) => taRows(s, z, { error: true })} spec={(s, z) => taSpec(s, z, { error: true })} /> }
     ]

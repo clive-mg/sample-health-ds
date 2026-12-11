@@ -15,7 +15,7 @@ import React from "react";
  * pinned — it derives from block padding + line height (button, segmented and
  * chip 36/48px, line 40/52px, the extra step making room for the indicator).
  *
- * Colours come from the Foundations layer only — color.surface.*,
+ * Colors come from the Foundations layer only — color.surface.*,
  * color.border.*, color.text.* — so every value flips with the theme. Six ramp
  * steps are the exception, and none inverts for dark mode: the line indicator
  * (color.primary.600), the focus halo (color.primary.100), and all four chip
@@ -39,7 +39,7 @@ const Z = {
 /* Chip fills. Foundations publishes no surface token that reads as an unselected
    chip against a white page, and none at the dark end that is not the brand or
    the near-black surface.inverse, so all four take neutral ramp steps directly
-   and do NOT invert in dark mode — a Foundations gap, not a licence to
+   and do NOT invert in dark mode — a Foundations gap, not a license to
    reintroduce the component-token layer. The selected label takes
    color.text.on.brand: the name is a poor fit on a neutral chip, but it is the
    only published text token that stays light in both themes. */

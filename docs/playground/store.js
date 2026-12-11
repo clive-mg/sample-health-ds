@@ -9,7 +9,7 @@
   const CURRENT_KEY = "sh-theme-current";
   const DEFAULT = { id: "sample-health-default", name: "Sample Health", builtin: true, readonly: true };
   /* Starter themes: read-only (duplicate to edit) but deletable; "Restore starter themes" brings them back.
-     Each one pushes a different corner of the system — colour, type, scale, density, radius, shadow, shapes. */
+     Each one pushes a different corner of the system — color, type, scale, density, radius, shadow, shapes. */
   const W8 = (names, w) => Object.fromEntries(names.map((n) => [n + ".fontWeight", w]));
   const HEADS = ["style.display.1", "style.display.2", "style.display.3", "style.heading.h1", "style.heading.h2", "style.heading.h3"];
   const STARTERS = [
@@ -21,19 +21,25 @@
     { id: "starter-luma", name: "Luma", st: { brand: "#6938ef", success: "#067647", error: "#d92d20", warning: "#c4320a", info: "#0e7090", neutral: "#545264", text: "#1d1838", card: "#ffffff", surface: "#f5f3ff", heading: "Bricolage Grotesque", body: "Figtree", scale: "1.200", radius: 4, density: 3, shadow: 2, ov: { "component.button.radius": "radius.full", "component.input.radius": "radius.xl", "component.dropdown.radius": "radius.xl" } } },
     { id: "starter-sera", name: "Sera", st: { brand: "#155b75", success: "#067647", error: "#b42318", warning: "#93370d", info: "#1849a9", neutral: "#475467", text: "#0c111d", card: "#ffffff", surface: "#eff4f7", heading: "Lexend", body: "Noto Sans", scale: "1.067", radius: 3, density: 4, shadow: 3, ov: { "component.button.radius": "radius.lg" } } },
     { id: "starter-rhea", name: "Rhea", st: { brand: "#4f6b2a", success: "#3f6212", error: "#b42318", warning: "#a15c07", info: "#505b6e", neutral: "#5a5448", text: "#23211b", card: "#fffefa", surface: "#f4f2e9", heading: "EB Garamond", body: "Work Sans", scale: "1.250", radius: 1, density: 1, shadow: 2, ov: { ...W8(HEADS, "500"), "component.badge.radius": "radius.sm" } } },
-    /* Studied from bcbs.com (2026-12): BCBS blue #0072a7, navy #073557, greys #333/#505050, white cards on #f9f9f9,
+    /* Studied from bcbs.com (2026-12): BCBS blue #0072a7, navy #073557, grays #333/#505050, white cards on #f9f9f9,
        pill buttons, 8px cards, light shadows. The site sets Univers, a licensed Monotype font we don't have yet;
        Public Sans is the closest free match (97–100% of its width, near-identical proportions). Swap in Univers once licensed. */
     { id: "starter-bcbs", name: "BCBS", st: { brand: "#0072a7", success: "#067647", error: "#b42318", warning: "#b54708", info: "#073557", neutral: "#505050", text: "#333333", card: "#ffffff", surface: "#f9f9f9", heading: "Public Sans", body: "Public Sans",
-      /* Official logo from bcbs.com, used with BCBS's permission. White-wordmark copy for brand-coloured nav bars. */
+      /* Official logo from bcbs.com, used with BCBS's permission. White-wordmark copy for brand-colored nav bars. */
       logo: { light: "assets/themes/bcbs/bcbs-logo.svg", dark: "assets/themes/bcbs/bcbs-logo-white.svg", navScale: 0.8 }, scale: "default", radius: 2, density: 2, shadow: 1, ov: { ...W8(HEADS, "700"), "component.button.radius": "radius.full" } } },
     /* Studied from hmsa.com (2026-12): HMSA blue #0061b5 (buttons) / #006eb3 (links), green #008068, red #9d261d,
        text #363636, white cards on #efefef, 4px corners, flat (no drop shadows), Source Sans Pro 400/600 — Google's
        Source Sans 3 is its current version. The logo is glyph U+E003 of hmsa.com's icon font, converted to SVG. */
     { id: "starter-hmsa", name: "HMSA", st: { brand: "#0061b5", success: "#008068", error: "#9d261d", warning: "#b54708", info: "#237ac5", neutral: "#595959", text: "#363636", card: "#ffffff", surface: "#efefef", heading: "Source Sans 3", body: "Source Sans 3",
-      logo: { light: "assets/themes/hmsa/hmsa-logo.svg", dark: "assets/themes/hmsa/hmsa-logo-white.svg", navScale: 0.7 }, scale: "default", radius: 0, density: 2, shadow: 0, ov: {} } },
+      logo: { light: "assets/themes/hmsa/hmsa-logo.svg", dark: "assets/themes/hmsa/hmsa-logo-white.svg", navScale: 0.7 },
+      /* HMSA client feedback: body text never below 16px. Body medium, body small and caption step up to 16/24;
+         anything the templates size outside the type tokens is lifted by minText. */
+      scale: "default", radius: 0, density: 2, shadow: 0, minText: 16,
+      ov: { "style.body.md.regular.fontSize": "16px", "style.body.md.regular.lineHeight": "24px",
+        "style.body.sm.regular.fontSize": "16px", "style.body.sm.regular.lineHeight": "24px",
+        "style.caption.fontSize": "16px", "style.caption.lineHeight": "24px" } } },
     /* Sentara Forest / Indigo / Burgundy — studied from the Sentara Design System Storybook
-       (storybook-static-cyan-nu.vercel.app, shp-tokens.css, 2026-12). The three differ only in brand colour, one per
+       (storybook-static-cyan-nu.vercel.app, shp-tokens.css, 2026-12). The three differ only in brand color, one per
        brand primary in the tokens: Forest #227066 (the default --brand-primary), Indigo #3b3ba8 (the Sentara login),
        Burgundy #8e0000. Info is indigo (--color-info), or forest on the Indigo theme so it stays distinct from the brand.
        Shared: success/destructive/warning 600 steps, text #171717, warm neutral #5b5857, white cards on warm #f5f0ee,
@@ -54,7 +60,7 @@
        radius xs4 sm6 md8 lg12 (lg overridden), spacing = Sample Health default, shadows ≈ Sample Health default;
        Roboto; H5 Medium 16/24, H6 Medium 14/20, body sm and caption 12/16.
        Not mapped (no Sample Health slot): accent #00EEAE (shown in the logo), text-on-success #1E293B, motion, z-index.
-       Logo supplied by Gainwell (white wordmark + green mark), used with permission; footer copy recolours the
+       Logo supplied by Gainwell (white wordmark + green mark), used with permission; footer copy recolors the
        wordmark to the slate brand. */
     { id: "starter-gainwell-cafex", name: "Gainwell CafeX", st: { brand: "#2b3a44", success: "#059669", error: "#dc2626", warning: "#d97706", info: "#2563eb", neutral: "#4b5563", text: "#212121", textSecondary: "#898989", card: "#ffffff", surface: "#f3f4f6", heading: "Roboto", body: "Roboto",
       logo: { light: "assets/themes/gainwell/gainwell-logo.svg", dark: "assets/themes/gainwell/gainwell-logo-white.svg", navScale: 0.8 },
@@ -75,13 +81,13 @@
         "--colors-text-text-brand-tertiary-600": "#2563eb", "--colors-text-text-brand-secondary-700": "#2563eb", "--colors-text-text-brand-secondary-hover": "#2563eb",
         "--colors-text-text-error-primary-600": "#dc2626", "--colors-text-text-warning-primary-600": "#d97706", "--colors-text-text-success-primary-600": "#059669"
       } } },
-    /* Studied from essencehealthcare.com (2026-12, its WordPress colour presets + computed styles): blue #0073ba on the
+    /* Studied from essencehealthcare.com (2026-12, its WordPress color presets + computed styles): blue #0073ba on the
        header, footer, buttons and links; navy #005395 (medium-dark-blue) as info; darker-green #198754 success;
        vivid-red #cf2e2e error; gold #f4af23 as warning 500 with a darker amber for warning text; dark-gray #262626 text,
        medium-dark-gray #595959; white cards on light-blue #e5eaf6 sections; Merriweather 600 headings, Source Sans Pro
        (Google's Source Sans 3) body; 4px buttons and inputs; one soft card shadow.
        Logo: the site's essence-healthcare-logo-white.svg, used with Essence's permission; the site publishes only the
-       white version (its header and footer are blue), so the footer copy is recoloured to Essence blue. */
+       white version (its header and footer are blue), so the footer copy is recolored to Essence blue. */
     { id: "starter-essence", name: "Essence", st: { brand: "#0073ba", success: "#198754", error: "#cf2e2e", warning: "#b54708", info: "#005395", neutral: "#595959", text: "#262626", card: "#ffffff", surface: "#e5eaf6", heading: "Merriweather", body: "Source Sans 3",
       logo: { light: "assets/themes/essence/essence-logo.svg", dark: "assets/themes/essence/essence-logo-white.svg", navScale: 1.3 },
       /* Essence requirement: body text never below 16px (Source Sans is a light face). Body medium, body small and

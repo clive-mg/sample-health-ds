@@ -140,9 +140,9 @@ and the circle is 56 / 80 / 120 / 160px with a 5px or 8px stroke. The 1.5px hand
 is unchanged — Foundations publishes no border-width token, so there is nothing to bind
 it to. Raised, not papered over.
 
-## Fixed — 2026-08-10, Slider colour and keyboard
+## Fixed — 2026-08-10, Slider color and keyboard
 
-- Colour: the handle read `--component-colors-components-sliders-slider-handle-bg` and
+- Color: the handle read `--component-colors-components-sliders-slider-handle-bg` and
   `-handle-border`. It now takes `color.surface.default` and `color.border.primary`, both
   semantic and both theme-flipping, so the handle still inverts in dark mode without the
   component layer. Dark mode changes appearance: it was a solid brand disc with a dark ring,
@@ -181,7 +181,7 @@ positioned bar; on `type="line"` it is offset `-1px` onto the hairline rule so t
 two read as one mark. That offset is a border overlap, not a spacing step — the same
 reason a 1px hairline is not on the scale.
 
-### Tabs colour follow-up — 2026-08-11
+### Tabs color follow-up — 2026-08-11
 
 The line indicator and the selected label were `color.border.primary` (brand 500) and
 `color.text.brand.primary` (brand 900). Both are now **`color.primary.600`** by request.
@@ -194,9 +194,9 @@ Two consequences, raised not papered over:
   On the brand tint used by button and segmented tabs it measures **4.2:1**, just under the
   4.5:1 floor for 14px text. `color.primary.700` measures 5.6:1 on the same tint.
 
-### Link colour button follow-up — 2026-08-14
+### Link color button follow-up — 2026-08-14
 
-`Button hierarchy="link-color"` took its rest colour from the component-token layer,
+`Button hierarchy="link-color"` took its rest color from the component-token layer,
 which resolved to brand 700, while the docs annotated the resting link with
 `color.text.link.hover`. Both are now the resting pair Foundations publishes:
 rest `color.text.link` (`--colors-text-text-brand-tertiary-600`, brand 600),

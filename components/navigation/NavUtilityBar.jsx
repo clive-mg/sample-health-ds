@@ -8,7 +8,7 @@ import { Icon } from "../../assets/icons/Icon.jsx";
  * product navigation: locale, contact routes, help, and the signed-out auth
  * links. Never put primary destinations here.
  *
- * Every colour is a Foundations token; every padding and gap is a step on the
+ * Every color is a Foundations token; every padding and gap is a step on the
  * spacing scale (spacing.md 8, lg 12, xl 16, 4xl 32). Height is not pinned — it
  * derives from block padding + line height (8 + 18 + 8 = 34px). Links are
  * style.body.sm.regular (12/18 · 500) — a step below the destination list, so the

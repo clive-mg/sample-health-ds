@@ -42,7 +42,7 @@
     h1: "Select components",
     lead: "Selects let people choose one option from a list. They support labels, hint text, placeholders, two sizes and a scrollable menu with a selected check.",
     sections: [
-      { id: "default", title: "Default select", prose: ["A labelled dropdown for choosing one option from a list."],
+      { id: "default", title: "Default select", prose: ["A labeled dropdown for choosing one option from a list."],
         render: () => <Preview className="align-stretch" style={{ minHeight: 260 }}><div style={{ maxWidth: 320, margin: "0 auto" }}>
           <Select label="Country" placeholder="Select a country" options={COUNTRIES} hint="This helps us set your timezone." />
         </div></Preview> },

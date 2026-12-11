@@ -49,7 +49,7 @@
     const all = T.buildStyles();
     const styles = all.filter(function (r) { return r.px; }).length;
     const cards = [
-      [mapped + " / " + T.color.length, "Colour tokens mapped", "Accent (12), neutral.150, surface.accent and text.brand.accent / link.visited have no Sample Health equivalent."],
+      [mapped + " / " + T.color.length, "Color tokens mapped", "Accent (12), neutral.150, surface.accent and text.brand.accent / link.visited have no Sample Health equivalent."],
       [lay + " / " + T.layout.length, "Layout tokens mapped", "Border widths, z-index and motion are not defined in Sample Health."],
       [faces + " / " + T.typeBase.length, "Font faces mapped", "Serif is not shipped; Roboto Mono starts at 400."],
       [styles + " / " + all.length, "Type styles resolved", "2xs and every serif style resolve to nothing."]
@@ -111,14 +111,14 @@
     ]
   });
 
-  /* ================= Colour ================= */
+  /* ================= Color ================= */
   function ColorTable() {
     const [q, setQ] = React.useState("");
     const query = q.trim().toLowerCase();
     const rows = query ? T.color.filter(function (r) { return (r.token + " " + r.name).toLowerCase().indexOf(query) !== -1; }) : T.color;
     return (
       <div>
-        <Bar q={q} setQ={setQ} placeholder="Filter colour tokens…" />
+        <Bar q={q} setQ={setQ} placeholder="Filter color tokens…" />
         {groupBy(rows, "cat").map(function (g) {
           return (
             <div className="sh-tok-group" key={g.key}>
@@ -147,7 +147,7 @@
     h1: "Colors",
     wide: true,
     lead: "Our design system leverages a purposeful set of color styles as the perfect starting point for any brand or project. When it comes to color, contrast is critical for ensuring text is legible",
-    sections: [{ id: "colors", title: "All colour tokens", render: () => <ColorTable /> }]
+    sections: [{ id: "colors", title: "All color tokens", render: () => <ColorTable /> }]
   });
 
   /* ================= Layout ================= */

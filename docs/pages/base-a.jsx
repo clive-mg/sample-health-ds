@@ -82,7 +82,7 @@
     lg: { py: ["spacing.xs", "4px"], px: ["spacing.lg", "12px"], gap: ["spacing.sm", "6px"],
       type: ["style.body.md.bold", "Inter \u00b7 14/20 \u00b7 600"], dot: "8px", icon: "12px", close: "14px" }
   };
-  /* Badge colours use the Foundations naming from Colors: brand is the Primary
+  /* Badge colors use the Foundations naming from Colors: brand is the Primary
      ramp, gray is Neutral, and white takes the neutral surface tokens. */
   const BADGE_RAMP = { brand: "primary", gray: "neutral", success: "success", error: "error", warning: "warning" };
   const BADGE_VAR = { brand: "brand", gray: "gray-light-mode", success: "success", error: "error", warning: "warning" };
@@ -125,7 +125,7 @@
       tc(fgTok, fgVal, [at("icon", "bottom", .5), at("label", "bottom", .6)])
     ];
     /* The count chip sits one step darker than the badge fill so it reads as a
-       surface of its own without introducing a second colour. */
+       surface of its own without introducing a second color. */
     if (state === "count") return [
       tc(white ? "color.neutral.100" : ctok(color, "100"),
         white ? cvar("gray", "100") : cvar(color, "100"), [at("count", "top", .5)]),
@@ -194,14 +194,14 @@
     sections: [
       { id: "square", title: "Square badges", prose: ["The default chip: a tinted fill, a hairline border from the same ramp and a label two steps darker. Use it for status and category labels inside dense layouts."],
         render: () => <BadgeTokenDoc type="color" /> },
-      { id: "pill", title: "Pill badges", prose: ["The same colours at a full radius. Pills read as counts, tags and filters, and lead every badge group."],
+      { id: "pill", title: "Pill badges", prose: ["The same colors at a full radius. Pills read as counts, tags and filters, and lead every badge group."],
         render: () => <BadgeTokenDoc type="pill-color" /> }
     ],
     faqs: [
       { q: "What sizes are available?", a: "Three, each padded from the spacing scale: <code>sm</code> (spacing.xxs / spacing.md), <code>md</code> (spacing.xxs / spacing.lg) and <code>lg</code> (spacing.xs / spacing.lg)." },
       { q: "Why isn't the height fixed?", a: "Height derives from block padding, line height and the 1px border, so the padding tokens stay the single source of truth. Pinning a height would contradict them." },
       { q: "Which colors are supported?", a: "<code>white</code>, neutral <code>gray</code>, <code>brand</code>, and the semantic <code>error</code>, <code>warning</code> and <code>success</code>. Each maps to a ramp on the Colors page — <code>brand</code> is <code>color.primary</code>, <code>gray</code> is <code>color.neutral</code> — and every tinted chip takes the same three steps from it: 50 fill, 200 border, 700 label and dot. <code>white</code> takes the neutral surface tokens instead (<code>color.surface.default</code>, <code>color.border.default</code>, <code>color.text.secondary</code>), for surfaces where a tint would clash." },
-      { q: "How do I show a quantity?", a: "Pass <code>count</code>. It renders in its own chip at the trailing edge, filled one ramp step darker than the badge (<code>100</code> against the <code>50</code> fill) so it reads as a surface without adding a second colour." },
+      { q: "How do I show a quantity?", a: "Pass <code>count</code>. It renders in its own chip at the trailing edge, filled one ramp step darker than the badge (<code>100</code> against the <code>50</code> fill) so it reads as a surface without adding a second color." },
       { q: "Why do sm and md use different weights?", a: "Weight is bound to size. The 12px <code>sm</code> label takes 500; the 14px <code>md</code> and <code>lg</code> labels take 600. Neither size may use the other's weight." }
     ]
   });
@@ -283,7 +283,7 @@
 
   SH.registerPage("badge-groups", {
     h1: "Badge group components",
-    lead: "A badge group pairs a leading pill with a short line of trailing text — ideal for announcements, version notes and inline callouts. Two themes suit a white or a tinted surface; the pill takes any badge colour.",
+    lead: "A badge group pairs a leading pill with a short line of trailing text — ideal for announcements, version notes and inline callouts. Two themes suit a white or a tinted surface; the pill takes any badge color.",
     sections: [
       { id: "light", title: "Light theme", prose: ["A white container with a hairline border, for placement on the page background."],
         render: () => <BadgeGroupTokenDoc theme="light" /> },
@@ -292,7 +292,7 @@
     ],
     faqs: [
       { q: "Why is the padding asymmetric?", a: "The pill sits flush against the left edge on <code>spacing.xs</code>, while the trailing text needs <code>spacing.lg</code> of breathing room on the right. Both edges are spacing steps." },
-      { q: "Can the pill take any badge colour?", a: "Yes — <code>color</code> is passed straight through to the leading <code>Badge</code>, which always renders as <code>pill-color</code>." }
+      { q: "Can the pill take any badge color?", a: "Yes — <code>color</code> is passed straight through to the leading <code>Badge</code>, which always renders as <code>pill-color</code>." }
     ]
   });
 
@@ -375,7 +375,7 @@
 
   function tmColorRows(id, state) {
     const cfg = TM_CFG[id], rows = [];
-    /* Disabled swaps the resting colours for the disabled tokens — no opacity. */
+    /* Disabled swaps the resting colors for the disabled tokens — no opacity. */
     if (state === "disabled") {
       const fg = tc("color.text.disabled", "var(--colors-text-text-disabled)", cfg.link ? TM_FG_LINK : TM_FG);
       if (cfg.kind === "solid") return [

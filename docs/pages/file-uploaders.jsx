@@ -160,14 +160,14 @@
     sections: [
       { id: "zone", title: "The dropzone",
         prose: ["Five states. Hover and drag-over are frozen in the diagram so both can be read. Drag-over is the only one that tints the whole zone: it has to be legible from the corner of the eye while a file is under the cursor.",
-          "Disabled is a lighter step of each part rather than an opacity pass, so a disabled zone keeps its own colour instead of showing whatever sits behind it."],
+          "Disabled is a lighter step of each part rather than an opacity pass, so a disabled zone keeps its own color instead of showing whatever sits behind it."],
         render: () => <ZoneDoc /> },
 
       { id: "label", title: "With and without a label",
-        prose: ["Labelled, the zone matches Input and Select exactly: label above, required asterisk, help icon, error line below. Unlabelled, it is just the zone \u2014 for a page where a heading already says what to upload."],
+        prose: ["Labeled, the zone matches Input and Select exactly: label above, required asterisk, help icon, error line below. Unlabelled, it is just the zone \u2014 for a page where a heading already says what to upload."],
         render: () => <Preview className="align-stretch pad-lg"><Col>
-          <Eg label="Labelled, required, with help">
-            <FileUpload label="Supporting documents" required helpText="Itemised bills and receipts. We do not need the claim form itself." />
+          <Eg label="Labeled, required, with help">
+            <FileUpload label="Supporting documents" required helpText="Itemized bills and receipts. We do not need the claim form itself." />
           </Eg>
           <Eg label="No label">
             <FileUpload />

@@ -3,7 +3,7 @@ import { Icon } from "../../assets/icons/Icon.jsx";
 
 /**
  * Untitled UI PRO — Toast / notification. Floating card with icon, title, text,
- * actions and a dismiss control. Colours come from the Foundations layer: the
+ * actions and a dismiss control. Colors come from the Foundations layer: the
  * status glyph takes its ramp's 600 step, which is declared once in :root and
  * therefore keeps its light-mode value on a dark surface.
  */

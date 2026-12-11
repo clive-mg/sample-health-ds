@@ -15,7 +15,7 @@
     a { color: var(--colors-brand-700); text-decoration: none; }
     a:hover { color: var(--colors-brand-800); text-decoration: underline; }
     /* The design system's off-state toggle track is bg-tertiary, which disappears against
-       this toolbar's gray. Darken just this one switch; the track colour is inline on the
+       this toolbar's gray. Darken just this one switch; the track color is inline on the
        component's own button, so it can only be reached with a rule. */
     [data-map-toggle] [data-sh-part="track"][aria-checked="false"] { background: var(--colors-gray-light-mode-400) !important; }
     /* Link buttons underline on hover. The design system's Button paints inline styles
@@ -145,7 +145,7 @@
     [data-page-footer] footer a, [data-page-footer] footer li, [data-page-footer] footer p, [data-page-footer] footer span, [data-page-footer] footer div { font-size: 14px !important; line-height: 20px !important; }
     [data-page-footer] footer a { font-weight: 400 !important; }
     [data-page-footer] footer [data-sh-part="brand"], [data-page-footer] footer [data-sh-part="brand"] * { font-size: 16px !important; line-height: 24px !important; }
-    /* Modal header is design-system markup: centre the title against the close button. */
+    /* Modal header is design-system markup: center the title against the close button. */
     [role="dialog"] > [data-sh-part="header"] { align-items: center !important; }
     /* Modal footer actions sit in one right-aligned row at every width. */
     [role="dialog"] > [data-sh-part="footer"] { justify-content: flex-end !important; }
@@ -1423,7 +1423,7 @@
   </sc-if>
 
   <sc-if value="{{ favConfirmOpen }}" hint-placeholder-val="{{ false }}">
-    <x-import component-from-global-scope="UntitledUIPRODesignSystem_380e88.Modal" open="{{ true }}" onClose="{{ favCancelRemove }}" variant="dialogue" size="sm" icon="{{ favConfirmIcon }}" icon-color="error" title="Remove from favorites?" description="{{ favConfirmBody }}" actions="{{ favConfirmActions }}" hint-size="480px,220px"></x-import>
+    <x-import component-from-global-scope="UntitledUIPRODesignSystem_380e88.Modal" open="{{ true }}" onClose="{{ favCancelRemove }}" variant="dialog" size="sm" icon="{{ favConfirmIcon }}" icon-color="error" title="Remove from favorites?" description="{{ favConfirmBody }}" actions="{{ favConfirmActions }}" hint-size="480px,220px"></x-import>
   </sc-if>
 
   <div data-page-footer="true" style="width: 100%">
@@ -2023,7 +2023,7 @@ class Component extends DCLogic {
     };
     document.addEventListener('pointerdown', this.onOutsidePopover, true);
 
-    /* Design-system tooltips are centred on their trigger, so one near a screen edge
+    /* Design-system tooltips are centered on their trigger, so one near a screen edge
        runs off it. Nudge each tip horizontally back inside the viewport as it appears —
        vertical placement is never touched: a tooltip always sits above its trigger. */
     this.clampTips = () => {
@@ -2335,29 +2335,29 @@ class Component extends DCLogic {
      opens onto a page that agrees with the row the member clicked. */
   specBlurbs = {
     'Primary care': 'Preventive visits, routine health concerns and ongoing coordination across your care team.',
-    'Behavioral health': 'Screening, brief counselling and referral to specialty behavioral health care.',
+    'Behavioral health': 'Screening, brief counseling and referral to specialty behavioral health care.',
     'Physical therapy': 'Evaluation of movement and pain, plus referral and follow-up with therapy partners.',
-    'Pediatrics': 'Well-child visits, immunisations and care for childhood illness.',
+    'Pediatrics': 'Well-child visits, immunizations and care for childhood illness.',
     'Orthopedics': 'Assessment of joint and bone pain, imaging referrals and recovery planning.',
     'Endocrinology': 'Diabetes, thyroid and hormone conditions, with lab-guided follow-up.',
     'Geriatrics': 'Care planning for older adults, including medication review and mobility.',
     'Sports medicine': 'Injury assessment, return-to-activity planning and rehabilitation referrals.',
     'Urgent care': 'Same-day evaluation of minor injuries, infections and acute symptoms.',
-    'Women\u2019s health': 'Preventive screening, contraception counselling and prenatal referrals.',
-    "Women's health": 'Preventive screening, contraception counselling and prenatal referrals.'
+    'Women\u2019s health': 'Preventive screening, contraception counseling and prenatal referrals.',
+    "Women's health": 'Preventive screening, contraception counseling and prenatal referrals.'
   };
 
   specConditions = {
     'Primary care': ['Hypertension', 'High cholesterol', 'Annual wellness visits', 'Type 2 diabetes', 'Obesity', 'Seasonal allergies', 'Sinus infections', 'Urinary tract infections', 'Acid reflux', 'Vitamin D deficiency', 'Smoking cessation', 'Preventive screening'],
     'Behavioral health': ['Anxiety', 'Depression', 'Sleep problems', 'Panic attacks', 'Grief', 'Stress management', 'ADHD follow-up'],
     'Physical therapy': ['Back pain', 'Joint pain', 'Neck pain', 'Post-surgical rehabilitation', 'Balance and gait', 'Tendonitis'],
-    'Pediatrics': ['Childhood asthma', 'Ear infections', 'Growth and development', 'Immunisations', 'Eczema', 'School physicals'],
+    'Pediatrics': ['Childhood asthma', 'Ear infections', 'Growth and development', 'Immunizations', 'Eczema', 'School physicals'],
     'Orthopedics': ['Knee pain', 'Shoulder injuries', 'Fractures', 'Arthritis', 'Carpal tunnel', 'Hip pain'],
     'Endocrinology': ['Type 2 diabetes', 'Thyroid disorders', 'Osteoporosis', 'Insulin management', 'Hormone imbalance'],
     'Geriatrics': ['Memory concerns', 'Falls and balance', 'Medication review', 'Incontinence'],
     'Sports medicine': ['Sprains and strains', 'Overuse injuries', 'Concussion follow-up', 'Return to play'],
     'Urgent care': ['Minor injuries', 'Infections', 'Cuts and burns', 'Flu and fever'],
-    'Women\u2019s health': ['Prenatal care', 'Menopause symptoms', 'Contraception counselling', 'Cervical screening']
+    'Women\u2019s health': ['Prenatal care', 'Menopause symptoms', 'Contraception counseling', 'Cervical screening']
   };
 
   detailReviews = [
@@ -2893,7 +2893,7 @@ class Component extends DCLogic {
     });
     if (f.dist !== d.dist) chips.push({ field: 'Distance', value: f.dist, remove: function () { self.setF({ dist: d.dist }); } });
     f.spec.forEach(function (v) {
-      chips.push({ field: 'Speciality', value: v, remove: function () { self.setF({ spec: self.state.f.spec.filter(function (x) { return x !== v; }) }); } });
+      chips.push({ field: 'Specialty', value: v, remove: function () { self.setF({ spec: self.state.f.spec.filter(function (x) { return x !== v; }) }); } });
     });
     if (f.gender !== d.gender) chips.push({ field: 'Gender', value: f.gender, remove: function () { self.setF({ gender: d.gender }); } });
     if (f.lang !== d.lang) chips.push({ field: 'Language', value: f.lang, remove: function () { self.setF({ lang: d.lang }); } });
@@ -2959,7 +2959,7 @@ class Component extends DCLogic {
       { id: 'access', field: 'Accessibility features', multi: true, sel: f.access, opts: ['Wheelchair accessible', 'Accessible parking', 'ASL interpreter', 'Accessible exam table'], set: function (v) { self.setF({ access: v }); } }
     ] : [
       { id: 'illness', field: 'Illness', multi: true, sel: f.illness, opts: ['Back pain', 'Type 2 diabetes', 'Anxiety or depression', 'Asthma', 'Joint injury', 'Pregnancy'], set: function (v) { self.setF({ illness: v }); } },
-      { id: 'spec', field: 'Speciality', multi: true, sel: f.spec, opts: ['Primary care', 'Behavioral health', 'Orthopedics', 'Pediatrics', 'Endocrinology', 'Geriatrics', 'Physical therapy', 'Sports medicine', 'Urgent care', "Women's health"], set: function (v) { self.setF({ spec: v }); } },
+      { id: 'spec', field: 'Specialty', multi: true, sel: f.spec, opts: ['Primary care', 'Behavioral health', 'Orthopedics', 'Pediatrics', 'Endocrinology', 'Geriatrics', 'Physical therapy', 'Sports medicine', 'Urgent care', "Women's health"], set: function (v) { self.setF({ spec: v }); } },
       { id: 'dist', field: 'Distance', def: '25 miles', cur: f.dist, opts: ['5 miles', '10 miles', '25 miles', '50 miles'], set: function (v) { self.setF({ dist: v }); } },
       { id: 'visit', field: 'In-person/Video', multi: true, sel: f.visit, opts: ['In person', 'Video visit'], set: function (v) { self.setF({ visit: v }); } }
     ];
@@ -3008,7 +3008,7 @@ class Component extends DCLogic {
       };
     });
     const moreCount = chips.filter(function (c) {
-      return (isFac ? ['Facility type', 'Distance', 'Accessibility'] : ['Illness', 'Speciality', 'Distance', 'Visit type']).indexOf(c.field) === -1;
+      return (isFac ? ['Facility type', 'Distance', 'Accessibility'] : ['Illness', 'Specialty', 'Distance', 'Visit type']).indexOf(c.field) === -1;
     }).length;
 
     const selectorDefs = [
@@ -3345,7 +3345,7 @@ class Component extends DCLogic {
 
       lookingFor: st.lookingFor, lookingOptions: ['Providers', 'Facilities'],
       isFac: isFac, isProv: !isFac,
-      queryPlaceholder: isFac ? 'Service, facility type, or facility name' : 'Speciality, condition or provider name',
+      queryPlaceholder: isFac ? 'Service, facility type, or facility name' : 'Specialty, condition or provider name',
       facTypeOptions: this.facTypeOptions.filter(function (o) { return o !== 'All facility types'; }),
       onFacType: function (v) { self.setF({ facType: v }); },
       onLookingForValue: function (v) { self.applyLookingFor(v); },

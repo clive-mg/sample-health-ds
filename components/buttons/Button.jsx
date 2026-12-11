@@ -4,7 +4,7 @@ import React from "react";
  * Untitled UI PRO — Button
  * Sizes sm/md/lg/xl · hierarchies primary, secondary (gray), tertiary (outlined),
  * link-gray, link-color, and their destructive counterparts.
- * Colours, padding and radius come from tokens only: every padding and gap is a
+ * Colors, padding and radius come from tokens only: every padding and gap is a
  * step on the spacing scale (spacing.md 8, lg 12, xl 16, 2xl 20). Height is not
  * pinned — it derives from block padding + line height (sm/md 36, lg/xl 48).
  */
@@ -21,7 +21,7 @@ const SIZES = {
 const SKEUO =
   "inset 0px 0px 0px 1px rgba(0,0,0,0.18), 0px 1px 2px 0px var(--colors-effects-shadows-shadow-xs)";
 
-/* Disabled is a colour swap, never an opacity dim. */
+/* Disabled is a color swap, never an opacity dim. */
 const DISABLED_BY_KIND = {
   solid: {
     background: "var(--colors-background-bg-disabled)",

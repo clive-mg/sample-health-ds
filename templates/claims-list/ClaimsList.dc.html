@@ -121,7 +121,7 @@ const SORTS = [
   { id: "amt-asc", label: "Amount Billed (Low to high)" }
 ];
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const fmtDate = (iso) => { const [y, m, d] = iso.split("-"); return d + " " + MONTHS[+m - 1] + " " + y; };
+const fmtDate = (iso) => { const [y, m, d] = iso.split("-"); return MONTHS[+m - 1] + " " + (+d) + ", " + y; };
 const fmtUsd = (n) => "$" + n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const BLANK = { claimNumber: "", status: "All", care: "All", type: "All", range: null, outstanding: false };
 

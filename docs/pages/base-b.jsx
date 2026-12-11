@@ -45,7 +45,7 @@
   /* ---------------- Featured icons: token application ---------------- */
   const FI_COLORS = ["brand", "gray", "success", "warning", "error"];
   const FI_SIZES = [{ id: "sm", label: "sm" }, { id: "md", label: "md" }, { id: "lg", label: "lg" }];
-  /* The chip is a fixed square with a centred glyph — no padding token is
+  /* The chip is a fixed square with a centered glyph — no padding token is
      involved, so each size is one control size and one icon size. */
   const FI_SZ = {
     sm: { d: "40px", icon: "20px", inset: "10px" },
@@ -62,7 +62,7 @@
   const fiTv = (token, value, anchors, note) => ({ token: token, value: value, anchors: anchors, note: note });
   const FI_STATES = [
     { id: "structure", label: "Structure" },
-    { id: "colour", label: "Fill & glyph" }
+    { id: "color", label: "Fill & glyph" }
   ];
 
   function fiRows(state, size, color) {
@@ -116,8 +116,8 @@
   }
 
   const FI_PARTS = [
-    ["chip", "The square itself. It carries the fill, the radius, and on the neutral colour a hairline border. Its size is fixed per step, so nothing inside it is padded."],
-    ["glyph", "A centred stroke icon at 20 / 32 / 40px. It inherits the chip's colour rather than setting its own."]
+    ["chip", "The square itself. It carries the fill, the radius, and on the neutral color a hairline border. Its size is fixed per step, so nothing inside it is padded."],
+    ["glyph", "A centered stroke icon at 20 / 32 / 40px. It inherits the chip's color rather than setting its own."]
   ];
   function FiParts() {
     return <div className="sh-parts">{FI_PARTS.map((p) => <React.Fragment key={p[0]}>
@@ -151,10 +151,10 @@
 
   SH.registerPage("featured-icons", {
     h1: "Featured icon components",
-    lead: "Featured icons are the icon chips that open an empty state, an alert, an upload zone or a feature row. Three sizes step the chip and its glyph, and five colours carry the meaning. Colours come from the Foundations ramps \u2014 brand is color.primary, gray is color.neutral.",
+    lead: "Featured icons are the icon chips that open an empty state, an alert, an upload zone or a feature row. Three sizes step the chip and its glyph, and five colors carry the meaning. Colors come from the Foundations ramps \u2014 brand is color.primary, gray is color.neutral.",
     sections: [
       { id: "anatomy", title: "Anatomy",
-        prose: ["Two parts, and no third: a square chip and a glyph centred inside it. Because the chip is sized rather than padded, the space around the glyph is a consequence of the two sizes, not a spacing token."],
+        prose: ["Two parts, and no third: a square chip and a glyph centered inside it. Because the chip is sized rather than padded, the space around the glyph is a consequence of the two sizes, not a spacing token."],
         render: () => <div className="sh-stack">
           <Preview className="pad-lg"><div className="sh-row" style={{ gap: "var(--spacing-6xl-px)" }}>
             <FeaturedIcon size="lg" color="brand"><Icon name="Zap" /></FeaturedIcon>
@@ -163,11 +163,11 @@
           <FiParts />
         </div> },
       { id: "tokens", title: "Tokens",
-        prose: ["One treatment: the chip is tinted from the colour's own ramp, 50 for the fill and 600 for the glyph. The neutral chip adds a color.border.default hairline, because its fill is the canvas colour and would otherwise leave the glyph floating.",
+        prose: ["One treatment: the chip is tinted from the color's own ramp, 50 for the fill and 600 for the glyph. The neutral chip adds a color.border.default hairline, because its fill is the canvas color and would otherwise leave the glyph floating.",
           "Both are ramp steps, declared once in :root, so a chip keeps its light-mode value on a dark surface. Hover a token to trace it onto the specimen."],
         render: () => <FiTokenDoc /> },
       { id: "colors", title: "Colors",
-        prose: ["Five colours, each one ramp: the same two steps every time \u2014 50 for the fill and 600 for the glyph. Neutral adds a hairline border; the four tinted colours need none."],
+        prose: ["Five colors, each one ramp: the same two steps every time \u2014 50 for the fill and 600 for the glyph. Neutral adds a hairline border; the four tinted colors need none."],
         render: () => <FiMatrix cells={FI_COLORS.map((c) => [c,
           <div className="sh-row" style={{ gap: "var(--spacing-lg-px)" }}>
             <FeaturedIcon color={c} theme="light" size="lg"><Icon name="Zap" /></FeaturedIcon>
@@ -175,7 +175,7 @@
           </div>,
           "color." + FI_RAMP[c] + " · 50 fill, 600 glyph"])} /> },
       { id: "sizes", title: "Sizes",
-        prose: ["Three steps: 40, 64 and 80px, each pairing one chip size with one glyph size at half the chip; nothing between them is tokenised. Use sm inline beside text, md for alerts, upload zones and list rows, lg for empty states and anywhere the chip opens the page."],
+        prose: ["Three steps: 40, 64 and 80px, each pairing one chip size with one glyph size at half the chip; nothing between them is tokenized. Use sm inline beside text, md for alerts, upload zones and list rows, lg for empty states and anywhere the chip opens the page."],
         render: () => <Preview className="align-stretch canvas pad-lg"><div className="sh-ladder">
           {FI_SIZES.map((s) => <div className="sh-ladder-cell" key={s.id}>
             <FeaturedIcon size={s.id} color="brand"><Icon name="MarkerPin01" /></FeaturedIcon>
@@ -196,7 +196,7 @@
           </div>, "radius.lg · 10px"]
         ]} /> },
       { id: "in-context", title: "In context",
-        prose: ["Where the chip actually appears, and which shape, size and colour each surface takes."],
+        prose: ["Where the chip actually appears, and which shape, size and color each surface takes."],
         render: () => <Preview className="align-stretch canvas pad-lg">
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "var(--spacing-3xl-px)", width: "100%" }}>
             <FiCtx spec="square · sm · gray">
@@ -246,7 +246,7 @@
     faqs: [
       { q: "Which colors are supported?", a: "<code>brand</code>, neutral <code>gray</code>, and the semantic <code>success</code>, <code>warning</code> and <code>error</code>. Each maps to a Foundations ramp — <code>brand</code> is <code>color.primary</code>, <code>gray</code> is <code>color.neutral</code> — and every chip takes the same two steps from it: 50 fill, 600 glyph. <code>gray</code> adds a <code>color.border.default</code> hairline so the chip still reads on canvas." },
       { q: "Does it invert in dark mode?", a: "No. Both steps are ramp variables, declared once in <code>:root</code>, so a chip holds its light-mode values on a dark surface. If a tinted chip has to invert, raise it on Foundations rather than reaching back for a component-layer alias." },
-      { q: "Why isn't there a padding token?", a: "The chip is a fixed square (40 / 64 / 80px) with a centred glyph at half that (20 / 32 / 40px), so the inset is a consequence of the two sizes rather than a value anyone sets." }
+      { q: "Why isn't there a padding token?", a: "The chip is a fixed square (40 / 64 / 80px) with a centered glyph at half that (20 / 32 / 40px), so the inset is a consequence of the two sizes rather than a value anyone sets." }
     ]
   });
 

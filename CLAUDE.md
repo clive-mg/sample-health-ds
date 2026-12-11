@@ -71,7 +71,7 @@ token maps, spec diagrams, docs pages, audits and handoff notes — must be a to
 that exists in the Foundations definitions. If Foundations does not publish it, it
 is not a token and it may not appear in an annotation.
 
-- Colour annotations use the `color.*` names from Foundations › Colors (see below).
+- Color annotations use the `color.*` names from Foundations › Colors (see below).
   Spacing uses `spacing.*`, radius `radius.*`, type `style.*`, elevation `shadow.*`,
   each exactly as its Foundations page publishes it.
 - **Never invent a plausible-sounding name.** `color.text.quaternary`,
@@ -88,8 +88,8 @@ is not a token and it may not appear in an annotation.
 
 ## Color tokens (NON-NEGOTIABLE)
 
-Colours are named and referenced by the **Foundations layer only** — the tokens
-published on Foundations › Colors. Nothing else is a colour name in this project.
+Colors are named and referenced by the **Foundations layer only** — the tokens
+published on Foundations › Colors. Nothing else is a color name in this project.
 
 ### Naming
 

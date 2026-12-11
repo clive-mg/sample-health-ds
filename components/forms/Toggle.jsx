@@ -4,9 +4,9 @@ import React from "react";
  * Untitled UI PRO — Toggle switch. sm = 36×20, md = 44×24; the knob is the track
  * height less a 2px inset on every side. The track is a real switch button, so
  * it takes hover and keyboard focus: hover darkens the track one step, focus
- * draws a brand ring held off the track by a surface-coloured gap. Disabled is
+ * draws a brand ring held off the track by a surface-colored gap. Disabled is
  * a lighter step of the same ramp rather than an opacity pass, so the control
- * keeps its own colour instead of bleeding whatever sits behind it. Label and
+ * keeps its own color instead of bleeding whatever sits behind it. Label and
  * hint step with the size (sm 14/20, md 16/24), sit spacing.md from the track
  * and spacing.xxs apart.
  */

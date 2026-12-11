@@ -3,7 +3,7 @@ import { Badge } from "../data-display/Badge.jsx";
 import { Avatar } from "../data-display/Avatar.jsx";
 
 /** Untitled UI PRO — Blog post card. Cover image, category, title, excerpt, author row. */
-export function BlogPostCard({ image, category = "Design", title, excerpt, author = "Olivia Rhye", date = "20 Jan 2026", initials = "OR", style = {}, ...rest }) {
+export function BlogPostCard({ image, category = "Design", title, excerpt, author = "Olivia Rhye", date = "Jan 20, 2026", initials = "OR", style = {}, ...rest }) {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 20, ...style }} {...rest}>
       <div style={{ aspectRatio: "16 / 9", borderRadius: "var(--radius-2xl-px)", background: image ? `center/cover no-repeat url(${image})` : "var(--colors-gray-light-mode-200)" }} />

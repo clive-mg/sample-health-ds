@@ -1,6 +1,6 @@
 /* Sample Health docs — Notifications. Every section carries a trigger that
    fires the real toast into the corner of the page, so the stacking and
-   auto-dismiss behaviour can be seen rather than described. */
+   auto-dismiss behavior can be seen rather than described. */
 (function () {
   const SH = window.SH;
   const React = SH.React;
@@ -243,7 +243,7 @@
     ],
     faqs: [
       { q: "Where do toasts appear?", a: "Bottom-right of the viewport, 24px from each edge, above everything else on the page. The position is fixed for the whole product so people learn where to look." },
-      { q: "How long do they stay?", a: "Eight seconds. The countdown pauses while the pointer is over the stack, and toasts queued behind the top three do not start ageing until they reach the front." },
+      { q: "How long do they stay?", a: "Eight seconds. The countdown pauses while the pointer is over the stack, and toasts queued behind the top three do not start aging until they reach the front." },
       { q: "How many can stack?", a: "Three are visible: the newest in front, with the two behind it peeking out. Further toasts queue and appear as the ones in front clear." },
       { q: "Toast or alert?", a: "A toast reports something that already happened and disappears. An inline alert describes a condition that persists on the page — a lapsed authorization, a declined payment — and stays until it is resolved." },
       { q: "What about dark mode?", a: "The surface, border and text tokens are semantic, so they flip with the theme. The status glyph takes its ramp's 600 step, which is declared once in <code>:root</code> and keeps its light-mode value on a dark surface." }

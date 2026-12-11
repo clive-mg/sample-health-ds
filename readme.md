@@ -43,7 +43,7 @@ gray family.
   `#E9EAEB` (200), surfaces white / `#FAFAFA` (50).
 - **Data-viz hues:** the raw Figma export carries additional chart hues (indigo, purple,
   pink, rose, orange, yellow, green, teal, cyan, gray-blue, …). Foundations does not
-  publish them as colour tokens, so they are not names to annotate or reference — see
+  publish them as color tokens, so they are not names to annotate or reference — see
   `docs-rules.md` › Gaps.
 - **Type:** **Inter** everywhere; **Roboto Mono** for code only. Twelve steps:
   Display 1/2/3 (72/60/48), H1–H6 (36/30/24/20/18/16), Body Large/Medium/Small
@@ -71,7 +71,7 @@ gray family.
 
 ## Assets & logo
 
-- The **footer logo** is `assets/logo-footer.svg` / `<SampleHealthLogo>`: one colour, defaulting to the theme primary (`color.primary.600`), so it follows the active theme.
+- The **footer logo** is `assets/logo-footer.svg` / `<SampleHealthLogo>`: one color, defaulting to the theme primary (`color.primary.600`), so it follows the active theme.
 - The **product lockup** is `assets/logo-nav.png` — the blue heart/pill mark plus a
   two-line "Sample Health" wordmark. This is the one to use in UI chrome (`TopNav`,
   `SidebarNav`). Reversed for dark and brand surfaces: `assets/logo-nav-white.png`, used by both the dark and brand themes.

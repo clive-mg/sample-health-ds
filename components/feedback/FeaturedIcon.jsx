@@ -5,10 +5,10 @@ import React from "react";
  * alerts, empty states, modals and feature lists.
  * sizes sm40 md64 lg80 · 5 colors · circle or square.
  *
- * Colours come from the Foundations layer: brand is the color.primary ramp,
+ * Colors come from the Foundations layer: brand is the color.primary ramp,
  * gray is color.neutral. Ramp variables are declared once in :root, so a chip
  * keeps its light-mode value on a dark surface. The neutral chip adds a
- * color.border.default hairline — its 50 fill is the canvas colour, so without
+ * color.border.default hairline — its 50 fill is the canvas color, so without
  * one there is no chip to see.
  */
 const SZ = { sm: 40, md: 64, lg: 80 };
